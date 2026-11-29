@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-29 10:34 UTC",
-  "fingerprint": "a4a7409e8b6d8e26800c74142e587a1e",
+  "updated_at": "2026-11-29 18:51 UTC",
+  "fingerprint": "fe47d4dbadf754051f09f077195ee5d7",
   "total": 2457,
-  "working": 2045,
-  "in_grace_period": 54,
-  "dead": 412,
-  "hd_channels": 876,
+  "working": 2047,
+  "in_grace_period": 64,
+  "dead": 410,
+  "hd_channels": 878,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -29,7 +29,7 @@
     },
     "Bengali": {
       "total": 108,
-      "working": 90,
+      "working": 91,
       "hd": 47
     },
     "Bhojpuri": {
@@ -104,7 +104,7 @@
     },
     "Hindi": {
       "total": 745,
-      "working": 673,
+      "working": 672,
       "hd": 243
     },
     "Hungarian": {
@@ -149,8 +149,8 @@
     },
     "Malayalam": {
       "total": 149,
-      "working": 131,
-      "hd": 54
+      "working": 132,
+      "hd": 55
     },
     "Marathi": {
       "total": 46,
@@ -185,7 +185,7 @@
     "Punjabi": {
       "total": 168,
       "working": 156,
-      "hd": 55
+      "hd": 56
     },
     "Romanian": {
       "total": 32,
@@ -259,7 +259,7 @@
     },
     "Vietnamese": {
       "total": 9,
-      "working": 8,
+      "working": 9,
       "hd": 7
     }
   },
@@ -310,7 +310,7 @@
     },
     "Entertainment": {
       "total": 278,
-      "working": 240
+      "working": 241
     },
     "General": {
       "total": 205,
@@ -358,7 +358,7 @@
     },
     "Sports": {
       "total": 562,
-      "working": 337
+      "working": 338
     },
     "Travel": {
       "total": 6,
@@ -525,6 +525,11 @@
       "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Dangal 2 (576p)",
+      "url": "https://tvsen3.aynaott.com/8KfZvBYS/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "DD Manipur (576p)",
@@ -810,11 +815,6 @@
       "name": "Kerala Vision (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKERALAVISION/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Khushboo Bangla (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Kolkata TV (576p)",
@@ -1135,11 +1135,6 @@
       "name": "Starnet (480p)",
       "url": "https://5a1178b42cc03.streamlock.net/8220/8220/playlist.m3u8",
       "reason": "HTTP 404"
-    },
-    {
-      "name": "Sun Surya HD (1080p)",
-      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
-      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
@@ -1469,7 +1464,7 @@
     {
       "name": "TNT Sports Premium HD",
       "url": "https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8",
-      "reason": "not a valid HLS manifest"
+      "reason": "HTTP 404"
     },
     {
       "name": "CCTV-5+",
@@ -1489,7 +1484,7 @@
     {
       "name": "江苏体育 (576p)",
       "url": "http://183.207.248.71/gitv/live1/G_JSTY/G_JSTY",
-      "reason": "TimeoutError"
+      "reason": "URLError"
     },
     {
       "name": "江苏体育 (576p)",
@@ -1629,7 +1624,7 @@
     {
       "name": "TVRI Sport (1080p)",
       "url": "http://202.150.172.59/TVRISport/index.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 403"
     },
     {
       "name": "Setanta Sports 1 Eurasia (1080p)",
@@ -2420,11 +2415,6 @@
       "name": "SportsMax News (1080p)",
       "url": "http://181.79.86.130:8000/play/a081/index.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "HTV Sports (1080i)",
-      "url": "https://vmttv.dpdns.org/tv360?id=htv-the-thao",
-      "reason": "HTTP 404"
     }
   ]
 }
