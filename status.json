@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-30 00:54 UTC",
-  "fingerprint": "1bf197aa66295b23fb949c9ecabcf0b6",
-  "total": 2457,
-  "working": 2022,
-  "in_grace_period": 17,
-  "dead": 435,
-  "hd_channels": 876,
+  "updated_at": "2026-11-30 09:09 UTC",
+  "fingerprint": "55d5b2b7157494ab8a3e87bfd3fb0e59",
+  "total": 2466,
+  "working": 2029,
+  "in_grace_period": 37,
+  "dead": 437,
+  "hd_channels": 880,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -30,7 +30,7 @@
     "Bengali": {
       "total": 108,
       "working": 91,
-      "hd": 46
+      "hd": 47
     },
     "Bhojpuri": {
       "total": 33,
@@ -68,8 +68,8 @@
       "hd": 0
     },
     "English": {
-      "total": 287,
-      "working": 226,
+      "total": 288,
+      "working": 227,
       "hd": 114
     },
     "Estonian": {
@@ -104,7 +104,7 @@
     },
     "Hindi": {
       "total": 745,
-      "working": 648,
+      "working": 646,
       "hd": 243
     },
     "Hungarian": {
@@ -148,9 +148,9 @@
       "hd": 0
     },
     "Malayalam": {
-      "total": 149,
-      "working": 132,
-      "hd": 55
+      "total": 151,
+      "working": 135,
+      "hd": 58
     },
     "Marathi": {
       "total": 46,
@@ -168,9 +168,9 @@
       "hd": 13
     },
     "Other": {
-      "total": 45,
-      "working": 30,
-      "hd": 18
+      "total": 46,
+      "working": 31,
+      "hd": 16
     },
     "Polish": {
       "total": 10,
@@ -179,8 +179,8 @@
     },
     "Portuguese": {
       "total": 28,
-      "working": 8,
-      "hd": 8
+      "working": 7,
+      "hd": 7
     },
     "Punjabi": {
       "total": 168,
@@ -188,8 +188,8 @@
       "hd": 56
     },
     "Romanian": {
-      "total": 32,
-      "working": 31,
+      "total": 33,
+      "working": 32,
       "hd": 5
     },
     "Russian": {
@@ -218,9 +218,9 @@
       "hd": 0
     },
     "Spanish": {
-      "total": 101,
-      "working": 57,
-      "hd": 40
+      "total": 106,
+      "working": 60,
+      "hd": 43
     },
     "Swedish": {
       "total": 1,
@@ -234,7 +234,7 @@
     },
     "Telugu": {
       "total": 191,
-      "working": 171,
+      "working": 173,
       "hd": 66
     },
     "Thai": {
@@ -298,7 +298,7 @@
     },
     "Devotional": {
       "total": 277,
-      "working": 251
+      "working": 250
     },
     "Documentary": {
       "total": 8,
@@ -309,8 +309,8 @@
       "working": 8
     },
     "Entertainment": {
-      "total": 278,
-      "working": 235
+      "total": 280,
+      "working": 238
     },
     "General": {
       "total": 205,
@@ -338,7 +338,7 @@
     },
     "News": {
       "total": 779,
-      "working": 720
+      "working": 721
     },
     "Outdoor": {
       "total": 17,
@@ -357,8 +357,8 @@
       "working": 2
     },
     "Sports": {
-      "total": 562,
-      "working": 343
+      "total": 569,
+      "working": 347
     },
     "Travel": {
       "total": 6,
@@ -534,11 +534,6 @@
     {
       "name": "Chintpurni Live (360p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HCHINTPURNILIVE/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "City Channel HD (1080p)",
-      "url": "https://live.skystream.in/live/citytv2924/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -867,6 +862,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Ishwar Bhakti TV (720p)",
+      "url": "https://6n3yow8pl9ok-hls-live.5centscdn.com/ishwartvlive/tv.stream/playlist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Jaihind TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HJAIHIND/index.m3u8",
       "reason": "HTTP 403"
@@ -1077,16 +1077,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Prime9 News (1080p)",
-      "url": "https://stream.ottlive.co.in/prime9news/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Prime9 News (1080p)",
-      "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/25259c4f-6592-4611-b1cd-8955943617c6/index.m3u8",
-      "reason": "HTTP 504"
-    },
-    {
       "name": "PTC News (576p) [Geo-blocked]",
       "url": "https://ptc.cdn.runn.tv/ptc_newsCDN/master/playlist.m3u8",
       "reason": "HTTP 403"
@@ -1135,6 +1125,11 @@
       "name": "Rupasi Bangla (576p)",
       "url": "https://tvsen6.aynaott.com/a4L7Tcqv/index.m3u8",
       "reason": "TimeoutError"
+    },
+    {
+      "name": "Sadhna Plus News (720p)",
+      "url": "https://6n3yow8pl9ok-hls-live.5centscdn.com/sadhananewstv/live.stream/playlist.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Sadhna Plus News (576p)",
@@ -1657,6 +1652,11 @@
       "reason": "URLError"
     },
     {
+      "name": "FUTV (1080p)",
+      "url": "http://45.228.234.9:8000/play/a06o/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "Radio Turrialba TV Sports (720p) [Not 24/7]",
       "url": "https://live-stream.iblups.com/live/a5ae024a1bbc4a05a68debbc9d379db6bb6a6da3.m3u8",
       "reason": "URLError"
@@ -1882,8 +1882,18 @@
       "reason": "URLError"
     },
     {
+      "name": "Claro Sports (1080p)",
+      "url": "http://45.228.234.9:8000/play/a06i/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "FOX",
       "url": "https://lilac19.pontiscloud.com/live/gt/FOX/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Sky Sports 1 (1080p)",
+      "url": "http://45.228.234.9:8000/play/a06b/index.m3u8",
       "reason": "HTTP 403"
     },
     {
@@ -2367,6 +2377,11 @@
       "reason": "URLError"
     },
     {
+      "name": "DAZN 3 Portugal (720p)",
+      "url": "http://23.237.104.106:8080/DAZN_3/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "DAZN F1",
       "url": "https://tvorb.net/ZTV/6918-live.m3u8",
       "reason": "URLError"
@@ -2460,11 +2475,6 @@
       "name": "ESPN Deportes HD (720p)",
       "url": "http://168.228.44.241:9998/play/a0dz/index.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "ESPN Latin America (1080p)",
-      "url": "https://barinaslive1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8",
-      "reason": "HTTP 403"
     },
     {
       "name": "ESPN Latin America Argentina",
