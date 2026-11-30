@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-30 09:09 UTC",
-  "fingerprint": "55d5b2b7157494ab8a3e87bfd3fb0e59",
+  "updated_at": "2026-11-30 22:26 UTC",
+  "fingerprint": "a90f80fc2b8286f5dd536bef204c4d8b",
   "total": 2466,
-  "working": 2029,
-  "in_grace_period": 37,
-  "dead": 437,
+  "working": 2030,
+  "in_grace_period": 53,
+  "dead": 436,
   "hd_channels": 880,
   "languages": {
     "Albanian": {
@@ -29,8 +29,8 @@
     },
     "Bengali": {
       "total": 108,
-      "working": 91,
-      "hd": 47
+      "working": 92,
+      "hd": 46
     },
     "Bhojpuri": {
       "total": 33,
@@ -70,7 +70,7 @@
     "English": {
       "total": 288,
       "working": 227,
-      "hd": 114
+      "hd": 115
     },
     "Estonian": {
       "total": 1,
@@ -104,8 +104,8 @@
     },
     "Hindi": {
       "total": 745,
-      "working": 646,
-      "hd": 243
+      "working": 647,
+      "hd": 244
     },
     "Hungarian": {
       "total": 11,
@@ -149,8 +149,8 @@
     },
     "Malayalam": {
       "total": 151,
-      "working": 135,
-      "hd": 58
+      "working": 134,
+      "hd": 57
     },
     "Marathi": {
       "total": 46,
@@ -170,7 +170,7 @@
     "Other": {
       "total": 46,
       "working": 31,
-      "hd": 16
+      "hd": 18
     },
     "Polish": {
       "total": 10,
@@ -185,7 +185,7 @@
     "Punjabi": {
       "total": 168,
       "working": 152,
-      "hd": 56
+      "hd": 55
     },
     "Romanian": {
       "total": 33,
@@ -235,7 +235,7 @@
     "Telugu": {
       "total": 191,
       "working": 173,
-      "hd": 66
+      "hd": 65
     },
     "Thai": {
       "total": 1,
@@ -310,7 +310,7 @@
     },
     "Entertainment": {
       "total": 280,
-      "working": 238
+      "working": 239
     },
     "General": {
       "total": 205,
@@ -425,11 +425,6 @@
       "name": "Andy Haryana (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Apna Punjab TV (720p)",
-      "url": "https://plus.gigabitcdn.net/live-stream/apna-punjab-H3sE/playlist.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Aradana TV (576p)",
@@ -1227,11 +1222,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Sony Aath (1080p)",
-      "url": "http://27.124.71.27/Sony_Aath/index.m3u8",
-      "reason": "TimeoutError"
-    },
-    {
       "name": "Sony Aath (576p)",
       "url": "http://103.165.93.31:8095/sonyAath/index.m3u8",
       "reason": "URLError"
@@ -1270,6 +1260,11 @@
       "name": "Starnet (480p)",
       "url": "https://5a1178b42cc03.streamlock.net/8220/8220/playlist.m3u8",
       "reason": "HTTP 404"
+    },
+    {
+      "name": "Sun Surya HD (1080p)",
+      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
@@ -1454,17 +1449,17 @@
     {
       "name": "El-Heddaf TV (1080p)",
       "url": "https://live.elheddaftv.com:8081/elheddaftv/index.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 404"
     },
     {
       "name": "DeporTV (1080p)",
       "url": "http://158.172.155.130:8000/play/a09y/index.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 403"
     },
     {
       "name": "ESPN Premium HD (1080p)",
       "url": "http://158.172.155.130:8000/play/a0ao/index.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 403"
     },
     {
       "name": "Fox Sports (1080p)",
@@ -1474,7 +1469,7 @@
     {
       "name": "Fox Sports (1080p)",
       "url": "http://158.172.155.130:8000/play/a09x/index.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 403"
     },
     {
       "name": "Racing.com (720p)",
@@ -1629,7 +1624,7 @@
     {
       "name": "江苏体育 (576p)",
       "url": "http://183.207.248.71/gitv/live1/G_JSTY/G_JSTY",
-      "reason": "TimeoutError"
+      "reason": "URLError"
     },
     {
       "name": "江苏体育 (576p)",
@@ -1669,7 +1664,7 @@
     {
       "name": "Alfa Sport (1080p) [Not 24/7]",
       "url": "https://dev.aftermind.xyz/edge-hls/unitrust/alfasports/index.m3u8?token=8TXWzhY3h6jrzqEqx",
-      "reason": "HTTP 521"
+      "reason": "HTTP 403"
     },
     {
       "name": "Sporty TV",
@@ -1989,12 +1984,12 @@
     {
       "name": "M-Net Sport (720p)",
       "url": "http://ares.mnet.mk/hls/mnet-sport.m3u8",
-      "reason": "URLError"
+      "reason": "not a valid HLS manifest"
     },
     {
       "name": "M-Net Sport",
       "url": "https://live.mnet.mk/hls/mnet-sport.m3u8",
-      "reason": "not a valid HLS manifest"
+      "reason": "HTTP 500"
     },
     {
       "name": "One Golf (720p)",
