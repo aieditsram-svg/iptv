@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-01 11:01 UTC",
-  "fingerprint": "3910e187749db8e43e9270dd95826776",
-  "total": 2403,
-  "working": 2013,
-  "in_grace_period": 56,
-  "dead": 390,
-  "hd_channels": 869,
+  "updated_at": "2026-12-02 08:33 UTC",
+  "fingerprint": "eee4273f26bee3d8a7132a03cc754d26",
+  "total": 2379,
+  "working": 1995,
+  "in_grace_period": 50,
+  "dead": 384,
+  "hd_channels": 867,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -62,15 +62,10 @@
       "working": 12,
       "hd": 1
     },
-    "Dutch": {
-      "total": 4,
-      "working": 0,
-      "hd": 0
-    },
     "English": {
-      "total": 286,
-      "working": 227,
-      "hd": 115
+      "total": 273,
+      "working": 226,
+      "hd": 116
     },
     "Estonian": {
       "total": 1,
@@ -79,8 +74,8 @@
     },
     "French": {
       "total": 19,
-      "working": 13,
-      "hd": 10
+      "working": 11,
+      "hd": 9
     },
     "German": {
       "total": 18,
@@ -103,9 +98,9 @@
       "hd": 9
     },
     "Hindi": {
-      "total": 714,
+      "total": 713,
       "working": 640,
-      "hd": 239
+      "hd": 238
     },
     "Hungarian": {
       "total": 11,
@@ -119,7 +114,7 @@
     },
     "Italian": {
       "total": 24,
-      "working": 14,
+      "working": 15,
       "hd": 9
     },
     "Kannada": {
@@ -148,9 +143,9 @@
       "hd": 0
     },
     "Malayalam": {
-      "total": 143,
-      "working": 132,
-      "hd": 55
+      "total": 145,
+      "working": 133,
+      "hd": 56
     },
     "Marathi": {
       "total": 45,
@@ -169,13 +164,13 @@
     },
     "Other": {
       "total": 46,
-      "working": 31,
-      "hd": 17
+      "working": 30,
+      "hd": 16
     },
     "Polish": {
       "total": 10,
-      "working": 4,
-      "hd": 1
+      "working": 6,
+      "hd": 3
     },
     "Portuguese": {
       "total": 28,
@@ -188,13 +183,13 @@
       "hd": 56
     },
     "Romanian": {
-      "total": 33,
-      "working": 32,
+      "total": 31,
+      "working": 31,
       "hd": 5
     },
     "Russian": {
-      "total": 54,
-      "working": 23,
+      "total": 51,
+      "working": 20,
       "hd": 13
     },
     "Santali": {
@@ -209,7 +204,7 @@
     },
     "Slovak": {
       "total": 17,
-      "working": 17,
+      "working": 7,
       "hd": 1
     },
     "Slovenian": {
@@ -218,9 +213,9 @@
       "hd": 0
     },
     "Spanish": {
-      "total": 106,
-      "working": 56,
-      "hd": 41
+      "total": 105,
+      "working": 50,
+      "hd": 36
     },
     "Swedish": {
       "total": 1,
@@ -233,9 +228,9 @@
       "hd": 71
     },
     "Telugu": {
-      "total": 184,
+      "total": 181,
       "working": 169,
-      "hd": 62
+      "hd": 63
     },
     "Thai": {
       "total": 1,
@@ -244,8 +239,8 @@
     },
     "Turkish": {
       "total": 13,
-      "working": 5,
-      "hd": 5
+      "working": 6,
+      "hd": 6
     },
     "Ukrainian": {
       "total": 15,
@@ -309,8 +304,8 @@
       "working": 8
     },
     "Entertainment": {
-      "total": 265,
-      "working": 237
+      "total": 266,
+      "working": 238
     },
     "General": {
       "total": 196,
@@ -329,15 +324,15 @@
       "working": 18
     },
     "Movies": {
-      "total": 129,
+      "total": 128,
       "working": 111
     },
     "Music": {
-      "total": 137,
+      "total": 136,
       "working": 120
     },
     "News": {
-      "total": 767,
+      "total": 766,
       "working": 716
     },
     "Outdoor": {
@@ -357,8 +352,8 @@
       "working": 2
     },
     "Sports": {
-      "total": 571,
-      "working": 341
+      "total": 549,
+      "working": 322
     },
     "Travel": {
       "total": 6,
@@ -482,6 +477,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "CCTV Kunnamkulam (720p) [Not 24/7]",
+      "url": "https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/chunks.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Chintpurni Live (360p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HCHINTPURNILIVE/index.m3u8",
       "reason": "HTTP 404"
@@ -553,11 +553,6 @@
     },
     {
       "name": "ETV Cinema HD (1080p)",
-      "url": "https://d27zlkxhgwrfgo.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_CINEMA_H264_cloud_in/index.m3u8",
-      "reason": "URLError"
-    },
-    {
-      "name": "ETV Cinema HD (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/ETVCINEMA/index.m3u8",
       "reason": "HTTP 404"
     },
@@ -573,18 +568,8 @@
     },
     {
       "name": "ETV Plus HD (1080p)",
-      "url": "https://d12ee3o8yfkkhd.cloudfront.net/c6a4b411295f47f48c908d2ac0605bad/index.m3u8",
-      "reason": "URLError"
-    },
-    {
-      "name": "ETV Plus HD (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/ETVPLUS/index.m3u8",
       "reason": "HTTP 404"
-    },
-    {
-      "name": "ETV Telangana (1080p)",
-      "url": "https://d37d7pfp7vjqhh.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_TS_H264_cloud_in/index.m3u8",
-      "reason": "URLError"
     },
     {
       "name": "ETV Telangana (1080p)",
@@ -619,7 +604,7 @@
     {
       "name": "FashionTV (576p)",
       "url": "https://samitaorigin.tangotv.in/FASHIONTV/SAMITAORIGIN/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "TimeoutError"
     },
     {
       "name": "Fast1 (576p)",
@@ -1112,11 +1097,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "YRF Music (1080p)",
-      "url": "https://d14c63magvk61v.cloudfront.net/strm/channels/yrfmusic/master.m3u8",
-      "reason": "URLError"
-    },
-    {
       "name": "Zee Bharat (576p)",
       "url": "https://fta.ektv.in/live/244/master.m3u8",
       "reason": "HTTP 404"
@@ -1200,6 +1180,11 @@
       "name": "TNT Sports SD (576p)",
       "url": "http://181.78.79.131:8000/play/a0mo",
       "reason": "TimeoutError"
+    },
+    {
+      "name": "Fast Sports 1 (1080p)",
+      "url": "http://s7.merlive.am/Fastsports/index.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "Racing.com (720p)",
@@ -1417,13 +1402,13 @@
       "reason": "HTTP 400"
     },
     {
-      "name": "Tigo Sports (1080p)",
-      "url": "http://45.167.2.101:8000/play/a0pp/index.m3u8",
-      "reason": "URLError"
-    },
-    {
       "name": "Go3 Sport 1 (1080p)",
       "url": "http://stream.mcquack.net/416/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Canal+ Sport (1080p) [Geo-blocked]",
+      "url": "http://tv.streambox.fr/live/testlivestream/testlivestream/31.m3u8",
       "reason": "HTTP 403"
     },
     {
@@ -1455,6 +1440,11 @@
       "name": "Eurosport 2 Turkiye",
       "url": "https://andro.mangeinde4.lat/checklist/androstreamlivees2.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "Golf + (1080p) [Geo-blocked]",
+      "url": "http://tv.streambox.fr/live/testlivestream/testlivestream/49.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Sky Sport F1",
@@ -1524,22 +1514,17 @@
     {
       "name": "Horse TV (576p)",
       "url": "https://cdn78-at.azotosolutions.com/cdnedge39/Canale4/master.m3u8",
-      "reason": "TimeoutError"
+      "reason": "URLError"
     },
     {
       "name": "Nautical Channel (576p)",
       "url": "https://cdn78-at.azotosolutions.com/cdnedge39/Canale2/master.m3u8",
-      "reason": "TimeoutError"
+      "reason": "URLError"
     },
     {
       "name": "Radio TV Serie A",
       "url": "https://legaseriea-live-prd.cdn.netrw.it/out/v1/s-prd/ch-01-prd-s-v2/hls-ch-01-prd-s-hd/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Sky Sport F1",
-      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F22890389722acc4573933d",
-      "reason": "HTTP 429"
     },
     {
       "name": "Sportitalia (1080p)",
@@ -1647,69 +1632,9 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "ESPN (360p)",
-      "url": "https://lb.iptvnetwork.net/ls28/10041/playlist.m3u8",
-      "reason": "URLError"
-    },
-    {
-      "name": "ESPN 2 (360p)",
-      "url": "https://lb.iptvnetwork.net/ls28/10042/playlist.m3u8",
-      "reason": "URLError"
-    },
-    {
-      "name": "ESPN 3",
-      "url": "https://lb.iptvnetwork.net/ls28/10043/playlist.m3u8",
-      "reason": "URLError"
-    },
-    {
-      "name": "ESPN 4",
-      "url": "https://lb.iptvnetwork.net/ls28/10044/playlist.m3u8",
-      "reason": "URLError"
-    },
-    {
       "name": "FightBox Poland (576p)",
       "url": "http://205.237.104.26:8080/stream/356/index.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "Sky Sport 1",
-      "url": "http://37.49.224.5/stream/44/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Sky Sport 2",
-      "url": "http://37.49.224.5/stream/45/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Sky Sport 3",
-      "url": "http://37.49.224.5/stream/46/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Sky Sport 4",
-      "url": "http://37.49.224.5/stream/51/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Sky Sport 7",
-      "url": "http://37.49.224.5/stream/50/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Sky Sport 8",
-      "url": "http://37.49.224.5/stream/70/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Sky Sport 9",
-      "url": "http://37.49.224.5/stream/52/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Sky Sport Select",
-      "url": "http://37.49.224.5/stream/53/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Arena Sport Premium M1",
@@ -1797,16 +1722,6 @@
       "reason": "URLError"
     },
     {
-      "name": "Eurosport 3 Polska (1080p)",
-      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F5121596371c5191ed9b35",
-      "reason": "HTTP 429"
-    },
-    {
-      "name": "Eurosport 4 Polska (1080p)",
-      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2896573317d9d69e0e2d72",
-      "reason": "HTTP 429"
-    },
-    {
       "name": "Polsat Sport Fight",
       "url": "http://92.114.85.87:8016/play/a00b/index.m3u8",
       "reason": "HTTP 404"
@@ -1847,9 +1762,9 @@
       "reason": "HTTP 503"
     },
     {
-      "name": "Voyo Sport 1 (1080i)",
-      "url": "https://vip-acasatv.online:25463/lrZuGxAuP3/6782859900/16677.m3u8",
-      "reason": "HTTP 404"
+      "name": "Boks TV (576p)",
+      "url": "http://s7.merlive.am/BoxTV/index.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "Boks TV (576p)",
@@ -1912,6 +1827,16 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Match! Premier (576p)",
+      "url": "http://s7.merlive.am/matchpremier/index.m3u8",
+      "reason": "URLError"
+    },
+    {
+      "name": "Match! Strana (576p)",
+      "url": "http://s7.merlive.am/matchstrana/index.m3u8",
+      "reason": "URLError"
+    },
+    {
       "name": "Match! Strana (576p)",
       "url": "http://stream.mcquack.net/143/index.m3u8",
       "reason": "HTTP 403"
@@ -1952,11 +1877,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Russian Extreme Ultra (1440p)",
-      "url": "http://46.53.200.153:7777/play/test_krask1/index.m3u8",
-      "reason": "URLError"
-    },
-    {
       "name": "UDAR (1080p)",
       "url": "http://5.188.159.128:8070/udar/index.m3u8",
       "reason": "HTTP 404"
@@ -1965,11 +1885,6 @@
       "name": "UDAR (1080p)",
       "url": "http://stream.mcquack.net/279/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "viju+ Sport (576p)",
-      "url": "http://46.53.200.153:7777/play/Viasat_Sport/index.m3u8",
-      "reason": "URLError"
     },
     {
       "name": "viju+ Sport (576p)",
@@ -1982,14 +1897,59 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "viju+ Sport HD (1080p)",
-      "url": "http://46.53.200.153:7777/play/a01l/index.m3u8",
-      "reason": "URLError"
-    },
-    {
       "name": "SOS Kanal Plus (720p)",
       "url": "https://53be5ef2d13aa.streamlock.net/soskanalplus/soskanalplus.stream/playlist.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "Canal+ Sport 2 SK",
+      "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport2/live_fullhd?offsetSeconds=0",
+      "reason": "HTTP 400"
+    },
+    {
+      "name": "Canal+ Sport 3 SK",
+      "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport3/live_fullhd?offsetSeconds=0",
+      "reason": "HTTP 400"
+    },
+    {
+      "name": "Canal+ Sport 4 SK",
+      "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport4/live_fullhd?offsetSeconds=0",
+      "reason": "HTTP 400"
+    },
+    {
+      "name": "Canal+ Sport 5 SK",
+      "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport5/live_fullhd?offsetSeconds=0",
+      "reason": "HTTP 400"
+    },
+    {
+      "name": "Canal+ Sport 6 SK",
+      "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport6/live_fullhd?offsetSeconds=0",
+      "reason": "HTTP 400"
+    },
+    {
+      "name": "Canal+ Sport 7 SK",
+      "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport7/live_fullhd?offsetSeconds=0",
+      "reason": "HTTP 400"
+    },
+    {
+      "name": "Canal+ Sport 8 SK",
+      "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport8/live_fullhd?offsetSeconds=0",
+      "reason": "HTTP 400"
+    },
+    {
+      "name": "Canal+ Sport SK",
+      "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport/live_fullhd?offsetSeconds=0",
+      "reason": "HTTP 400"
+    },
+    {
+      "name": "Sport 1",
+      "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-sport1-sk/live_fullhd",
+      "reason": "HTTP 400"
+    },
+    {
+      "name": "Sport 2",
+      "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-sport2-sk/live_fullhd",
+      "reason": "HTTP 400"
     },
     {
       "name": "Arena Sport 1 Premium",
@@ -2015,11 +1975,6 @@
       "name": "Futbol (1080p)",
       "url": "https://live.teleradiocom.tj/8/3m.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "beIN Sports 1 Turk (1080p)",
-      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F300113394ceebba66c8ad",
-      "reason": "HTTP 429"
     },
     {
       "name": "beIN Sports 1 Turk",
@@ -2177,26 +2132,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "TNT Sports 1",
-      "url": "http://37.49.224.5/stream/1/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "TNT Sports 2",
-      "url": "http://37.49.224.5/stream/2/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "TNT Sports 3",
-      "url": "http://37.49.224.5/stream/3/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "TNT Sports 4",
-      "url": "http://37.49.224.5/stream/4/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "DSports (1080p)",
       "url": "http://38.187.7.252:8000/play/a03d/index.m3u8",
       "reason": "URLError"
@@ -2304,6 +2239,36 @@
     {
       "name": "Willow (720p) [Geo-blocked]",
       "url": "https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "ESPN Latin America (1080p)",
+      "url": "https://360tv-live1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "ESPN 3 Latin America (1080p)",
+      "url": "https://360tv-live1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "ESPN 4 Latin America (1080p)",
+      "url": "https://360tv-live1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "ESPN 5 Latin America (1080p)",
+      "url": "https://360tv-live1.boldmss.com/ESPN_5/ESPN_5.isml/ESPN_5.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "ESPN 6 Latin America (1080p)",
+      "url": "https://360tv-live1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "ESPN 7 Latin America (1080p)",
+      "url": "https://360tv-live1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8",
       "reason": "HTTP 403"
     },
     {
