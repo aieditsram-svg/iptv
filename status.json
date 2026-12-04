@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-04 15:58 UTC",
-  "fingerprint": "fea787e8d38e6ca73c438806cde436e1",
+  "updated_at": "2026-12-04 22:57 UTC",
+  "fingerprint": "12691524c629d98a3e79bd3a25bc853a",
   "total": 2386,
-  "working": 1979,
-  "in_grace_period": 38,
-  "dead": 407,
-  "hd_channels": 858,
+  "working": 1975,
+  "in_grace_period": 32,
+  "dead": 411,
+  "hd_channels": 855,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -29,7 +29,7 @@
     },
     "Bengali": {
       "total": 102,
-      "working": 88,
+      "working": 90,
       "hd": 45
     },
     "Bhojpuri": {
@@ -64,8 +64,8 @@
     },
     "English": {
       "total": 274,
-      "working": 225,
-      "hd": 115
+      "working": 226,
+      "hd": 116
     },
     "Estonian": {
       "total": 1,
@@ -89,8 +89,8 @@
     },
     "Gujarati": {
       "total": 48,
-      "working": 46,
-      "hd": 20
+      "working": 45,
+      "hd": 19
     },
     "Hebrew": {
       "total": 9,
@@ -144,7 +144,7 @@
     },
     "Malayalam": {
       "total": 146,
-      "working": 129,
+      "working": 130,
       "hd": 54
     },
     "Marathi": {
@@ -179,8 +179,8 @@
     },
     "Punjabi": {
       "total": 161,
-      "working": 153,
-      "hd": 56
+      "working": 149,
+      "hd": 53
     },
     "Romanian": {
       "total": 31,
@@ -189,7 +189,7 @@
     },
     "Russian": {
       "total": 51,
-      "working": 20,
+      "working": 19,
       "hd": 13
     },
     "Santali": {
@@ -215,7 +215,7 @@
     "Spanish": {
       "total": 111,
       "working": 50,
-      "hd": 38
+      "hd": 39
     },
     "Swedish": {
       "total": 1,
@@ -224,12 +224,12 @@
     },
     "Tamil": {
       "total": 162,
-      "working": 147,
-      "hd": 71
+      "working": 146,
+      "hd": 70
     },
     "Telugu": {
       "total": 181,
-      "working": 168,
+      "working": 167,
       "hd": 63
     },
     "Thai": {
@@ -269,7 +269,7 @@
     },
     "Business": {
       "total": 16,
-      "working": 13
+      "working": 12
     },
     "Classic": {
       "total": 3,
@@ -293,7 +293,7 @@
     },
     "Devotional": {
       "total": 262,
-      "working": 246
+      "working": 245
     },
     "Documentary": {
       "total": 8,
@@ -313,7 +313,7 @@
     },
     "Kids": {
       "total": 11,
-      "working": 9
+      "working": 10
     },
     "Legislative": {
       "total": 7,
@@ -329,11 +329,11 @@
     },
     "Music": {
       "total": 136,
-      "working": 118
+      "working": 117
     },
     "News": {
       "total": 766,
-      "working": 715
+      "working": 714
     },
     "Outdoor": {
       "total": 17,
@@ -353,7 +353,7 @@
     },
     "Sports": {
       "total": 556,
-      "working": 317
+      "working": 316
     },
     "Travel": {
       "total": 6,
@@ -380,6 +380,11 @@
       "name": "Aakaash Aath (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HAAKASHAATH/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "ABN Andhra Jyoti (720p)",
+      "url": "https://mumbai-edge.smartplaytv.in/ABNAJ/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "ABP News (576p)",
@@ -697,8 +702,8 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Harvest USA (576p)",
-      "url": "https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestusa/d57ffba6564caea2fee3f4085f19a098.sdp/playlist.m3u8",
+      "name": "Hebron TV (1080p)",
+      "url": "https://account20.livebox.co.in/charleshls/live.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -785,11 +790,6 @@
       "name": "Kerala Vision (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKERALAVISION/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Khushboo Bangla (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Kolkata TV (576p)",
@@ -892,6 +892,11 @@
       "reason": "URLError"
     },
     {
+      "name": "News Capital Market (1080p)",
+      "url": "https://newscapital.com/hls/stream.m3u8?token=Nc360PermanentSecureKey987",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News Nation (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWSNATION/index.m3u8",
       "reason": "HTTP 403"
@@ -910,11 +915,6 @@
       "name": "Peace of Mind TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HPEACEOFMIND/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Powran Media (720p) [Not 24/7]",
-      "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
-      "reason": "HTTP 503"
     },
     {
       "name": "Prameya News7 (576p)",
@@ -939,6 +939,21 @@
     {
       "name": "Public Music (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/publicmusickannada/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
+      "name": "Punjabi Music HD (720p)",
+      "url": "https://samitaorigin.tangotv.in/PUNJABIMUSICHD/SAMITAORIGIN/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Punjabi TV (720p)",
+      "url": "https://samitaorigin.tangotv.in/PUNJABITV/SAMITAORIGIN/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Punjabi TV (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlPUNJABITV/index.m3u8",
       "reason": "TimeoutError"
     },
     {
@@ -1010,6 +1025,11 @@
       "name": "Shemaroo Filmi Gaane (1080p)",
       "url": "https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Shree Hazur Sahibji (720p)",
+      "url": "https://samitaorigin.tangotv.in/SHREEHAZURSAHIBJI/SAMITAORIGIN/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Shubh Cinema TV (576p)",
@@ -1152,11 +1172,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "ZB Cartoon (1080p)",
-      "url": "https://server.zillarbarta.com/zbcatun/video.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Zee Bharat (576p)",
       "url": "https://fta.ektv.in/live/244/master.m3u8",
       "reason": "HTTP 404"
@@ -1219,7 +1234,7 @@
     {
       "name": "DeporTV (1080p)",
       "url": "http://158.172.155.130:8000/play/a09y/index.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 403"
     },
     {
       "name": "ESPN Premium",
@@ -1229,7 +1244,7 @@
     {
       "name": "ESPN Premium HD (1080p)",
       "url": "http://158.172.155.130:8000/play/a0ao/index.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 403"
     },
     {
       "name": "Fox Sports (1080p)",
@@ -1239,12 +1254,17 @@
     {
       "name": "Fox Sports (1080p)",
       "url": "http://158.172.155.130:8000/play/a09x/index.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 403"
     },
     {
       "name": "TNT Sports SD (576p)",
       "url": "http://181.78.79.131:8000/play/a0mo",
       "reason": "TimeoutError"
+    },
+    {
+      "name": "TyC Sports",
+      "url": "https://live-04-11-tyc-app-web.vodgc.net/tyc24/index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Fast Sports 1 (1080p)",
@@ -1847,11 +1867,6 @@
       "reason": "URLError"
     },
     {
-      "name": "WAPA-TV 4.2 (720p) [Not 24/7]",
-      "url": "https://wapa.hostless.app/WAPA-TV-4-2.m3u8",
-      "reason": "HTTP 503"
-    },
-    {
       "name": "beIN Sports 1 France (720p)",
       "url": "http://92.118.39.47:8081/bein1fr/index.m3u8",
       "reason": "URLError"
@@ -1875,6 +1890,11 @@
       "name": "Extreme Sports Channel (576p)",
       "url": "https://fs.uplink.kz/extreme_sports/mono.m3u8?token=onlinetv",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "FON TV (1080p)",
+      "url": "https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8",
+      "reason": "not a valid HLS manifest"
     },
     {
       "name": "KHL (576p)",
