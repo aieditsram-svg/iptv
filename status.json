@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-03 10:36 UTC",
-  "fingerprint": "29a48f632535be83d5a3bcd2616efd23",
-  "total": 2379,
-  "working": 1981,
-  "in_grace_period": 223,
+  "updated_at": "2026-12-04 07:14 UTC",
+  "fingerprint": "d096547d326c9c2970226d8678bcf387",
+  "total": 2386,
+  "working": 1988,
+  "in_grace_period": 46,
   "dead": 398,
-  "hd_channels": 832,
+  "hd_channels": 865,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -20,7 +20,7 @@
     "Assamese": {
       "total": 44,
       "working": 43,
-      "hd": 13
+      "hd": 14
     },
     "Belarusian": {
       "total": 2,
@@ -29,13 +29,13 @@
     },
     "Bengali": {
       "total": 102,
-      "working": 91,
-      "hd": 45
+      "working": 89,
+      "hd": 46
     },
     "Bhojpuri": {
       "total": 33,
       "working": 31,
-      "hd": 12
+      "hd": 13
     },
     "Bulgarian": {
       "total": 7,
@@ -63,9 +63,9 @@
       "hd": 1
     },
     "English": {
-      "total": 273,
-      "working": 225,
-      "hd": 114
+      "total": 274,
+      "working": 226,
+      "hd": 116
     },
     "Estonian": {
       "total": 1,
@@ -75,7 +75,7 @@
     "French": {
       "total": 19,
       "working": 11,
-      "hd": 9
+      "hd": 8
     },
     "German": {
       "total": 18,
@@ -90,7 +90,7 @@
     "Gujarati": {
       "total": 48,
       "working": 46,
-      "hd": 19
+      "hd": 20
     },
     "Hebrew": {
       "total": 9,
@@ -98,9 +98,9 @@
       "hd": 9
     },
     "Hindi": {
-      "total": 713,
-      "working": 633,
-      "hd": 227
+      "total": 712,
+      "working": 634,
+      "hd": 236
     },
     "Hungarian": {
       "total": 11,
@@ -119,8 +119,8 @@
     },
     "Kannada": {
       "total": 69,
-      "working": 64,
-      "hd": 24
+      "working": 63,
+      "hd": 27
     },
     "Konkani": {
       "total": 3,
@@ -143,14 +143,14 @@
       "hd": 0
     },
     "Malayalam": {
-      "total": 145,
-      "working": 133,
+      "total": 146,
+      "working": 132,
       "hd": 56
     },
     "Marathi": {
       "total": 45,
-      "working": 44,
-      "hd": 18
+      "working": 43,
+      "hd": 19
     },
     "Nepali": {
       "total": 6,
@@ -163,9 +163,9 @@
       "hd": 12
     },
     "Other": {
-      "total": 46,
-      "working": 30,
-      "hd": 16
+      "total": 47,
+      "working": 31,
+      "hd": 17
     },
     "Polish": {
       "total": 10,
@@ -180,7 +180,7 @@
     "Punjabi": {
       "total": 161,
       "working": 153,
-      "hd": 51
+      "hd": 55
     },
     "Romanian": {
       "total": 31,
@@ -213,9 +213,9 @@
       "hd": 0
     },
     "Spanish": {
-      "total": 105,
-      "working": 45,
-      "hd": 34
+      "total": 111,
+      "working": 51,
+      "hd": 39
     },
     "Swedish": {
       "total": 1,
@@ -224,13 +224,13 @@
     },
     "Tamil": {
       "total": 162,
-      "working": 148,
-      "hd": 67
+      "working": 147,
+      "hd": 71
     },
     "Telugu": {
       "total": 181,
-      "working": 169,
-      "hd": 61
+      "working": 168,
+      "hd": 63
     },
     "Thai": {
       "total": 1,
@@ -285,7 +285,7 @@
     },
     "Cricket": {
       "total": 22,
-      "working": 15
+      "working": 14
     },
     "Culture": {
       "total": 16,
@@ -304,8 +304,8 @@
       "working": 8
     },
     "Entertainment": {
-      "total": 266,
-      "working": 235
+      "total": 267,
+      "working": 238
     },
     "General": {
       "total": 196,
@@ -313,7 +313,7 @@
     },
     "Kids": {
       "total": 11,
-      "working": 11
+      "working": 10
     },
     "Legislative": {
       "total": 7,
@@ -324,7 +324,7 @@
       "working": 18
     },
     "Movies": {
-      "total": 128,
+      "total": 127,
       "working": 108
     },
     "Music": {
@@ -333,7 +333,7 @@
     },
     "News": {
       "total": 766,
-      "working": 716
+      "working": 715
     },
     "Outdoor": {
       "total": 17,
@@ -352,8 +352,8 @@
       "working": 2
     },
     "Sports": {
-      "total": 549,
-      "working": 316
+      "total": 556,
+      "working": 322
     },
     "Travel": {
       "total": 6,
@@ -385,6 +385,11 @@
       "name": "ABP News (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/326226352?profile=pass",
       "reason": "RemoteDisconnected"
+    },
+    {
+      "name": "AJ Net News (576p)",
+      "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "AKD Calcutta News (576p)",
@@ -520,11 +525,6 @@
       "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Dangal 2 (576p)",
-      "url": "https://tvsen3.aynaott.com/8KfZvBYS/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Dangal TV (576p)",
@@ -667,11 +667,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Goldmines Movies (576p)",
-      "url": "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Good News Today (720p)",
       "url": "https://aajtaklive.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3196cced-ce29-4219-9809-f07ccdaa02b9/vglive-sk-848805/master.m3u8",
       "reason": "HTTP 404"
@@ -787,6 +782,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Khushboo Bangla (576p) [Geo-blocked]",
+      "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Kolkata TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKOLKATATV/index.m3u8",
       "reason": "HTTP 403"
@@ -897,6 +897,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Nickelodeon",
+      "url": "http://103.148.210.190:8000/play/a0zu",
+      "reason": "URLError"
+    },
+    {
       "name": "Peace of Mind TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HPEACEOFMIND/index.m3u8",
       "reason": "HTTP 403"
@@ -997,16 +1002,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Shubh Cinema TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSHUBHCINEMA/index.m3u8",
       "reason": "HTTP 403"
@@ -1035,6 +1030,11 @@
       "name": "Sony Aath (576p)",
       "url": "http://103.165.93.31:8095/sonyAath/index.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "Sony Sports Ten 3 Hindi (1080p)",
+      "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Spondon (1080p)",
@@ -1229,7 +1229,7 @@
     {
       "name": "Fast Sports 1 (1080p)",
       "url": "http://s7.merlive.am/Fastsports/index.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 403"
     },
     {
       "name": "Racing.com (720p)",
@@ -1379,7 +1379,7 @@
     {
       "name": "CCTV-5+",
       "url": "https://myip.pdtvhd.com/Sports/streams/CCTV5pul.m3u8",
-      "reason": "HTTP 500"
+      "reason": "HTTP 502"
     },
     {
       "name": "CCTV-16 (1080p)",
@@ -1759,7 +1759,7 @@
     {
       "name": "L1 Max",
       "url": "https://cablered.iptvperu.tv:1936/cablered/liga1max.stream/playlist.m3u8",
-      "reason": "HTTP 403"
+      "reason": "HTTP 404"
     },
     {
       "name": "Movistar Deportes (1080p)",
@@ -1819,7 +1819,7 @@
     {
       "name": "Boks TV (576p)",
       "url": "http://s7.merlive.am/BoxTV/index.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 403"
     },
     {
       "name": "Boks TV (576p)",
@@ -1884,12 +1884,12 @@
     {
       "name": "Match! Premier (576p)",
       "url": "http://s7.merlive.am/matchpremier/index.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 403"
     },
     {
       "name": "Match! Strana (576p)",
       "url": "http://s7.merlive.am/matchstrana/index.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 403"
     },
     {
       "name": "Match! Strana (576p)",
