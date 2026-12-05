@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-05 03:59 UTC",
-  "fingerprint": "763f138a29c94bd194904c3678985dcb",
+  "updated_at": "2026-12-05 12:56 UTC",
+  "fingerprint": "8ee77111fd3f658a27bdfbcde6c68188",
   "total": 2392,
-  "working": 1975,
-  "in_grace_period": 33,
-  "dead": 417,
-  "hd_channels": 857,
+  "working": 1977,
+  "in_grace_period": 25,
+  "dead": 415,
+  "hd_channels": 863,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -29,13 +29,13 @@
     },
     "Bengali": {
       "total": 102,
-      "working": 89,
-      "hd": 45
+      "working": 90,
+      "hd": 46
     },
     "Bhojpuri": {
       "total": 33,
       "working": 31,
-      "hd": 13
+      "hd": 12
     },
     "Bulgarian": {
       "total": 7,
@@ -65,7 +65,7 @@
     "English": {
       "total": 274,
       "working": 226,
-      "hd": 115
+      "hd": 117
     },
     "Estonian": {
       "total": 1,
@@ -100,7 +100,7 @@
     "Hindi": {
       "total": 712,
       "working": 632,
-      "hd": 234
+      "hd": 235
     },
     "Hungarian": {
       "total": 11,
@@ -149,8 +149,8 @@
     },
     "Malayalam": {
       "total": 146,
-      "working": 129,
-      "hd": 53
+      "working": 130,
+      "hd": 55
     },
     "Marathi": {
       "total": 45,
@@ -190,7 +190,7 @@
     "Romanian": {
       "total": 31,
       "working": 26,
-      "hd": 4
+      "hd": 5
     },
     "Russian": {
       "total": 51,
@@ -314,7 +314,7 @@
     },
     "General": {
       "total": 196,
-      "working": 178
+      "working": 179
     },
     "Kids": {
       "total": 11,
@@ -334,7 +334,7 @@
     },
     "Music": {
       "total": 136,
-      "working": 116
+      "working": 117
     },
     "News": {
       "total": 766,
@@ -629,7 +629,7 @@
     {
       "name": "FashionTV (576p)",
       "url": "https://mumt01.tangotv.in/O5aw8Zn3FASHIONTV/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "TimeoutError"
     },
     {
       "name": "FashionTV (576p)",
@@ -857,6 +857,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "MNTV (1080p)",
+      "url": "https://mntv.livebox.co.in/mntvhls/live.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "MTV International (576p)",
       "url": "https://yupp-music.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/index.m3u8",
       "reason": "HTTP 403"
@@ -982,11 +987,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Raj TV (1080p)",
-      "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "RDX Goa (720p) [Geo-blocked]",
       "url": "https://g5nl6xoalpq6-hls-live.5centscdn.com/rdxgoa/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8",
       "reason": "HTTP 401"
@@ -1025,11 +1025,6 @@
       "name": "Sangeet Bangla (576p)",
       "url": "http://103.165.93.31:8095/sangeetBangla/index.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "Sangeet Bangla (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Sansad TV 1 HD (1080p)",
@@ -1184,11 +1179,6 @@
     {
       "name": "Vasanth TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/VasanthTV/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "VCV (720p) [Not 24/7]",
-      "url": "https://5a1178b42cc03.streamlock.net/8210/8210/playlist.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -2034,7 +2024,7 @@
     {
       "name": "UDAR (1080p)",
       "url": "http://5.188.159.128:8070/udar/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "HTTP 404"
     },
     {
       "name": "UDAR (1080p)",
