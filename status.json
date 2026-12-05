@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-05 12:56 UTC",
-  "fingerprint": "8ee77111fd3f658a27bdfbcde6c68188",
+  "updated_at": "2026-12-05 20:59 UTC",
+  "fingerprint": "70827dc6f97f90f9bc989fbc5a9193d8",
   "total": 2392,
-  "working": 1977,
-  "in_grace_period": 25,
-  "dead": 415,
-  "hd_channels": 863,
+  "working": 1974,
+  "in_grace_period": 40,
+  "dead": 418,
+  "hd_channels": 856,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -30,7 +30,7 @@
     "Bengali": {
       "total": 102,
       "working": 90,
-      "hd": 46
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 33,
@@ -99,8 +99,8 @@
     },
     "Hindi": {
       "total": 712,
-      "working": 632,
-      "hd": 235
+      "working": 630,
+      "hd": 233
     },
     "Hungarian": {
       "total": 11,
@@ -149,13 +149,13 @@
     },
     "Malayalam": {
       "total": 146,
-      "working": 130,
-      "hd": 55
+      "working": 129,
+      "hd": 54
     },
     "Marathi": {
       "total": 45,
       "working": 43,
-      "hd": 19
+      "hd": 18
     },
     "Nepali": {
       "total": 6,
@@ -235,7 +235,7 @@
     "Telugu": {
       "total": 181,
       "working": 167,
-      "hd": 63
+      "hd": 62
     },
     "Thai": {
       "total": 1,
@@ -330,7 +330,7 @@
     },
     "Movies": {
       "total": 127,
-      "working": 108
+      "working": 107
     },
     "Music": {
       "total": 136,
@@ -338,7 +338,7 @@
     },
     "News": {
       "total": 766,
-      "working": 712
+      "working": 710
     },
     "Outdoor": {
       "total": 17,
@@ -677,6 +677,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Goldmines Movies (576p)",
+      "url": "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Good News Today (720p)",
       "url": "https://aajtaklive.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3196cced-ce29-4219-9809-f07ccdaa02b9/vglive-sk-848805/master.m3u8",
       "reason": "HTTP 404"
@@ -882,6 +887,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "News 1 India (576p)",
+      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News 1st (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWS1STKANNADA/index.m3u8",
       "reason": "HTTP 403"
@@ -990,6 +1000,11 @@
       "name": "RDX Goa (720p) [Geo-blocked]",
       "url": "https://g5nl6xoalpq6-hls-live.5centscdn.com/rdxgoa/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8",
       "reason": "HTTP 401"
+    },
+    {
+      "name": "Real News Kerala (1080p) [Not 24/7]",
+      "url": "https://bk7l298nyx53-hls-live.5centscdn.com/realnews/e7dee419f91aa9e65939d3677fb9c4f5.sdp/playlist.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "Republic Business (576p) [Geo-blocked]",
