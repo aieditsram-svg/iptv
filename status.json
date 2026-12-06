@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-06 02:04 UTC",
-  "fingerprint": "47228becb884bb0dc6cacb8e4da76d7e",
+  "updated_at": "2026-12-06 10:14 UTC",
+  "fingerprint": "a4b5e3315e7a38bda773de8716ad5237",
   "total": 2404,
-  "working": 1985,
-  "in_grace_period": 45,
-  "dead": 419,
-  "hd_channels": 858,
+  "working": 1983,
+  "in_grace_period": 31,
+  "dead": 421,
+  "hd_channels": 861,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -30,12 +30,12 @@
     "Bengali": {
       "total": 102,
       "working": 90,
-      "hd": 44
+      "hd": 46
     },
     "Bhojpuri": {
       "total": 34,
-      "working": 31,
-      "hd": 12
+      "working": 32,
+      "hd": 13
     },
     "Bulgarian": {
       "total": 7,
@@ -99,7 +99,7 @@
     },
     "Hindi": {
       "total": 720,
-      "working": 638,
+      "working": 639,
       "hd": 235
     },
     "Hungarian": {
@@ -150,12 +150,12 @@
     "Malayalam": {
       "total": 146,
       "working": 128,
-      "hd": 53
+      "hd": 54
     },
     "Marathi": {
       "total": 45,
       "working": 43,
-      "hd": 18
+      "hd": 19
     },
     "Nepali": {
       "total": 6,
@@ -170,7 +170,7 @@
     "Other": {
       "total": 47,
       "working": 31,
-      "hd": 17
+      "hd": 15
     },
     "Polish": {
       "total": 10,
@@ -179,8 +179,8 @@
     },
     "Portuguese": {
       "total": 27,
-      "working": 7,
-      "hd": 7
+      "working": 6,
+      "hd": 6
     },
     "Punjabi": {
       "total": 161,
@@ -209,7 +209,7 @@
     },
     "Slovak": {
       "total": 17,
-      "working": 7,
+      "working": 6,
       "hd": 1
     },
     "Slovenian": {
@@ -234,8 +234,8 @@
     },
     "Telugu": {
       "total": 182,
-      "working": 168,
-      "hd": 63
+      "working": 167,
+      "hd": 64
     },
     "Thai": {
       "total": 1,
@@ -254,7 +254,7 @@
     },
     "Urdu": {
       "total": 27,
-      "working": 23,
+      "working": 24,
       "hd": 7
     },
     "Vietnamese": {
@@ -298,7 +298,7 @@
     },
     "Devotional": {
       "total": 264,
-      "working": 247
+      "working": 245
     },
     "Documentary": {
       "total": 8,
@@ -306,15 +306,15 @@
     },
     "Education": {
       "total": 8,
-      "working": 7
+      "working": 6
     },
     "Entertainment": {
       "total": 269,
-      "working": 235
+      "working": 237
     },
     "General": {
       "total": 196,
-      "working": 179
+      "working": 180
     },
     "Kids": {
       "total": 11,
@@ -358,7 +358,7 @@
     },
     "Sports": {
       "total": 563,
-      "working": 325
+      "working": 323
     },
     "Travel": {
       "total": 6,
@@ -502,6 +502,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "BVG (576p)",
+      "url": "https://mumt05.tangotv.in/87NeALx2BVG/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
       "name": "CCTV Kunnamkulam (720p) [Not 24/7]",
       "url": "https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/chunks.m3u8",
       "reason": "HTTP 404"
@@ -545,11 +550,6 @@
       "name": "DD Punjabi (576p)",
       "url": "https://fta.ektv.in/live/177/master.m3u8",
       "reason": "HTTP 404"
-    },
-    {
-      "name": "DD Urdu (576p)",
-      "url": "https://mumbai-edge.smartplaytv.in/DDUrdu/index.m3u8",
-      "reason": "TimeoutError"
     },
     {
       "name": "Dharsan TV (720p)",
@@ -707,6 +707,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Harvest USA (576p)",
+      "url": "https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestusa/d57ffba6564caea2fee3f4085f19a098.sdp/playlist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Hebron TV (1080p)",
       "url": "https://account20.livebox.co.in/charleshls/live.m3u8",
       "reason": "HTTP 404"
@@ -820,11 +825,6 @@
       "name": "Manoranjan Grand (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/1752367052?profile=pass",
       "reason": "RemoteDisconnected"
-    },
-    {
-      "name": "Manoranjan Prime (576p)",
-      "url": "https://mumt06.tangotv.in/qYyB8fXVMANORANJANPRIME/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -957,11 +957,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Periyar Vision (1080p)",
-      "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
-      "reason": "HTTP 503"
-    },
-    {
       "name": "Prameya News7 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HPRAMEYANEWS7/index.m3u8",
       "reason": "HTTP 403"
@@ -1065,6 +1060,11 @@
       "name": "Sarv Dharam Sangam (720p)",
       "url": "https://live.castmaxcloud.com/live/sdsangam2.m3u8",
       "reason": "HTTP 404"
+    },
+    {
+      "name": "Shalom (576p)",
+      "url": "https://mumt01.tangotv.in/O5aw8Zn3SHALOMTVINDIA/index.m3u8",
+      "reason": "TimeoutError"
     },
     {
       "name": "Shekinah TV (576p)",
@@ -1202,6 +1202,11 @@
       "reason": "RemoteDisconnected"
     },
     {
+      "name": "TV9 Telugu (576p)",
+      "url": "https://streams.tangotv.in/TV9TELUGU/ORIGIN/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Valam TV Dayro (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HVALAMDAIRO/index.m3u8",
       "reason": "HTTP 403"
@@ -1260,11 +1265,6 @@
       "name": "Zee South Flix (1080p)",
       "url": "https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "NDTV India (576p)",
-      "url": "http://58.147.140.106:8000/play/a0fn/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Asianet News Telugu Ⓨ",
@@ -1375,6 +1375,11 @@
       "name": "Band Sports (1080p)",
       "url": "https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Band Sports (720p)",
+      "url": "http://170.83.16.50/BAND_SPORTS/index.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "Band Sports (720p)",
@@ -1904,27 +1909,27 @@
     {
       "name": "Digi Sport 1 (576i)",
       "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fkuruk1.xn--okq6e.shop%2Fkuk1%2Fusergendx419snx12kdgwqrnd.m3u8",
-      "reason": "TimeoutError"
+      "reason": "HTTP 403"
     },
     {
       "name": "Digi Sport 2 (576i)",
       "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fkuruk1.xn--okq6e.shop%2Fkuk2%2Fusergendx0ul1ltsDx9lgcdwqrnd-got.htm",
-      "reason": "TimeoutError"
+      "reason": "HTTP 403"
     },
     {
       "name": "Prima Sport 1 HD",
       "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk1%2Fusergenrx0cir27aq-got.htm",
-      "reason": "TimeoutError"
+      "reason": "HTTP 403"
     },
     {
       "name": "Prima Sport 2 HD",
       "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk2%2Fusergenrnd0clv03fyt-got.htm",
-      "reason": "TimeoutError"
+      "reason": "HTTP 403"
     },
     {
       "name": "Prima Sport 3 HD",
       "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk3%2Fusergenrx4t0l8sybkr-got.htm",
-      "reason": "TimeoutError"
+      "reason": "HTTP 403"
     },
     {
       "name": "Boks TV (576p)",
@@ -2065,6 +2070,11 @@
       "name": "SOS Kanal Plus (720p)",
       "url": "https://53be5ef2d13aa.streamlock.net/soskanalplus/soskanalplus.stream/playlist.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "Arena Sport 2",
+      "url": "http://88.212.15.50/live/test_arenasport_dva/playlist.m3u8",
+      "reason": "HTTP 503"
     },
     {
       "name": "Canal+ Sport 2 SK",
