@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-05 20:59 UTC",
-  "fingerprint": "70827dc6f97f90f9bc989fbc5a9193d8",
-  "total": 2392,
-  "working": 1974,
-  "in_grace_period": 40,
-  "dead": 418,
-  "hd_channels": 856,
+  "updated_at": "2026-12-06 02:04 UTC",
+  "fingerprint": "47228becb884bb0dc6cacb8e4da76d7e",
+  "total": 2404,
+  "working": 1985,
+  "in_grace_period": 45,
+  "dead": 419,
+  "hd_channels": 858,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -33,7 +33,7 @@
       "hd": 44
     },
     "Bhojpuri": {
-      "total": 33,
+      "total": 34,
       "working": 31,
       "hd": 12
     },
@@ -63,9 +63,9 @@
       "hd": 1
     },
     "English": {
-      "total": 274,
+      "total": 275,
       "working": 226,
-      "hd": 117
+      "hd": 114
     },
     "Estonian": {
       "total": 1,
@@ -74,8 +74,8 @@
     },
     "French": {
       "total": 18,
-      "working": 10,
-      "hd": 8
+      "working": 11,
+      "hd": 9
     },
     "German": {
       "total": 18,
@@ -98,9 +98,9 @@
       "hd": 9
     },
     "Hindi": {
-      "total": 712,
-      "working": 630,
-      "hd": 233
+      "total": 720,
+      "working": 638,
+      "hd": 235
     },
     "Hungarian": {
       "total": 11,
@@ -149,8 +149,8 @@
     },
     "Malayalam": {
       "total": 146,
-      "working": 129,
-      "hd": 54
+      "working": 128,
+      "hd": 53
     },
     "Marathi": {
       "total": 45,
@@ -219,8 +219,8 @@
     },
     "Spanish": {
       "total": 117,
-      "working": 56,
-      "hd": 42
+      "working": 57,
+      "hd": 43
     },
     "Swedish": {
       "total": 1,
@@ -228,14 +228,14 @@
       "hd": 1
     },
     "Tamil": {
-      "total": 162,
-      "working": 145,
-      "hd": 69
+      "total": 163,
+      "working": 146,
+      "hd": 70
     },
     "Telugu": {
-      "total": 181,
-      "working": 167,
-      "hd": 62
+      "total": 182,
+      "working": 168,
+      "hd": 63
     },
     "Thai": {
       "total": 1,
@@ -297,8 +297,8 @@
       "working": 10
     },
     "Devotional": {
-      "total": 262,
-      "working": 245
+      "total": 264,
+      "working": 247
     },
     "Documentary": {
       "total": 8,
@@ -306,10 +306,10 @@
     },
     "Education": {
       "total": 8,
-      "working": 8
+      "working": 7
     },
     "Entertainment": {
-      "total": 267,
+      "total": 269,
       "working": 235
     },
     "General": {
@@ -329,16 +329,16 @@
       "working": 18
     },
     "Movies": {
-      "total": 127,
-      "working": 107
+      "total": 129,
+      "working": 108
     },
     "Music": {
-      "total": 136,
-      "working": 117
+      "total": 139,
+      "working": 121
     },
     "News": {
-      "total": 766,
-      "working": 710
+      "total": 768,
+      "working": 709
     },
     "Outdoor": {
       "total": 17,
@@ -350,15 +350,15 @@
     },
     "Science": {
       "total": 1,
-      "working": 1
+      "working": 0
     },
     "Series": {
       "total": 3,
       "working": 2
     },
     "Sports": {
-      "total": 562,
-      "working": 321
+      "total": 563,
+      "working": 325
     },
     "Travel": {
       "total": 6,
@@ -460,11 +460,6 @@
       "name": "B4U Movies (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/1547127176?profile=pass",
       "reason": "RemoteDisconnected"
-    },
-    {
-      "name": "B4U Music (1080p)",
-      "url": "https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8",
-      "reason": "URLError"
     },
     {
       "name": "B4U Music (576p)",
@@ -747,6 +742,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Indywood TV (720p)",
+      "url": "https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8",
+      "reason": "URLError"
+    },
+    {
       "name": "INews (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HINEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -822,6 +822,11 @@
       "reason": "RemoteDisconnected"
     },
     {
+      "name": "Manoranjan Prime (576p)",
+      "url": "https://mumt06.tangotv.in/qYyB8fXVMANORANJANPRIME/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Manoranjan TV (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/889274687?profile=pass",
       "reason": "RemoteDisconnected"
@@ -850,6 +855,11 @@
       "name": "MBC TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/MBCTV/index.m3u8",
       "reason": "TimeoutError"
+    },
+    {
+      "name": "MediBizTV (720p)",
+      "url": "https://43wrzjnpqoxe-hls-live.wmncdn.net/marinebiztvlive/marinebiztvlive/playlist.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "Mercy TV (576p)",
@@ -945,6 +955,11 @@
       "name": "Peace of Mind TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HPEACEOFMIND/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Periyar Vision (1080p)",
+      "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
+      "reason": "HTTP 503"
     },
     {
       "name": "Prameya News7 (576p)",
@@ -1247,6 +1262,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "NDTV India (576p)",
+      "url": "http://58.147.140.106:8000/play/a0fn/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Asianet News Telugu Ⓨ",
       "url": "https://www.youtube.com/@AsianetNewsTelugu/live",
       "reason": "returned HTML page"
@@ -1305,11 +1325,6 @@
       "name": "Fast Sports 1 (1080p)",
       "url": "http://s7.merlive.am/Fastsports/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Racing.com (720p)",
-      "url": "https://racingvic-i.akamaized.net/hls/live/598695/racingvic/index1500.m3u8",
-      "reason": "HTTP 400"
     },
     {
       "name": "Sky Racing 1 (720p) [Geo-blocked]",
@@ -1572,11 +1587,6 @@
       "reason": "URLError"
     },
     {
-      "name": "Golf + (1080p) [Geo-blocked]",
-      "url": "http://tv.streambox.fr/live/testlivestream/testlivestream/49.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
       "name": "Sky Sport F1",
       "url": "http://94.130.48.67:8042/stream/51/index.m3u8",
       "reason": "HTTP 403"
@@ -1610,11 +1620,6 @@
       "name": "Multivisión Sports (720p) [Not 24/7]",
       "url": "https://stream.digitalgt.com:3605/live/multivisionsportslive.m3u8",
       "reason": "HTTP 500"
-    },
-    {
-      "name": "Tigo Sports (1080p)",
-      "url": "http://168.196.127.137:6001/play/a0ay/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Lóverseny közvetítés (420p)",
@@ -1669,12 +1674,12 @@
     {
       "name": "Sportitalia (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:sportitaliahd.smil/playlist.m3u8",
-      "reason": "HTTP 404"
+      "reason": "HTTP 403"
     },
     {
       "name": "Sportitalia Motori (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:simotori.smil/playlist.m3u8",
-      "reason": "HTTP 404"
+      "reason": "HTTP 403"
     },
     {
       "name": "Sportitalia Solocalcio (1080p)",
@@ -1684,7 +1689,7 @@
     {
       "name": "Sportitalia Solocalcio (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:sisolocalcio.smil/playlist.m3u8",
-      "reason": "HTTP 404"
+      "reason": "HTTP 403"
     },
     {
       "name": "SuperTennis",
@@ -1899,27 +1904,27 @@
     {
       "name": "Digi Sport 1 (576i)",
       "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fkuruk1.xn--okq6e.shop%2Fkuk1%2Fusergendx419snx12kdgwqrnd.m3u8",
-      "reason": "HTTP 403"
+      "reason": "TimeoutError"
     },
     {
       "name": "Digi Sport 2 (576i)",
       "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fkuruk1.xn--okq6e.shop%2Fkuk2%2Fusergendx0ul1ltsDx9lgcdwqrnd-got.htm",
-      "reason": "HTTP 403"
+      "reason": "TimeoutError"
     },
     {
       "name": "Prima Sport 1 HD",
       "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk1%2Fusergenrx0cir27aq-got.htm",
-      "reason": "HTTP 403"
+      "reason": "TimeoutError"
     },
     {
       "name": "Prima Sport 2 HD",
       "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk2%2Fusergenrnd0clv03fyt-got.htm",
-      "reason": "HTTP 403"
+      "reason": "TimeoutError"
     },
     {
       "name": "Prima Sport 3 HD",
       "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk3%2Fusergenrx4t0l8sybkr-got.htm",
-      "reason": "HTTP 403"
+      "reason": "TimeoutError"
     },
     {
       "name": "Boks TV (576p)",
@@ -2227,14 +2232,14 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Suspilne. Sport (1080p)",
-      "url": "http://stream.mcquack.net/444/index.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
       "name": "UPL.TV",
       "url": "http://dtv.vol.net.ua/UPL-TV/index.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "Suspilne. Sport [Geo-blocked]",
+      "url": "https://cdn15.live-tv.cloud/suspilne/sport-abr/playlist.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Sharjah Sports (1080p) [Geo-blocked]",
