@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-06 18:44 UTC",
-  "fingerprint": "cebc142fc0e4f0319ef6268d92f443ba",
-  "total": 2404,
-  "working": 1982,
-  "in_grace_period": 19,
-  "dead": 422,
-  "hd_channels": 862,
+  "updated_at": "2026-12-07 00:40 UTC",
+  "fingerprint": "ad1aea8a54c27664d74e0a90b6962235",
+  "total": 2417,
+  "working": 1996,
+  "in_grace_period": 17,
+  "dead": 421,
+  "hd_channels": 868,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -29,8 +29,8 @@
     },
     "Bengali": {
       "total": 102,
-      "working": 89,
-      "hd": 46
+      "working": 88,
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 34,
@@ -61,6 +61,11 @@
       "total": 13,
       "working": 12,
       "hd": 1
+    },
+    "Danish": {
+      "total": 1,
+      "working": 1,
+      "hd": 0
     },
     "English": {
       "total": 275,
@@ -98,8 +103,8 @@
       "hd": 9
     },
     "Hindi": {
-      "total": 720,
-      "working": 639,
+      "total": 719,
+      "working": 640,
       "hd": 235
     },
     "Hungarian": {
@@ -149,7 +154,7 @@
     },
     "Malayalam": {
       "total": 146,
-      "working": 129,
+      "working": 130,
       "hd": 54
     },
     "Marathi": {
@@ -170,7 +175,7 @@
     "Other": {
       "total": 47,
       "working": 30,
-      "hd": 16
+      "hd": 17
     },
     "Polish": {
       "total": 10,
@@ -218,13 +223,13 @@
       "hd": 0
     },
     "Spanish": {
-      "total": 117,
-      "working": 57,
-      "hd": 43
+      "total": 128,
+      "working": 67,
+      "hd": 49
     },
     "Swedish": {
-      "total": 1,
-      "working": 1,
+      "total": 2,
+      "working": 2,
       "hd": 1
     },
     "Tamil": {
@@ -244,8 +249,8 @@
     },
     "Turkish": {
       "total": 13,
-      "working": 6,
-      "hd": 6
+      "working": 7,
+      "hd": 7
     },
     "Ukrainian": {
       "total": 15,
@@ -289,8 +294,8 @@
       "working": 4
     },
     "Cricket": {
-      "total": 22,
-      "working": 14
+      "total": 21,
+      "working": 13
     },
     "Culture": {
       "total": 16,
@@ -330,7 +335,7 @@
     },
     "Movies": {
       "total": 129,
-      "working": 108
+      "working": 109
     },
     "Music": {
       "total": 139,
@@ -338,7 +343,7 @@
     },
     "News": {
       "total": 768,
-      "working": 710
+      "working": 711
     },
     "Outdoor": {
       "total": 17,
@@ -357,8 +362,8 @@
       "working": 2
     },
     "Sports": {
-      "total": 563,
-      "working": 323
+      "total": 576,
+      "working": 335
     },
     "Travel": {
       "total": 6,
@@ -395,11 +400,6 @@
       "name": "ABP News (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/326226352?profile=pass",
       "reason": "RemoteDisconnected"
-    },
-    {
-      "name": "AJ Net News (576p)",
-      "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "AKD Calcutta News (576p)",
@@ -445,11 +445,6 @@
       "name": "B4U Kadak (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/282021969?profile=pass",
       "reason": "RemoteDisconnected"
-    },
-    {
-      "name": "B4U Kadak (576p)",
-      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "B4U Movies (1080p)",
@@ -1117,11 +1112,6 @@
       "reason": "URLError"
     },
     {
-      "name": "Sony Sports Ten 3 Hindi (1080p)",
-      "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
@@ -1355,6 +1345,11 @@
       "name": "T Sports (1080p)",
       "url": "https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8",
       "reason": "HTTP 404"
+    },
+    {
+      "name": "T Sports (720p)",
+      "url": "https://rangdhonulive.samiulislamabhi.workers.dev/TSportsSD/tracks-v1a1/mono.ts.m3u8",
+      "reason": "HTTP 502"
     },
     {
       "name": "Belarus-5 HD (1080p)",
@@ -1662,6 +1657,11 @@
       "reason": "URLError"
     },
     {
+      "name": "F1 Channel",
+      "url": "https://zzytv.ddns.net/stream/US-FORMULA-1-ENG.ts",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "Horse TV (576p)",
       "url": "https://cdn78-at.azotosolutions.com/cdnedge39/Canale4/master.m3u8",
       "reason": "TimeoutError"
@@ -1905,6 +1905,11 @@
       "name": "Sport TV+",
       "url": "http://znty.dyndns.org:5010/hls/sportv+.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "WAPA-TV 4.2 (720p) [Not 24/7]",
+      "url": "https://wapa.hostless.app/WAPA-TV-4-2.m3u8",
+      "reason": "HTTP 503"
     },
     {
       "name": "beIN Sports 1 France (720p)",
@@ -2165,11 +2170,6 @@
       "name": "FB TV (720p)",
       "url": "http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8",
       "reason": "not a valid HLS manifest"
-    },
-    {
-      "name": "S Sport 2",
-      "url": "https://bcovlive-a.akamaihd.net/29c60f23ea4840ba8726925a77fcfd0b/eu-central-1/6415845530001/profile_0/chunklist.m3u8",
-      "reason": "HTTP 400"
     },
     {
       "name": "TJK TV 2 (1080p) [Not 24/7]",
