@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-07 00:40 UTC",
-  "fingerprint": "ad1aea8a54c27664d74e0a90b6962235",
+  "updated_at": "2026-12-07 08:56 UTC",
+  "fingerprint": "c284dafb5a19a6218e41126c0f7f7ca0",
   "total": 2417,
-  "working": 1996,
-  "in_grace_period": 17,
-  "dead": 421,
-  "hd_channels": 868,
+  "working": 1999,
+  "in_grace_period": 85,
+  "dead": 418,
+  "hd_channels": 851,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -30,7 +30,7 @@
     "Bengali": {
       "total": 102,
       "working": 88,
-      "hd": 44
+      "hd": 45
     },
     "Bhojpuri": {
       "total": 34,
@@ -69,7 +69,7 @@
     },
     "English": {
       "total": 275,
-      "working": 226,
+      "working": 227,
       "hd": 114
     },
     "Estonian": {
@@ -95,7 +95,7 @@
     "Gujarati": {
       "total": 48,
       "working": 45,
-      "hd": 19
+      "hd": 18
     },
     "Hebrew": {
       "total": 9,
@@ -104,8 +104,8 @@
     },
     "Hindi": {
       "total": 719,
-      "working": 640,
-      "hd": 235
+      "working": 641,
+      "hd": 234
     },
     "Hungarian": {
       "total": 11,
@@ -125,7 +125,7 @@
     "Kannada": {
       "total": 69,
       "working": 63,
-      "hd": 27
+      "hd": 25
     },
     "Konkani": {
       "total": 3,
@@ -155,12 +155,12 @@
     "Malayalam": {
       "total": 146,
       "working": 130,
-      "hd": 54
+      "hd": 50
     },
     "Marathi": {
       "total": 45,
       "working": 43,
-      "hd": 19
+      "hd": 16
     },
     "Nepali": {
       "total": 6,
@@ -174,7 +174,7 @@
     },
     "Other": {
       "total": 47,
-      "working": 30,
+      "working": 31,
       "hd": 17
     },
     "Polish": {
@@ -235,12 +235,12 @@
     "Tamil": {
       "total": 163,
       "working": 146,
-      "hd": 70
+      "hd": 64
     },
     "Telugu": {
       "total": 182,
       "working": 167,
-      "hd": 64
+      "hd": 62
     },
     "Thai": {
       "total": 1,
@@ -311,7 +311,7 @@
     },
     "Education": {
       "total": 8,
-      "working": 6
+      "working": 8
     },
     "Entertainment": {
       "total": 269,
@@ -319,7 +319,7 @@
     },
     "General": {
       "total": 196,
-      "working": 179
+      "working": 180
     },
     "Kids": {
       "total": 11,
@@ -335,7 +335,7 @@
     },
     "Movies": {
       "total": 129,
-      "working": 109
+      "working": 110
     },
     "Music": {
       "total": 139,
@@ -343,7 +343,7 @@
     },
     "News": {
       "total": 768,
-      "working": 711
+      "working": 713
     },
     "Outdoor": {
       "total": 17,
@@ -355,7 +355,7 @@
     },
     "Science": {
       "total": 1,
-      "working": 0
+      "working": 1
     },
     "Series": {
       "total": 3,
@@ -363,7 +363,7 @@
     },
     "Sports": {
       "total": 576,
-      "working": 335
+      "working": 334
     },
     "Travel": {
       "total": 6,
@@ -500,11 +500,6 @@
       "name": "BRK News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBRKNEWS/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "BVG (576p)",
-      "url": "https://mumt05.tangotv.in/87NeALx2BVG/index.m3u8",
-      "reason": "TimeoutError"
     },
     {
       "name": "CCTV Kunnamkulam (720p) [Not 24/7]",
@@ -742,11 +737,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Indywood TV (720p)",
-      "url": "https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8",
-      "reason": "URLError"
-    },
-    {
       "name": "INews (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HINEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -832,6 +822,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Manoranjan TV (576p)",
+      "url": "https://tvsen6.aynaott.com/vhu6qz5Nsd/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Mastiii (576p) [Geo-blocked]",
       "url": "https://tvsen3.aynaott.com/er7jmpVF/index.m3u8",
       "reason": "TimeoutError"
@@ -850,11 +845,6 @@
       "name": "MBC TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/MBCTV/index.m3u8",
       "reason": "TimeoutError"
-    },
-    {
-      "name": "MediBizTV (720p)",
-      "url": "https://43wrzjnpqoxe-hls-live.wmncdn.net/marinebiztvlive/marinebiztvlive/playlist.m3u8",
-      "reason": "URLError"
     },
     {
       "name": "Mercy TV (576p)",
@@ -892,11 +882,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Network 10 (720p)",
-      "url": "https://network10.livebox.co.in/network10outhls/live.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "News 1st (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWS1STKANNADA/index.m3u8",
       "reason": "HTTP 403"
@@ -930,11 +915,6 @@
       "name": "News Nation (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWSNATION/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "NewStar (576p)",
-      "url": "https://live.skystream.in/live/newsstar2924/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "NewsX World (576p)",
@@ -1659,7 +1639,7 @@
     {
       "name": "F1 Channel",
       "url": "https://zzytv.ddns.net/stream/US-FORMULA-1-ENG.ts",
-      "reason": "HTTP 403"
+      "reason": "URLError"
     },
     {
       "name": "Horse TV (576p)",
@@ -1684,12 +1664,12 @@
     {
       "name": "Sportitalia (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:sportitaliahd.smil/playlist.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 403"
     },
     {
       "name": "Sportitalia Motori (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:simotori.smil/playlist.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 403"
     },
     {
       "name": "Sportitalia Solocalcio (1080p)",
@@ -1699,7 +1679,7 @@
     {
       "name": "Sportitalia Solocalcio (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:sisolocalcio.smil/playlist.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 403"
     },
     {
       "name": "SuperTennis",
@@ -2310,6 +2290,11 @@
       "name": "Sky Sports NFL (720p)",
       "url": "https://cdn.stmify.com/out/v1/SKY_SPORTS_ACTION/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Sky Sports Football",
+      "url": "https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts",
+      "reason": "URLError"
     },
     {
       "name": "DSports (1080p)",
