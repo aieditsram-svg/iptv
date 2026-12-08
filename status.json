@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-08 07:40 UTC",
-  "fingerprint": "9e4a5dda19da7ed8aac04e01bbf7a7a4",
+  "updated_at": "2026-12-08 19:46 UTC",
+  "fingerprint": "f6bf4cc021a27d75e2ad1a9ed51dfa30",
   "total": 2385,
-  "working": 2004,
-  "in_grace_period": 152,
-  "dead": 381,
-  "hd_channels": 879,
+  "working": 1993,
+  "in_grace_period": 62,
+  "dead": 392,
+  "hd_channels": 877,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -29,13 +29,13 @@
     },
     "Bengali": {
       "total": 102,
-      "working": 89,
+      "working": 90,
       "hd": 45
     },
     "Bhojpuri": {
       "total": 34,
-      "working": 32,
-      "hd": 13
+      "working": 31,
+      "hd": 12
     },
     "Bulgarian": {
       "total": 7,
@@ -64,13 +64,13 @@
     },
     "Danish": {
       "total": 1,
-      "working": 1,
+      "working": 0,
       "hd": 0
     },
     "English": {
       "total": 274,
-      "working": 230,
-      "hd": 115
+      "working": 228,
+      "hd": 114
     },
     "French": {
       "total": 18,
@@ -99,7 +99,7 @@
     },
     "Hindi": {
       "total": 719,
-      "working": 643,
+      "working": 642,
       "hd": 239
     },
     "Hungarian": {
@@ -144,8 +144,8 @@
     },
     "Malayalam": {
       "total": 146,
-      "working": 129,
-      "hd": 53
+      "working": 130,
+      "hd": 54
     },
     "Marathi": {
       "total": 45,
@@ -164,7 +164,7 @@
     },
     "Other": {
       "total": 43,
-      "working": 31,
+      "working": 30,
       "hd": 16
     },
     "Polish": {
@@ -179,12 +179,12 @@
     },
     "Punjabi": {
       "total": 161,
-      "working": 153,
+      "working": 149,
       "hd": 57
     },
     "Romanian": {
       "total": 29,
-      "working": 19,
+      "working": 18,
       "hd": 5
     },
     "Russian": {
@@ -214,12 +214,12 @@
     },
     "Spanish": {
       "total": 128,
-      "working": 67,
-      "hd": 49
+      "working": 66,
+      "hd": 48
     },
     "Swedish": {
       "total": 2,
-      "working": 2,
+      "working": 1,
       "hd": 1
     },
     "Tamil": {
@@ -285,7 +285,7 @@
     },
     "Cricket": {
       "total": 21,
-      "working": 13
+      "working": 14
     },
     "Culture": {
       "total": 15,
@@ -305,7 +305,7 @@
     },
     "Entertainment": {
       "total": 269,
-      "working": 239
+      "working": 237
     },
     "General": {
       "total": 196,
@@ -329,7 +329,7 @@
     },
     "Music": {
       "total": 139,
-      "working": 122
+      "working": 120
     },
     "News": {
       "total": 768,
@@ -353,7 +353,7 @@
     },
     "Sports": {
       "total": 545,
-      "working": 334
+      "working": 327
     },
     "Travel": {
       "total": 5,
@@ -397,11 +397,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "All Time Movies (576p)",
-      "url": "https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Anand Wari TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANANDWARITV/index.m3u8",
       "reason": "HTTP 403"
@@ -425,6 +420,11 @@
       "name": "B4U Bhojpuri (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/1866402338?profile=pass",
       "reason": "RemoteDisconnected"
+    },
+    {
+      "name": "B4U Bhojpuri Plus (1080p)",
+      "url": "https://cc-t2mudtkmuz4wb.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t2mudtkmuz4wb/B4U_Bhojpuri/master.m3u8",
+      "reason": "HTTP 504"
     },
     {
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
@@ -495,11 +495,6 @@
       "name": "BRK News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBRKNEWS/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "CCTV Kunnamkulam (720p) [Not 24/7]",
-      "url": "https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/chunks.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "CCV (480p)",
@@ -727,11 +722,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "India Ahead (576p)",
-      "url": "https://mumt05.tangotv.in/87NeALx2INDIAAHEAD/index.m3u8",
-      "reason": "TimeoutError"
-    },
-    {
       "name": "India News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HINDIANEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -800,6 +790,16 @@
       "name": "Kolkata TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKOLKATATV/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Living India News (576p)",
+      "url": "https://streams.tangotv.in/LIVINGINDIANEWS/ORIGIN/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Maha Punjabi (576p)",
+      "url": "https://fta.ektv.in/live/640/master.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Mahaa Max (576p)",
@@ -1022,6 +1022,16 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Shubh Cinema TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSHUBHCINEMA/index.m3u8",
       "reason": "HTTP 403"
@@ -1090,6 +1100,16 @@
       "name": "Tabbar Hits (576p)",
       "url": "https://fta.ektv.in/live/179/master.m3u8",
       "reason": "HTTP 404"
+    },
+    {
+      "name": "Tabbar Hits (576p)",
+      "url": "https://mumt04.tangotv.in/m18aqlK4TABBARHITS/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
+      "name": "Tabbar Hits (576p)",
+      "url": "https://streams.tangotv.in/TABBARHITS/ORIGIN/index.m3u8",
+      "reason": "TimeoutError"
     },
     {
       "name": "Tarang TV (576p)",
@@ -1272,6 +1292,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Canal+ Golf",
+      "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=126394448",
+      "reason": "HTTP 503"
+    },
+    {
       "name": "CBC Sport HD [Geo-blocked]",
       "url": "https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8",
       "reason": "HTTP 403"
@@ -1280,11 +1305,6 @@
       "name": "T Sports (1080p)",
       "url": "https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8",
       "reason": "HTTP 404"
-    },
-    {
-      "name": "T Sports (720p)",
-      "url": "https://rangdhonulive.samiulislamabhi.workers.dev/TSportsSD/tracks-v1a1/mono.ts.m3u8",
-      "reason": "HTTP 502"
     },
     {
       "name": "Belarus-5 HD (1080p)",
@@ -1460,6 +1480,11 @@
       "name": "Sporty TV",
       "url": "https://dash2.antik.sk/live/sporty_tv/index.m3u8",
       "reason": "HTTP 404"
+    },
+    {
+      "name": "TV 2 Sport",
+      "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1278410942",
+      "reason": "HTTP 503"
     },
     {
       "name": "CDN Deportes (720p) [Not 24/7]",
@@ -1707,6 +1732,11 @@
       "reason": "HTTP 500"
     },
     {
+      "name": "Eurosport",
+      "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=330188485",
+      "reason": "HTTP 503"
+    },
+    {
       "name": "One Golf (720p)",
       "url": "http://162.250.201.58:6211/pk/ONEGOLF/index.m3u8",
       "reason": "URLError"
@@ -1755,6 +1785,11 @@
       "name": "Movistar Deportes (1080p)",
       "url": "http://195.178.110.110/movistar/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Sqala TV (720p)",
+      "url": "https://live-evg8.tv360.bitel.com.pe/bitel/studiotvhuanta/playlist.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Eurosport 1 Polska (1080p)",
@@ -1860,6 +1895,21 @@
       "name": "Prima Sport PPV 2",
       "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuki2%2Fusergendxpk2s6utg0l-got.htm",
       "reason": "HTTP 429"
+    },
+    {
+      "name": "Formula 2 AntenaPlay (576p) [Not 24/7]",
+      "url": "https://stream1.antenaplay.ro/promo/formula-2-abu-dhabi-04-0612/chunklist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Formula 1 AntenaPlay (576p) [Not 24/7]",
+      "url": "https://stream1.antenaplay.ro/promo/formula-1-abu-dhabi-04-0612/chunklist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "NHL AntenaPlay (576p) [Not 24/7]",
+      "url": "https://stream1.antenaplay.ro/promo/nhl-05-0612/chunklist.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Extreme Sports Channel (576p)",
@@ -2010,6 +2060,11 @@
       "name": "Talent TV (720p)",
       "url": "http://live.talenttv.lk:8080/hls/x8kd5n3tm8e8lsv/index.m3u8",
       "reason": "empty HLS manifest"
+    },
+    {
+      "name": "V Sport Golf",
+      "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=343931295",
+      "reason": "HTTP 503"
     },
     {
       "name": "Futbol (1080p)",
@@ -2264,7 +2319,7 @@
     {
       "name": "HTV Sports (1080i)",
       "url": "https://vmttv.dpdns.org/tv360?id=htv-the-thao",
-      "reason": "URLError"
+      "reason": "HTTP 404"
     }
   ]
 }
