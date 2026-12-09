@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-09 04:21 UTC",
-  "fingerprint": "11e7fcec5a9858efec69f3d84ee57799",
+  "updated_at": "2026-12-09 18:01 UTC",
+  "fingerprint": "4ed56c26707254f11408a5d9c7d26e56",
   "total": 2382,
-  "working": 1998,
-  "in_grace_period": 35,
-  "dead": 384,
-  "hd_channels": 879,
+  "working": 1991,
+  "in_grace_period": 33,
+  "dead": 391,
+  "hd_channels": 873,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -69,8 +69,8 @@
     },
     "English": {
       "total": 274,
-      "working": 230,
-      "hd": 113
+      "working": 223,
+      "hd": 112
     },
     "French": {
       "total": 18,
@@ -99,7 +99,7 @@
     },
     "Hindi": {
       "total": 719,
-      "working": 638,
+      "working": 643,
       "hd": 239
     },
     "Hungarian": {
@@ -144,8 +144,8 @@
     },
     "Malayalam": {
       "total": 147,
-      "working": 131,
-      "hd": 54
+      "working": 129,
+      "hd": 53
     },
     "Marathi": {
       "total": 45,
@@ -164,13 +164,13 @@
     },
     "Other": {
       "total": 42,
-      "working": 30,
+      "working": 28,
       "hd": 15
     },
     "Polish": {
       "total": 10,
-      "working": 6,
-      "hd": 3
+      "working": 5,
+      "hd": 2
     },
     "Portuguese": {
       "total": 27,
@@ -180,12 +180,12 @@
     "Punjabi": {
       "total": 161,
       "working": 148,
-      "hd": 57
+      "hd": 55
     },
     "Romanian": {
       "total": 26,
-      "working": 26,
-      "hd": 9
+      "working": 23,
+      "hd": 8
     },
     "Russian": {
       "total": 34,
@@ -214,7 +214,7 @@
     },
     "Spanish": {
       "total": 128,
-      "working": 66,
+      "working": 67,
       "hd": 48
     },
     "Swedish": {
@@ -285,7 +285,7 @@
     },
     "Cricket": {
       "total": 21,
-      "working": 14
+      "working": 13
     },
     "Culture": {
       "total": 15,
@@ -305,11 +305,11 @@
     },
     "Entertainment": {
       "total": 269,
-      "working": 234
+      "working": 235
     },
     "General": {
       "total": 198,
-      "working": 178
+      "working": 179
     },
     "Kids": {
       "total": 11,
@@ -333,7 +333,7 @@
     },
     "News": {
       "total": 768,
-      "working": 714
+      "working": 713
     },
     "Outdoor": {
       "total": 17,
@@ -353,7 +353,7 @@
     },
     "Sports": {
       "total": 541,
-      "working": 337
+      "working": 329
     },
     "Travel": {
       "total": 5,
@@ -392,6 +392,11 @@
       "reason": "RemoteDisconnected"
     },
     {
+      "name": "AJ Net News (576p)",
+      "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "AKD Calcutta News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HAKDCALCUTTANEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -405,11 +410,6 @@
       "name": "Andy Haryana (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Anjan TV (720p)",
-      "url": "https://anjan.vstream.online/anjanorg/ngrp:anjan_hdall/playlist.m3u8",
-      "reason": "URLError"
     },
     {
       "name": "Asianet Middle East (576p)",
@@ -502,6 +502,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "CC NET (1080p)",
+      "url": "https://live.skystream.in/live/ccnet7082/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
       "name": "CCV (480p)",
       "url": "https://5a1178b42cc03.streamlock.net/8212/8212/playlist.m3u8",
       "reason": "HTTP 404"
@@ -532,19 +537,9 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Dangal 2 (576p)",
-      "url": "https://tvsen3.aynaott.com/8KfZvBYS/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Dangal TV (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/359795895?profile=pass",
       "reason": "RemoteDisconnected"
-    },
-    {
-      "name": "Dangal TV (576p)",
-      "url": "https://tvsen3.aynaott.com/qPNg4LJK/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "DD Girnar (576p)",
@@ -802,11 +797,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Khushboo Bangla (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Kolkata TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKOLKATATV/index.m3u8",
       "reason": "HTTP 403"
@@ -937,6 +927,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "NewStar (576p)",
+      "url": "https://live.skystream.in/live/newsstar2924/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
       "name": "NewsX World (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWSXWORLD/index.m3u8",
       "reason": "HTTP 403"
@@ -950,6 +945,11 @@
       "name": "Peace of Mind TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HPEACEOFMIND/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Periyar Vision (1080p)",
+      "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
+      "reason": "HTTP 503"
     },
     {
       "name": "Prameya News7 (576p)",
@@ -1047,16 +1047,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Shubh Cinema TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSHUBHCINEMA/index.m3u8",
       "reason": "HTTP 403"
@@ -1149,7 +1139,7 @@
     {
       "name": "Thanima (1080p)",
       "url": "https://live.skystream.in/live/thanimatvtvm/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "TimeoutError"
     },
     {
       "name": "Thanthi TV (576p)",
@@ -1204,6 +1194,11 @@
     {
       "name": "Win TV (576p)",
       "url": "https://mumt06.tangotv.in/qYyB8fXVWINTV/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Zee Bangla HD (720p) [Geo-blocked]",
+      "url": "https://tvsen6.aynaott.com/ZeeBangla/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -1295,11 +1290,6 @@
       "name": "Fox Sports (1080p)",
       "url": "http://158.172.155.130:8000/play/a09x/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "TNT Sports SD (576p)",
-      "url": "http://181.78.79.131:8000/play/a0mo",
-      "reason": "TimeoutError"
     },
     {
       "name": "TyC Sports",
@@ -1832,6 +1822,11 @@
       "reason": "URLError"
     },
     {
+      "name": "Eurosport 3 Polska (1080p)",
+      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F5121596371c5191ed9b35",
+      "reason": "HTTP 429"
+    },
+    {
       "name": "Polsat Sport Fight",
       "url": "http://92.114.85.87:8016/play/a00b/index.m3u8",
       "reason": "HTTP 404"
@@ -1874,6 +1869,21 @@
     {
       "name": "beIN Sports 1 France (720p)",
       "url": "http://92.118.39.47:8081/bein1fr/index.m3u8",
+      "reason": "URLError"
+    },
+    {
+      "name": "Voyo Sport 1 (1080p)",
+      "url": "http://89.45.22.101:8011/play/1/index.m3u8",
+      "reason": "URLError"
+    },
+    {
+      "name": "Voyo Events [Not 24/7]",
+      "url": "http://89.45.22.101:8011/play/a001/index.m3u8",
+      "reason": "URLError"
+    },
+    {
+      "name": "Voyo Events [Not 24/7]",
+      "url": "http://89.45.22.101:8011/play/a002/index.m3u8",
       "reason": "URLError"
     },
     {
@@ -2122,6 +2132,11 @@
       "reason": "URLError"
     },
     {
+      "name": "beIN Sports USA (576p)",
+      "url": "https://tvsen6.aynaott.com/beinsports/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "DSports (1080p)",
       "url": "http://38.187.7.252:8000/play/a03d/index.m3u8",
       "reason": "URLError"
@@ -2197,6 +2212,11 @@
       "reason": "URLError"
     },
     {
+      "name": "Golf Channel (576p)",
+      "url": "https://tvsen6.aynaott.com/golfchannel/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Golf Channel Latin America (1080p)",
       "url": "http://72.1.184.5:8089/play/a0cw/index.m3u8",
       "reason": "URLError"
@@ -2205,6 +2225,16 @@
       "name": "Golf Channel Latin America (720p)",
       "url": "http://143.14.178.35/TCM-HD/index.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "Marquee Sports Network (576p)",
+      "url": "https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "NFL Network (576p)",
+      "url": "https://tvsen6.aynaott.com/nfl/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Tennis Channel (720p)",
@@ -2230,6 +2260,11 @@
       "name": "Willow (720p)",
       "url": "http://tvsen7.aynascope.net/rEBp38Ax/index.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "Willow (720p)",
+      "url": "https://tvsen5.aynaott.com/willowhd/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Willow (720p) [Geo-blocked]",
@@ -2279,7 +2314,7 @@
     {
       "name": "HTV Sports (1080i)",
       "url": "https://vmttv.dpdns.org/tv360?id=htv-the-thao",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     }
   ]
 }
