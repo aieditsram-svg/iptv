@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-09 18:01 UTC",
-  "fingerprint": "4ed56c26707254f11408a5d9c7d26e56",
-  "total": 2382,
-  "working": 1991,
-  "in_grace_period": 33,
-  "dead": 391,
-  "hd_channels": 873,
+  "updated_at": "2026-12-10 07:26 UTC",
+  "fingerprint": "46b33760320acbdc30169724902c811c",
+  "total": 2370,
+  "working": 1988,
+  "in_grace_period": 41,
+  "dead": 382,
+  "hd_channels": 869,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -29,8 +29,8 @@
     },
     "Bengali": {
       "total": 102,
-      "working": 89,
-      "hd": 45
+      "working": 88,
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 34,
@@ -68,8 +68,8 @@
       "hd": 0
     },
     "English": {
-      "total": 274,
-      "working": 223,
+      "total": 271,
+      "working": 222,
       "hd": 112
     },
     "French": {
@@ -98,7 +98,7 @@
       "hd": 9
     },
     "Hindi": {
-      "total": 719,
+      "total": 715,
       "working": 643,
       "hd": 239
     },
@@ -144,7 +144,7 @@
     },
     "Malayalam": {
       "total": 147,
-      "working": 129,
+      "working": 130,
       "hd": 53
     },
     "Marathi": {
@@ -163,14 +163,14 @@
       "hd": 12
     },
     "Other": {
-      "total": 42,
-      "working": 28,
-      "hd": 15
+      "total": 40,
+      "working": 26,
+      "hd": 13
     },
     "Polish": {
       "total": 10,
-      "working": 5,
-      "hd": 2
+      "working": 6,
+      "hd": 3
     },
     "Portuguese": {
       "total": 27,
@@ -180,17 +180,17 @@
     "Punjabi": {
       "total": 161,
       "working": 148,
-      "hd": 55
+      "hd": 57
     },
     "Romanian": {
-      "total": 26,
+      "total": 23,
       "working": 23,
       "hd": 8
     },
     "Russian": {
-      "total": 34,
-      "working": 19,
-      "hd": 12
+      "total": 31,
+      "working": 16,
+      "hd": 9
     },
     "Santali": {
       "total": 2,
@@ -225,7 +225,7 @@
     "Tamil": {
       "total": 163,
       "working": 146,
-      "hd": 70
+      "hd": 68
     },
     "Telugu": {
       "total": 182,
@@ -254,7 +254,7 @@
     },
     "Vietnamese": {
       "total": 9,
-      "working": 8,
+      "working": 9,
       "hd": 7
     }
   },
@@ -285,7 +285,7 @@
     },
     "Cricket": {
       "total": 21,
-      "working": 13
+      "working": 12
     },
     "Culture": {
       "total": 15,
@@ -305,7 +305,7 @@
     },
     "Entertainment": {
       "total": 269,
-      "working": 235
+      "working": 234
     },
     "General": {
       "total": 198,
@@ -324,7 +324,7 @@
       "working": 18
     },
     "Movies": {
-      "total": 129,
+      "total": 125,
       "working": 109
     },
     "Music": {
@@ -333,7 +333,7 @@
     },
     "News": {
       "total": 768,
-      "working": 713
+      "working": 715
     },
     "Outdoor": {
       "total": 17,
@@ -352,8 +352,8 @@
       "working": 2
     },
     "Sports": {
-      "total": 541,
-      "working": 329
+      "total": 533,
+      "working": 325
     },
     "Travel": {
       "total": 5,
@@ -390,11 +390,6 @@
       "name": "ABP News (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/326226352?profile=pass",
       "reason": "RemoteDisconnected"
-    },
-    {
-      "name": "AJ Net News (576p)",
-      "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "AKD Calcutta News (576p)",
@@ -435,26 +430,6 @@
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
       "url": "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "B4U Kadak (1080p)",
-      "url": "https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8",
-      "reason": "URLError"
-    },
-    {
-      "name": "B4U Kadak (576p)",
-      "url": "http://163.61.226.31:9981/stream/channelid/282021969?profile=pass",
-      "reason": "RemoteDisconnected"
-    },
-    {
-      "name": "B4U Movies (1080p)",
-      "url": "https://amg01408-amg01408c7-amgplt0747.playout.now3.amagi.tv/b4umo001/playlist.m3u8",
-      "reason": "URLError"
-    },
-    {
-      "name": "B4U Movies (576p)",
-      "url": "http://66.102.126.10:8000/play/a01n/index.m3u8",
-      "reason": "URLError"
     },
     {
       "name": "B4U Movies (576p)",
@@ -804,7 +779,7 @@
     {
       "name": "Living India News (576p)",
       "url": "https://streams.tangotv.in/LIVINGINDIANEWS/ORIGIN/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "TimeoutError"
     },
     {
       "name": "Maha Punjabi (576p)",
@@ -834,6 +809,11 @@
     {
       "name": "Manoranjan TV (576p)",
       "url": "https://mumt04.tangotv.in/m18aqlK4MANORANJANTV/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Manoranjan TV (576p)",
+      "url": "https://tvsen6.aynaott.com/vhu6qz5Nsd/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -1082,11 +1062,6 @@
       "reason": "URLError"
     },
     {
-      "name": "STV Haryana News (576p)",
-      "url": "http://103.175.73.12:8080/live/607/607_0.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Sun Surya HD (1080p)",
       "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
       "reason": "HTTP 403"
@@ -1244,7 +1219,7 @@
     {
       "name": "ME24 Tamil (720p)",
       "url": "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "TimeoutError"
     },
     {
       "name": "Asianet News Telugu Ⓨ",
@@ -1325,6 +1300,11 @@
       "name": "T Sports (1080p)",
       "url": "https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8",
       "reason": "HTTP 404"
+    },
+    {
+      "name": "T Sports (720p)",
+      "url": "https://rangdhonulive.samiulislamabhi.workers.dev/TSportsSD/tracks-v1a1/mono.ts.m3u8",
+      "reason": "HTTP 451"
     },
     {
       "name": "Belarus-5 HD (1080p)",
@@ -1614,7 +1594,7 @@
     {
       "name": "F1 Channel",
       "url": "https://zzytv.ddns.net/stream/US-FORMULA-1-ENG.ts",
-      "reason": "URLError"
+      "reason": "HTTP 404"
     },
     {
       "name": "Horse TV (576p)",
@@ -1822,11 +1802,6 @@
       "reason": "URLError"
     },
     {
-      "name": "Eurosport 3 Polska (1080p)",
-      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F5121596371c5191ed9b35",
-      "reason": "HTTP 429"
-    },
-    {
       "name": "Polsat Sport Fight",
       "url": "http://92.114.85.87:8016/play/a00b/index.m3u8",
       "reason": "HTTP 404"
@@ -1869,21 +1844,6 @@
     {
       "name": "beIN Sports 1 France (720p)",
       "url": "http://92.118.39.47:8081/bein1fr/index.m3u8",
-      "reason": "URLError"
-    },
-    {
-      "name": "Voyo Sport 1 (1080p)",
-      "url": "http://89.45.22.101:8011/play/1/index.m3u8",
-      "reason": "URLError"
-    },
-    {
-      "name": "Voyo Events [Not 24/7]",
-      "url": "http://89.45.22.101:8011/play/a001/index.m3u8",
-      "reason": "URLError"
-    },
-    {
-      "name": "Voyo Events [Not 24/7]",
-      "url": "http://89.45.22.101:8011/play/a002/index.m3u8",
       "reason": "URLError"
     },
     {
@@ -2129,7 +2089,7 @@
     {
       "name": "Sky Sports Football",
       "url": "https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts",
-      "reason": "URLError"
+      "reason": "HTTP 404"
     },
     {
       "name": "beIN Sports USA (576p)",
@@ -2309,11 +2269,6 @@
     {
       "name": "SportsMax News (1080p)",
       "url": "http://181.79.86.130:8000/play/a081/index.m3u8",
-      "reason": "URLError"
-    },
-    {
-      "name": "HTV Sports (1080i)",
-      "url": "https://vmttv.dpdns.org/tv360?id=htv-the-thao",
       "reason": "URLError"
     }
   ]
