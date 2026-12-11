@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-10 07:26 UTC",
-  "fingerprint": "46b33760320acbdc30169724902c811c",
+  "updated_at": "2026-12-11 00:28 UTC",
+  "fingerprint": "56462c35c6f54dbd1ad2d999c97a6350",
   "total": 2370,
-  "working": 1988,
-  "in_grace_period": 41,
-  "dead": 382,
-  "hd_channels": 869,
+  "working": 1983,
+  "in_grace_period": 28,
+  "dead": 387,
+  "hd_channels": 865,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -35,7 +35,7 @@
     "Bhojpuri": {
       "total": 34,
       "working": 31,
-      "hd": 12
+      "hd": 10
     },
     "Bulgarian": {
       "total": 7,
@@ -68,19 +68,19 @@
       "hd": 0
     },
     "English": {
-      "total": 271,
-      "working": 222,
-      "hd": 112
+      "total": 270,
+      "working": 221,
+      "hd": 111
     },
     "French": {
-      "total": 18,
-      "working": 11,
-      "hd": 9
+      "total": 19,
+      "working": 12,
+      "hd": 10
     },
     "German": {
       "total": 18,
-      "working": 10,
-      "hd": 5
+      "working": 9,
+      "hd": 4
     },
     "Greek": {
       "total": 1,
@@ -99,8 +99,8 @@
     },
     "Hindi": {
       "total": 715,
-      "working": 643,
-      "hd": 239
+      "working": 644,
+      "hd": 237
     },
     "Hungarian": {
       "total": 11,
@@ -114,8 +114,8 @@
     },
     "Italian": {
       "total": 24,
-      "working": 16,
-      "hd": 10
+      "working": 14,
+      "hd": 9
     },
     "Kannada": {
       "total": 69,
@@ -144,8 +144,8 @@
     },
     "Malayalam": {
       "total": 147,
-      "working": 130,
-      "hd": 53
+      "working": 131,
+      "hd": 54
     },
     "Marathi": {
       "total": 45,
@@ -160,12 +160,12 @@
     "Odia": {
       "total": 33,
       "working": 29,
-      "hd": 12
+      "hd": 11
     },
     "Other": {
       "total": 40,
-      "working": 26,
-      "hd": 13
+      "working": 24,
+      "hd": 14
     },
     "Polish": {
       "total": 10,
@@ -183,9 +183,9 @@
       "hd": 57
     },
     "Romanian": {
-      "total": 23,
-      "working": 23,
-      "hd": 8
+      "total": 22,
+      "working": 19,
+      "hd": 7
     },
     "Russian": {
       "total": 31,
@@ -213,9 +213,9 @@
       "hd": 0
     },
     "Spanish": {
-      "total": 128,
-      "working": 67,
-      "hd": 48
+      "total": 129,
+      "working": 68,
+      "hd": 49
     },
     "Swedish": {
       "total": 2,
@@ -225,12 +225,12 @@
     "Tamil": {
       "total": 163,
       "working": 146,
-      "hd": 68
+      "hd": 70
     },
     "Telugu": {
       "total": 182,
       "working": 168,
-      "hd": 64
+      "hd": 63
     },
     "Thai": {
       "total": 1,
@@ -305,7 +305,7 @@
     },
     "Entertainment": {
       "total": 269,
-      "working": 234
+      "working": 236
     },
     "General": {
       "total": 198,
@@ -337,7 +337,7 @@
     },
     "Outdoor": {
       "total": 17,
-      "working": 17
+      "working": 16
     },
     "Public": {
       "total": 4,
@@ -353,7 +353,7 @@
     },
     "Sports": {
       "total": 533,
-      "working": 325
+      "working": 318
     },
     "Travel": {
       "total": 5,
@@ -812,11 +812,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Manoranjan TV (576p)",
-      "url": "https://tvsen6.aynaott.com/vhu6qz5Nsd/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Mastiii (576p) [Geo-blocked]",
       "url": "https://tvsen3.aynaott.com/er7jmpVF/index.m3u8",
       "reason": "TimeoutError"
@@ -925,11 +920,6 @@
       "name": "Peace of Mind TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HPEACEOFMIND/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Periyar Vision (1080p)",
-      "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
-      "reason": "HTTP 503"
     },
     {
       "name": "Prameya News7 (576p)",
@@ -1287,6 +1277,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Red Bull TV SD (720p)",
+      "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Canal+ Golf",
       "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=126394448",
       "reason": "URLError"
@@ -1507,6 +1502,11 @@
       "reason": "URLError"
     },
     {
+      "name": "Eurosport 1 Romania",
+      "url": "http://89.44.231.73:7000/eurosport",
+      "reason": "URLError"
+    },
+    {
       "name": "Eurosport 1 Serbia",
       "url": "http://87.238.211.217:2209/stream/99/index.m3u8",
       "reason": "URLError"
@@ -1524,6 +1524,11 @@
     {
       "name": "Eurosport 2 Portugal",
       "url": "http://185.228.163.146:8000/play/a048/index.m3u8",
+      "reason": "URLError"
+    },
+    {
+      "name": "Eurosport 2 Romania",
+      "url": "http://89.44.231.73:7000/eurosport2",
       "reason": "URLError"
     },
     {
@@ -1594,12 +1599,17 @@
     {
       "name": "F1 Channel",
       "url": "https://zzytv.ddns.net/stream/US-FORMULA-1-ENG.ts",
-      "reason": "HTTP 404"
+      "reason": "HTTP 403"
     },
     {
       "name": "Horse TV (576p)",
       "url": "https://cdn78-at.azotosolutions.com/cdnedge39/Canale4/master.m3u8",
       "reason": "TimeoutError"
+    },
+    {
+      "name": "Lazio Style Channel HD (720p)",
+      "url": "https://distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Nautical Channel (576p)",
@@ -1614,12 +1624,17 @@
     {
       "name": "Sportitalia (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:sportitaliahd.smil/playlist.m3u8",
-      "reason": "HTTP 403"
+      "reason": "HTTP 404"
     },
     {
       "name": "Sportitalia Motori (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:simotori.smil/playlist.m3u8",
-      "reason": "HTTP 403"
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Sportitalia Solocalcio (1080p)",
+      "url": "https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "Sportitalia Solocalcio (1080p)",
@@ -1629,7 +1644,7 @@
     {
       "name": "Sportitalia Solocalcio (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:sisolocalcio.smil/playlist.m3u8",
-      "reason": "HTTP 403"
+      "reason": "HTTP 404"
     },
     {
       "name": "SuperTennis",
@@ -1675,6 +1690,11 @@
       "name": "Azteca Deportes Network (720p)",
       "url": "http://38.194.226.190:8000/play/a02r/index.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "Azteca Deportes Network (720p)",
+      "url": "https://live-manifest.production-public.tubi.io/live/6bf131c3-d664-424c-93c9-49188a788980/playlist.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Claro Sports (1080p)",
@@ -1787,11 +1807,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Sqala TV (720p)",
-      "url": "https://live-evg8.tv360.bitel.com.pe/bitel/studiotvhuanta/playlist.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Eurosport 1 Polska (1080p)",
       "url": "http://57.128.210.196:8080/264/index.m3u8",
       "reason": "URLError"
@@ -1845,6 +1860,21 @@
       "name": "beIN Sports 1 France (720p)",
       "url": "http://92.118.39.47:8081/bein1fr/index.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "Digi Sport 3 (576i)",
+      "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk3%2Fusergendxt1v7slq2rnd-got.htm",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Prima PPV 3 (576p)",
+      "url": "https://rundle.tv/proxy5.php?src=https://pulse1.sanseny001.shop/puki2/usergendxpk2s6utg0l.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Prima Sport 4 HD",
+      "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk4%2Fusergendx3j2x4tqrnd-got.htm",
+      "reason": "HTTP 403"
     },
     {
       "name": "Extreme Sports Channel (576p)",
@@ -2089,7 +2119,7 @@
     {
       "name": "Sky Sports Football",
       "url": "https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts",
-      "reason": "HTTP 404"
+      "reason": "HTTP 403"
     },
     {
       "name": "beIN Sports USA (576p)",
@@ -2189,11 +2219,6 @@
     {
       "name": "Marquee Sports Network (576p)",
       "url": "https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "NFL Network (576p)",
-      "url": "https://tvsen6.aynaott.com/nfl/index.m3u8",
       "reason": "HTTP 404"
     },
     {
