@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-11 00:28 UTC",
-  "fingerprint": "56462c35c6f54dbd1ad2d999c97a6350",
+  "updated_at": "2026-12-11 15:32 UTC",
+  "fingerprint": "afaf1a76b260f83faa253cb232ee786b",
   "total": 2370,
-  "working": 1983,
-  "in_grace_period": 28,
-  "dead": 387,
-  "hd_channels": 865,
+  "working": 1982,
+  "in_grace_period": 66,
+  "dead": 388,
+  "hd_channels": 866,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -35,7 +35,7 @@
     "Bhojpuri": {
       "total": 34,
       "working": 31,
-      "hd": 10
+      "hd": 12
     },
     "Bulgarian": {
       "total": 7,
@@ -70,7 +70,7 @@
     "English": {
       "total": 270,
       "working": 221,
-      "hd": 111
+      "hd": 110
     },
     "French": {
       "total": 19,
@@ -160,12 +160,12 @@
     "Odia": {
       "total": 33,
       "working": 29,
-      "hd": 11
+      "hd": 12
     },
     "Other": {
       "total": 40,
-      "working": 24,
-      "hd": 14
+      "working": 23,
+      "hd": 12
     },
     "Polish": {
       "total": 10,
@@ -305,7 +305,7 @@
     },
     "Entertainment": {
       "total": 269,
-      "working": 236
+      "working": 235
     },
     "General": {
       "total": 198,
@@ -1207,6 +1207,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Citi Channel Online (720p)",
+      "url": "http://cloud.logichost.in:1935/live/citi/playlist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "ME24 Tamil (720p)",
       "url": "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8",
       "reason": "TimeoutError"
@@ -1624,17 +1629,17 @@
     {
       "name": "Sportitalia (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:sportitaliahd.smil/playlist.m3u8",
-      "reason": "HTTP 404"
+      "reason": "HTTP 403"
     },
     {
       "name": "Sportitalia Motori (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:simotori.smil/playlist.m3u8",
-      "reason": "HTTP 404"
+      "reason": "HTTP 403"
     },
     {
       "name": "Sportitalia Solocalcio (1080p)",
       "url": "https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 403"
     },
     {
       "name": "Sportitalia Solocalcio (1080p)",
@@ -1644,7 +1649,7 @@
     {
       "name": "Sportitalia Solocalcio (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:sisolocalcio.smil/playlist.m3u8",
-      "reason": "HTTP 404"
+      "reason": "HTTP 403"
     },
     {
       "name": "SuperTennis",
