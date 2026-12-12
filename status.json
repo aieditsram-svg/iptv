@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-11 15:32 UTC",
-  "fingerprint": "afaf1a76b260f83faa253cb232ee786b",
+  "updated_at": "2026-12-12 07:49 UTC",
+  "fingerprint": "8c53bb0c247fab37734e61ddecd6bea6",
   "total": 2370,
-  "working": 1982,
-  "in_grace_period": 66,
-  "dead": 388,
-  "hd_channels": 866,
+  "working": 1975,
+  "in_grace_period": 27,
+  "dead": 395,
+  "hd_channels": 868,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -29,8 +29,8 @@
     },
     "Bengali": {
       "total": 102,
-      "working": 88,
-      "hd": 44
+      "working": 87,
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 34,
@@ -69,8 +69,8 @@
     },
     "English": {
       "total": 270,
-      "working": 221,
-      "hd": 110
+      "working": 220,
+      "hd": 112
     },
     "French": {
       "total": 19,
@@ -90,7 +90,7 @@
     "Gujarati": {
       "total": 48,
       "working": 44,
-      "hd": 19
+      "hd": 18
     },
     "Hebrew": {
       "total": 9,
@@ -100,7 +100,7 @@
     "Hindi": {
       "total": 715,
       "working": 644,
-      "hd": 237
+      "hd": 238
     },
     "Hungarian": {
       "total": 11,
@@ -165,11 +165,11 @@
     "Other": {
       "total": 40,
       "working": 23,
-      "hd": 12
+      "hd": 13
     },
     "Polish": {
       "total": 10,
-      "working": 6,
+      "working": 4,
       "hd": 3
     },
     "Portuguese": {
@@ -229,7 +229,7 @@
     },
     "Telugu": {
       "total": 182,
-      "working": 168,
+      "working": 166,
       "hd": 63
     },
     "Thai": {
@@ -254,7 +254,7 @@
     },
     "Vietnamese": {
       "total": 9,
-      "working": 9,
+      "working": 8,
       "hd": 7
     }
   },
@@ -293,7 +293,7 @@
     },
     "Devotional": {
       "total": 264,
-      "working": 247
+      "working": 246
     },
     "Documentary": {
       "total": 8,
@@ -325,7 +325,7 @@
     },
     "Movies": {
       "total": 125,
-      "working": 109
+      "working": 108
     },
     "Music": {
       "total": 139,
@@ -333,7 +333,7 @@
     },
     "News": {
       "total": 768,
-      "working": 715
+      "working": 714
     },
     "Outdoor": {
       "total": 17,
@@ -353,7 +353,7 @@
     },
     "Sports": {
       "total": 533,
-      "working": 318
+      "working": 314
     },
     "Travel": {
       "total": 5,
@@ -361,6 +361,11 @@
     }
   },
   "dead_channels": [
+    {
+      "name": "6 TV Telugu (576p)",
+      "url": "https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8",
+      "reason": "HTTP 404"
+    },
     {
       "name": "7S Music (360p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3H7SMUSIC/index.m3u8",
@@ -500,6 +505,11 @@
       "name": "CVR English (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HCVRNEWSENGLISH/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "CVR OM Spiritual (576p)",
+      "url": "https://mumbai-edge.smartplaytv.in/CVROM/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Dangal 2 (576p)",
@@ -725,6 +735,11 @@
       "name": "Jaihind TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HJAIHIND/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Jalsha Movies (1080p)",
+      "url": "https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Jan TV (576p)",
@@ -1614,7 +1629,7 @@
     {
       "name": "Lazio Style Channel HD (720p)",
       "url": "https://distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8",
-      "reason": "HTTP 403"
+      "reason": "URLError"
     },
     {
       "name": "Nautical Channel (576p)",
@@ -1827,6 +1842,16 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Polsat Sport Premium 1",
+      "url": "http://46.149.222.219:18002/polsatsportpremium1",
+      "reason": "TimeoutError"
+    },
+    {
+      "name": "Polsat Sport Premium 2",
+      "url": "http://46.149.222.219:18002/polsatsportpremium2",
+      "reason": "TimeoutError"
+    },
+    {
       "name": "Sport TV1",
       "url": "http://znty.dyndns.org:5010/hls/stv1.m3u8",
       "reason": "URLError"
@@ -2029,7 +2054,7 @@
     {
       "name": "Talent TV (720p)",
       "url": "http://live.talenttv.lk:8080/hls/x8kd5n3tm8e8lsv/index.m3u8",
-      "reason": "empty HLS manifest"
+      "reason": "URLError"
     },
     {
       "name": "V Sport Golf",
@@ -2127,6 +2152,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "European Racing Channel",
+      "url": "http://144.2.90.144:8001/1:0:19:1F0E:2E:55:300000:0:0:0",
+      "reason": "URLError"
+    },
+    {
       "name": "beIN Sports USA (576p)",
       "url": "https://tvsen6.aynaott.com/beinsports/index.m3u8",
       "reason": "HTTP 404"
@@ -2159,7 +2189,7 @@
     {
       "name": "ESPN 2 Latin America Colombia (1080p)",
       "url": "http://190.61.47.54:8000/play/a005/index.m3u8",
-      "reason": "HTTP 403"
+      "reason": "URLError"
     },
     {
       "name": "ESPN 3 Latin America Argentina",
@@ -2189,7 +2219,7 @@
     {
       "name": "ESPN Latin America Colombia (1080p)",
       "url": "http://190.61.47.54:8000/play/a004/index.m3u8",
-      "reason": "HTTP 403"
+      "reason": "URLError"
     },
     {
       "name": "ESPN Latin America Mexico",
@@ -2299,6 +2329,11 @@
     {
       "name": "SportsMax News (1080p)",
       "url": "http://181.79.86.130:8000/play/a081/index.m3u8",
+      "reason": "URLError"
+    },
+    {
+      "name": "HTV Sports (1080i)",
+      "url": "https://vmttv.dpdns.org/tv360?id=htv-the-thao",
       "reason": "URLError"
     }
   ]
