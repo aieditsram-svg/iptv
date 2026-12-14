@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-14 01:47 UTC",
-  "fingerprint": "247fa50cb2156bf2e41b593368a7cb55",
+  "updated_at": "2026-12-14 16:24 UTC",
+  "fingerprint": "d82220e5f207912673d9b086ae55db73",
   "total": 2362,
-  "working": 1975,
-  "in_grace_period": 33,
-  "dead": 387,
-  "hd_channels": 871,
+  "working": 1979,
+  "in_grace_period": 34,
+  "dead": 383,
+  "hd_channels": 877,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -30,12 +30,12 @@
     "Bengali": {
       "total": 100,
       "working": 87,
-      "hd": 43
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 33,
       "working": 31,
-      "hd": 11
+      "hd": 12
     },
     "Bulgarian": {
       "total": 7,
@@ -100,7 +100,7 @@
     "Hindi": {
       "total": 711,
       "working": 642,
-      "hd": 236
+      "hd": 237
     },
     "Hungarian": {
       "total": 11,
@@ -120,7 +120,7 @@
     "Kannada": {
       "total": 68,
       "working": 63,
-      "hd": 27
+      "hd": 26
     },
     "Konkani": {
       "total": 3,
@@ -144,8 +144,8 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 130,
-      "hd": 53
+      "working": 131,
+      "hd": 54
     },
     "Marathi": {
       "total": 44,
@@ -179,7 +179,7 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 149,
+      "working": 151,
       "hd": 56
     },
     "Romanian": {
@@ -224,8 +224,8 @@
     },
     "Tamil": {
       "total": 160,
-      "working": 145,
-      "hd": 67
+      "working": 146,
+      "hd": 70
     },
     "Telugu": {
       "total": 179,
@@ -301,7 +301,7 @@
     },
     "Entertainment": {
       "total": 269,
-      "working": 236
+      "working": 238
     },
     "General": {
       "total": 196,
@@ -325,7 +325,7 @@
     },
     "Music": {
       "total": 137,
-      "working": 120
+      "working": 122
     },
     "News": {
       "total": 768,
@@ -828,11 +828,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "MNTV (1080p)",
-      "url": "https://mntv.livebox.co.in/mntvhls/live.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "MTV International (576p)",
       "url": "https://yupp-music.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/index.m3u8",
       "reason": "HTTP 403"
@@ -841,11 +836,6 @@
       "name": "Music India (576p) [Geo-blocked]",
       "url": "https://tvsen3.aynaott.com/Ydvf4ppw/index.m3u8",
       "reason": "TimeoutError"
-    },
-    {
-      "name": "N Vision (1080p)",
-      "url": "https://ipcloud.live/nvision/nvisionhd/index.m3u8",
-      "reason": "HTTP 403"
     },
     {
       "name": "NDTV India (576p)",
@@ -895,11 +885,6 @@
     {
       "name": "Peace of Mind TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HPEACEOFMIND/index.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
-      "name": "Periyar Vision (1080p)",
-      "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
       "reason": "HTTP 403"
     },
     {
@@ -1033,6 +1018,11 @@
       "reason": "URLError"
     },
     {
+      "name": "Sun Surya HD (1080p)",
+      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "Suriyan TV (576p)",
       "url": "https://stream.sscloud7.com/live/suriyantv/index.m3u8",
       "reason": "URLError"
@@ -1060,16 +1050,6 @@
     {
       "name": "Tabbar Hits (576p)",
       "url": "https://fta.ektv.in/live/179/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Tabbar Hits (576p)",
-      "url": "https://mumt04.tangotv.in/m18aqlK4TABBARHITS/index.m3u8",
-      "reason": "TimeoutError"
-    },
-    {
-      "name": "Tabbar Hits (576p)",
-      "url": "https://streams.tangotv.in/TABBARHITS/ORIGIN/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -1580,7 +1560,7 @@
     {
       "name": "F1 Channel",
       "url": "https://zzytv.ddns.net/stream/US-FORMULA-1-ENG.ts",
-      "reason": "HTTP 403"
+      "reason": "RemoteDisconnected"
     },
     {
       "name": "Horse TV (576p)",
@@ -1590,7 +1570,7 @@
     {
       "name": "Lazio Style Channel HD (720p)",
       "url": "https://distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 403"
     },
     {
       "name": "Nautical Channel (576p)",
@@ -1605,17 +1585,17 @@
     {
       "name": "Sportitalia (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:sportitaliahd.smil/playlist.m3u8",
-      "reason": "HTTP 403"
+      "reason": "URLError"
     },
     {
       "name": "Sportitalia Motori (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:simotori.smil/playlist.m3u8",
-      "reason": "HTTP 403"
+      "reason": "URLError"
     },
     {
       "name": "Sportitalia Solocalcio (1080p)",
       "url": "https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 403"
     },
     {
       "name": "Sportitalia Solocalcio (1080p)",
@@ -1625,7 +1605,7 @@
     {
       "name": "Sportitalia Solocalcio (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:sisolocalcio.smil/playlist.m3u8",
-      "reason": "HTTP 403"
+      "reason": "URLError"
     },
     {
       "name": "SuperTennis",
@@ -1805,7 +1785,7 @@
     {
       "name": "Eurosport 3 Polska (1080p)",
       "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F5121596371c5191ed9b35",
-      "reason": "HTTP 403"
+      "reason": "HTTP 429"
     },
     {
       "name": "Polsat Sport Fight",
@@ -1820,7 +1800,7 @@
     {
       "name": "Polsat Sport Premium 2",
       "url": "http://46.149.222.219:18002/polsatsportpremium2",
-      "reason": "URLError"
+      "reason": "TimeoutError"
     },
     {
       "name": "Sport TV1",
@@ -2110,7 +2090,7 @@
     {
       "name": "Sky Sports Football",
       "url": "https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts",
-      "reason": "HTTP 403"
+      "reason": "RemoteDisconnected"
     },
     {
       "name": "European Racing Channel",
