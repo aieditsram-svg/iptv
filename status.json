@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-15 12:52 UTC",
-  "fingerprint": "9a17238b35dd88c85e3a04edaaaf5eb7",
-  "total": 2380,
-  "working": 1992,
-  "in_grace_period": 18,
-  "dead": 388,
-  "hd_channels": 888,
+  "updated_at": "2026-12-16 06:10 UTC",
+  "fingerprint": "50665911193520b2f28193568bcf2114",
+  "total": 2382,
+  "working": 2008,
+  "in_grace_period": 66,
+  "dead": 374,
+  "hd_channels": 875,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -34,7 +34,7 @@
     },
     "Bhojpuri": {
       "total": 33,
-      "working": 31,
+      "working": 32,
       "hd": 12
     },
     "Bulgarian": {
@@ -68,9 +68,9 @@
       "hd": 0
     },
     "English": {
-      "total": 268,
-      "working": 219,
-      "hd": 112
+      "total": 269,
+      "working": 221,
+      "hd": 114
     },
     "French": {
       "total": 19,
@@ -79,7 +79,7 @@
     },
     "German": {
       "total": 18,
-      "working": 8,
+      "working": 9,
       "hd": 4
     },
     "Greek": {
@@ -90,7 +90,7 @@
     "Gujarati": {
       "total": 47,
       "working": 44,
-      "hd": 19
+      "hd": 18
     },
     "Hebrew": {
       "total": 9,
@@ -99,8 +99,8 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 639,
-      "hd": 237
+      "working": 649,
+      "hd": 234
     },
     "Hungarian": {
       "total": 11,
@@ -120,7 +120,7 @@
     "Kannada": {
       "total": 68,
       "working": 63,
-      "hd": 27
+      "hd": 25
     },
     "Konkani": {
       "total": 3,
@@ -145,12 +145,12 @@
     "Malayalam": {
       "total": 145,
       "working": 130,
-      "hd": 53
+      "hd": 50
     },
     "Marathi": {
       "total": 44,
       "working": 43,
-      "hd": 19
+      "hd": 17
     },
     "Nepali": {
       "total": 6,
@@ -169,8 +169,8 @@
     },
     "Polish": {
       "total": 10,
-      "working": 3,
-      "hd": 2
+      "working": 4,
+      "hd": 3
     },
     "Portuguese": {
       "total": 31,
@@ -179,8 +179,8 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 151,
-      "hd": 55
+      "working": 152,
+      "hd": 56
     },
     "Romanian": {
       "total": 22,
@@ -213,9 +213,9 @@
       "hd": 0
     },
     "Spanish": {
-      "total": 128,
-      "working": 65,
-      "hd": 48
+      "total": 129,
+      "working": 66,
+      "hd": 49
     },
     "Swedish": {
       "total": 2,
@@ -225,12 +225,12 @@
     "Tamil": {
       "total": 160,
       "working": 146,
-      "hd": 70
+      "hd": 65
     },
     "Telugu": {
       "total": 179,
       "working": 163,
-      "hd": 62
+      "hd": 60
     },
     "Thai": {
       "total": 1,
@@ -289,7 +289,7 @@
     },
     "Devotional": {
       "total": 264,
-      "working": 248
+      "working": 249
     },
     "Documentary": {
       "total": 8,
@@ -301,11 +301,11 @@
     },
     "Entertainment": {
       "total": 269,
-      "working": 236
+      "working": 239
     },
     "General": {
       "total": 196,
-      "working": 178
+      "working": 179
     },
     "Kids": {
       "total": 7,
@@ -321,15 +321,15 @@
     },
     "Movies": {
       "total": 122,
-      "working": 107
+      "working": 110
     },
     "Music": {
       "total": 137,
-      "working": 122
+      "working": 123
     },
     "News": {
       "total": 768,
-      "working": 709
+      "working": 712
     },
     "Outdoor": {
       "total": 17,
@@ -348,8 +348,8 @@
       "working": 2
     },
     "Sports": {
-      "total": 557,
-      "working": 336
+      "total": 559,
+      "working": 340
     },
     "Travel": {
       "total": 5,
@@ -388,11 +388,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "ABP News (576p)",
-      "url": "http://163.61.226.31:9981/stream/channelid/326226352?profile=pass",
-      "reason": "RemoteDisconnected"
-    },
-    {
       "name": "AKD Calcutta News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HAKDCALCUTTANEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -418,24 +413,9 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "B4U Bhojpuri (576p)",
-      "url": "http://163.61.226.31:9981/stream/channelid/1866402338?profile=pass",
-      "reason": "RemoteDisconnected"
-    },
-    {
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
       "url": "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "B4U Kadak (576p)",
-      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "B4U Music (576p)",
-      "url": "http://163.61.226.31:9981/stream/channelid/494430938?profile=pass",
-      "reason": "RemoteDisconnected"
     },
     {
       "name": "B4U Music (576p)",
@@ -494,28 +474,13 @@
     },
     {
       "name": "Dangal 2 (576p)",
-      "url": "http://163.61.226.31:9981/stream/channelid/568470441?profile=pass",
-      "reason": "RemoteDisconnected"
-    },
-    {
-      "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Dangal TV (576p)",
-      "url": "http://163.61.226.31:9981/stream/channelid/359795895?profile=pass",
-      "reason": "RemoteDisconnected"
     },
     {
       "name": "DD Girnar (576p)",
       "url": "https://fta.ektv.in/live/368/master.m3u8",
       "reason": "HTTP 404"
-    },
-    {
-      "name": "DD News (576p)",
-      "url": "http://163.61.226.31:9981/stream/channelid/920088460?profile=pass",
-      "reason": "RemoteDisconnected"
     },
     {
       "name": "Dharsan TV (720p)",
@@ -638,19 +603,9 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Good News Today (576p)",
-      "url": "http://163.61.226.31:9981/stream/channelid/1288881331?profile=pass",
-      "reason": "RemoteDisconnected"
-    },
-    {
       "name": "GTC News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HGTCNEWS/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "GTC Punjabi (576p)",
-      "url": "http://163.61.226.31:9981/stream/channelid/836075567?profile=pass",
-      "reason": "RemoteDisconnected"
     },
     {
       "name": "Guarantee News (576p)",
@@ -661,11 +616,6 @@
       "name": "Gujarat First (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HGUJARATFIRST/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Harvest USA (576p)",
-      "url": "https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestusa/d57ffba6564caea2fee3f4085f19a098.sdp/playlist.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Hi Dost! (576p)",
@@ -701,6 +651,11 @@
       "name": "India News Punjab/Himachal (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HINDIANEWSPBHPJ&K/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "India Today (720p)",
+      "url": "https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-293160/master.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "INews (576p)",
@@ -791,16 +746,6 @@
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
       "reason": "HTTP 400"
-    },
-    {
-      "name": "Manoranjan Grand (576p)",
-      "url": "http://163.61.226.31:9981/stream/channelid/1752367052?profile=pass",
-      "reason": "RemoteDisconnected"
-    },
-    {
-      "name": "Manoranjan TV (576p)",
-      "url": "http://163.61.226.31:9981/stream/channelid/889274687?profile=pass",
-      "reason": "RemoteDisconnected"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -1108,11 +1053,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "TV9 Bharatvarsh (576p)",
-      "url": "http://163.61.226.31:9981/stream/channelid/581061846?profile=pass",
-      "reason": "RemoteDisconnected"
-    },
-    {
       "name": "Valam TV Dayro (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HVALAMDAIRO/index.m3u8",
       "reason": "HTTP 403"
@@ -1260,7 +1200,7 @@
     {
       "name": "Red Bull TV SD (720p)",
       "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8",
-      "reason": "HTTP 404"
+      "reason": "HTTP 503"
     },
     {
       "name": "Canal+ Golf",
@@ -1498,11 +1438,6 @@
       "reason": "URLError"
     },
     {
-      "name": "Eurosport 2 Germany",
-      "url": "http://46.244.99.71:8181/stream/74/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Eurosport 2 Portugal",
       "url": "http://185.228.163.146:8000/play/a048/index.m3u8",
       "reason": "URLError"
@@ -1615,7 +1550,7 @@
     {
       "name": "Sportitalia Solocalcio (1080p)",
       "url": "https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8",
-      "reason": "HTTP 403"
+      "reason": "URLError"
     },
     {
       "name": "Sportitalia Solocalcio (1080p)",
@@ -1796,11 +1731,6 @@
       "name": "Eurosport 2 Polska (1080p)",
       "url": "http://57.128.210.196:8080/263/index.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "Eurosport 3 Polska (1080p)",
-      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F5121596371c5191ed9b35",
-      "reason": "HTTP 429"
     },
     {
       "name": "Polsat Sport Fight",
