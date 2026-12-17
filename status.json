@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-17 20:42 UTC",
-  "fingerprint": "2a6fd16b5d3c688d0046bb2c07207f85",
+  "updated_at": "2026-12-17 23:53 UTC",
+  "fingerprint": "cf21e394954256cb2cf177fa3898efb1",
   "total": 2388,
   "working": 1953,
-  "in_grace_period": 16,
+  "in_grace_period": 23,
   "dead": 435,
-  "hd_channels": 871,
+  "hd_channels": 873,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -34,7 +34,7 @@
     },
     "Bhojpuri": {
       "total": 33,
-      "working": 32,
+      "working": 31,
       "hd": 12
     },
     "Bulgarian": {
@@ -70,7 +70,7 @@
     "English": {
       "total": 270,
       "working": 215,
-      "hd": 113
+      "hd": 114
     },
     "French": {
       "total": 19,
@@ -99,7 +99,7 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 636,
+      "working": 637,
       "hd": 234
     },
     "Hungarian": {
@@ -165,7 +165,7 @@
     "Other": {
       "total": 40,
       "working": 25,
-      "hd": 13
+      "hd": 15
     },
     "Polish": {
       "total": 10,
@@ -180,7 +180,7 @@
     "Punjabi": {
       "total": 160,
       "working": 150,
-      "hd": 55
+      "hd": 54
     },
     "Romanian": {
       "total": 21,
@@ -301,7 +301,7 @@
     },
     "Entertainment": {
       "total": 269,
-      "working": 227
+      "working": 228
     },
     "General": {
       "total": 196,
@@ -321,7 +321,7 @@
     },
     "Movies": {
       "total": 122,
-      "working": 110
+      "working": 109
     },
     "Music": {
       "total": 137,
@@ -436,6 +436,11 @@
       "name": "Ayush TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlAYUSHTV/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "B4U Bhojpuri (1080p)",
+      "url": "https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8",
+      "reason": "TimeoutError"
     },
     {
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
@@ -985,7 +990,7 @@
     {
       "name": "Periyar Vision (1080p)",
       "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
-      "reason": "HTTP 503"
+      "reason": "HTTP 403"
     },
     {
       "name": "Powervision TV (576p)",
@@ -1041,6 +1046,11 @@
       "name": "Puthiya Thalaimurai (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPUTHIYATHALAIMURAI/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Q TV (576p) [Geo-blocked]",
+      "url": "https://tvsen6.aynaott.com/3PjZZahm/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "R Plus Gold (576p)",
@@ -1156,16 +1166,6 @@
       "name": "Shemaroo Marathi Bana (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlSHEMAROOMARATHIBANA/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Shubh Cinema TV (576p)",
@@ -1585,7 +1585,7 @@
     {
       "name": "TNT Sports Premium HD",
       "url": "https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8",
-      "reason": "HTTP 404"
+      "reason": "not a valid HLS manifest"
     },
     {
       "name": "CCTV-5+",
@@ -1780,7 +1780,7 @@
     {
       "name": "F1 Channel",
       "url": "https://zzytv.ddns.net/stream/US-FORMULA-1-ENG.ts",
-      "reason": "RemoteDisconnected"
+      "reason": "URLError"
     },
     {
       "name": "EQUtv (576p)",
@@ -1810,17 +1810,17 @@
     {
       "name": "Sportitalia (1080p)",
       "url": "https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 403"
     },
     {
       "name": "Sportitalia Motori (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:simotori.smil/playlist.m3u8",
-      "reason": "HTTP 403"
+      "reason": "HTTP 404"
     },
     {
       "name": "Sportitalia Solocalcio (1080p)",
       "url": "https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8",
-      "reason": "HTTP 403"
+      "reason": "URLError"
     },
     {
       "name": "Sportitalia Solocalcio (1080p)",
@@ -1830,7 +1830,7 @@
     {
       "name": "Sportitalia Solocalcio (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:sisolocalcio.smil/playlist.m3u8",
-      "reason": "HTTP 403"
+      "reason": "HTTP 404"
     },
     {
       "name": "SuperTennis (1080p)",
@@ -1940,7 +1940,7 @@
     {
       "name": "M-Net Sport",
       "url": "https://live.mnet.mk/hls/mnet-sport.m3u8",
-      "reason": "HTTP 500"
+      "reason": "not a valid HLS manifest"
     },
     {
       "name": "Eurosport",
@@ -2115,7 +2115,7 @@
     {
       "name": "KHL (576p)",
       "url": "http://176.118.197.101/KHL/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "KHL (576p)",
