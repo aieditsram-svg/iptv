@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-17 03:22 UTC",
-  "fingerprint": "d512808323e9914597c5bb174402a549",
+  "updated_at": "2026-12-17 10:08 UTC",
+  "fingerprint": "e8a3a6b2c388e30175b050c39b0fe43f",
   "total": 2386,
   "working": 1956,
-  "in_grace_period": 16,
+  "in_grace_period": 27,
   "dead": 430,
-  "hd_channels": 869,
+  "hd_channels": 870,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -30,7 +30,7 @@
     "Bengali": {
       "total": 100,
       "working": 85,
-      "hd": 42
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 33,
@@ -144,8 +144,8 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 123,
-      "hd": 50
+      "working": 122,
+      "hd": 49
     },
     "Marathi": {
       "total": 44,
@@ -229,8 +229,8 @@
     },
     "Telugu": {
       "total": 179,
-      "working": 156,
-      "hd": 59
+      "working": 157,
+      "hd": 60
     },
     "Thai": {
       "total": 1,
@@ -301,7 +301,7 @@
     },
     "Entertainment": {
       "total": 269,
-      "working": 231
+      "working": 230
     },
     "General": {
       "total": 196,
@@ -329,7 +329,7 @@
     },
     "News": {
       "total": 768,
-      "working": 684
+      "working": 685
     },
     "Outdoor": {
       "total": 17,
@@ -360,7 +360,7 @@
     {
       "name": "6 TV Telugu (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "TimeoutError"
     },
     {
       "name": "7S Music (360p)",
@@ -421,11 +421,6 @@
       "name": "Andy Haryana (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Anjali TV (720p)",
-      "url": "https://mumbai-edge.smartplaytv.in/AnjaliTV/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Asianet Middle East (576p)",
@@ -705,7 +700,7 @@
     {
       "name": "HMTV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/HMTV/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "TimeoutError"
     },
     {
       "name": "HNN 24x7 (576p)",
@@ -991,6 +986,11 @@
       "name": "Powervision TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPOWERVISION/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Powran Media (720p) [Not 24/7]",
+      "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
+      "reason": "HTTP 503"
     },
     {
       "name": "Prameya News7 (576p)",
@@ -1470,7 +1470,7 @@
     {
       "name": "Беларусь 5 Интернет (1080p) [Not 24/7]",
       "url": "https://edge59.dc.beltelecom.by/ngtrk/smil:belarus5int.smil/playlist.m3u8",
-      "reason": "HTTP 404"
+      "reason": "HTTP 403"
     },
     {
       "name": "Tigo Sports (720p) [Geo-blocked]",
@@ -2010,12 +2010,12 @@
     {
       "name": "Eurosport 3 Polska (1080p)",
       "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F5121596371c5191ed9b35",
-      "reason": "HTTP 403"
+      "reason": "HTTP 429"
     },
     {
       "name": "Eurosport 4 Polska (1080p)",
       "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2896573317d9d69e0e2d72",
-      "reason": "HTTP 403"
+      "reason": "HTTP 429"
     },
     {
       "name": "Polsat Sport Fight",
@@ -2070,12 +2070,12 @@
     {
       "name": "beIN Sports 2 France",
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
-      "reason": "TimeoutError"
+      "reason": "returned HTML page"
     },
     {
       "name": "beIN Sports English 2",
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540",
-      "reason": "TimeoutError"
+      "reason": "returned HTML page"
     },
     {
       "name": "Prima Sport 4 HD",
