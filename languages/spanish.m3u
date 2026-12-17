@@ -1,5 +1,5 @@
 #EXTM3U
-# Working Spanish channels, updated 2026-12-17 10:08 UTC
+# Working Spanish channels, updated 2026-12-17 16:29 UTC
 #EXTINF:-1 tvg-id="AmericaSports.ar@SD" x-categories="Sports" tvg-logo="https://i.imgur.com/GOQ9zOI.png" x-category="Sports" tvg-language="Spanish" group-title="Spanish" height="1080",America Sports (1080p)
 http://200.50.155.180:8010/play/a0h0d/index.m3u8
 #EXTINF:-1 tvg-id="AngelTV.in@Spanish" x-categories="Devotional" tvg-logo="https://i.imgur.com/qKLEGU7.png" x-category="Devotional" tvg-language="Spanish" group-title="Spanish" height="720",Angel TV Spanish (720p)
@@ -117,6 +117,10 @@ http://181.78.79.131:8000/play/a0q9
 http://181.78.79.131:8000/play/a0mo
 #EXTINF:-1 tvg-id="TourSpotTV.do@HD" x-categories="Sports" tvg-logo="https://imgur.com/khj869k.png" x-category="Sports" tvg-language="Spanish" group-title="Spanish" height="1280",Tour Spot TV (1280p) [Not 24/7]
 https://fox.hostlagarto.com:8081/toursporttv/playlist.m3u8
+#EXTINF:-1 tvg-id="TUDN.mx@SD" x-categories="Sports" tvg-logo="https://i.imgur.com/oT5CAvd.png" x-category="Sports" tvg-language="Spanish" group-title="Spanish" height="1080",TUDN (1080p)
+https://streaming.alwaysdata.net/tudn.php
+#EXTINF:-1 tvg-id="TUDN.us@SD" x-categories="Sports" tvg-logo="https://i.imgur.com/oT5CAvd.png" x-category="Sports" tvg-language="Spanish" group-title="Spanish" height="1080",TUDN (1080p) [Geo-blocked]
+https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
 #EXTINF:-1 tvg-id="TurfMovil.cl@SD" x-categories="Sports" tvg-logo="https://i.imgur.com/TwIe4lK.png" x-category="Sports" tvg-language="Spanish" group-title="Spanish" height="720",Turf Movil (720p)
 https://tvturf4.janus.cl/playlist/stream.m3u8?d=w&id=
 #EXTINF:-1 tvg-id="TyCSports.ar@SD" x-categories="Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" x-category="Sports" tvg-language="Spanish" group-title="Spanish" height="1080",TyC Sports (1080p)
