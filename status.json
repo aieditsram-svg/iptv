@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-18 19:54 UTC",
-  "fingerprint": "b23a54e99a88164da7af08a69fe6d71e",
+  "updated_at": "2026-12-18 23:12 UTC",
+  "fingerprint": "2a2e4c1c893017b5e7c934e25bc26a2a",
   "total": 2398,
-  "working": 1965,
+  "working": 1963,
   "in_grace_period": 16,
-  "dead": 433,
-  "hd_channels": 886,
+  "dead": 435,
+  "hd_channels": 885,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -20,7 +20,7 @@
     "Assamese": {
       "total": 44,
       "working": 43,
-      "hd": 14
+      "hd": 13
     },
     "Belarusian": {
       "total": 2,
@@ -39,8 +39,8 @@
     },
     "Bulgarian": {
       "total": 7,
-      "working": 7,
-      "hd": 4
+      "working": 6,
+      "hd": 3
     },
     "Catalan": {
       "total": 4,
@@ -69,7 +69,7 @@
     },
     "English": {
       "total": 270,
-      "working": 215,
+      "working": 214,
       "hd": 113
     },
     "French": {
@@ -99,8 +99,8 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 637,
-      "hd": 234
+      "working": 635,
+      "hd": 232
     },
     "Hungarian": {
       "total": 11,
@@ -114,8 +114,8 @@
     },
     "Italian": {
       "total": 24,
-      "working": 14,
-      "hd": 9
+      "working": 16,
+      "hd": 11
     },
     "Kannada": {
       "total": 68,
@@ -165,7 +165,7 @@
     "Other": {
       "total": 40,
       "working": 25,
-      "hd": 14
+      "hd": 15
     },
     "Persian": {
       "total": 1,
@@ -294,7 +294,7 @@
     },
     "Devotional": {
       "total": 264,
-      "working": 245
+      "working": 244
     },
     "Documentary": {
       "total": 8,
@@ -310,7 +310,7 @@
     },
     "General": {
       "total": 196,
-      "working": 177
+      "working": 176
     },
     "Kids": {
       "total": 7,
@@ -326,7 +326,7 @@
     },
     "Movies": {
       "total": 122,
-      "working": 108
+      "working": 109
     },
     "Music": {
       "total": 137,
@@ -334,7 +334,7 @@
     },
     "News": {
       "total": 768,
-      "working": 687
+      "working": 686
     },
     "Outdoor": {
       "total": 17,
@@ -453,11 +453,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "B4U Kadak (576p)",
-      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "B4U Music (576p)",
       "url": "https://tvsen3.aynaott.com/8m7Vmh3K/index.m3u8",
       "reason": "TimeoutError"
@@ -536,6 +531,11 @@
       "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "DD Arun Prabha (576p)",
+      "url": "https://fta.ektv.in/live/203/master.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "DD Girnar (576p)",
@@ -798,6 +798,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "KBC News (1080p)",
+      "url": "https://stream.ottlive.co.in/kbcnews/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Kerala Today TV (1080p)",
       "url": "https://live.skystream.in/live/krlatoday/index.m3u8",
       "reason": "HTTP 404"
@@ -995,7 +1000,7 @@
     {
       "name": "Periyar Vision (1080p)",
       "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
-      "reason": "HTTP 503"
+      "reason": "HTTP 403"
     },
     {
       "name": "Powervision TV (576p)",
@@ -1171,6 +1176,11 @@
       "name": "Shubhsandesh TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSHUBHSANDESH/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Sindh TV (720p)",
+      "url": "https://samitaorigin.tangotv.in/SINDHTV/SAMITAORIGIN/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Siri Kannada (576p)",
@@ -1558,6 +1568,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Diema Sport (1080p)",
+      "url": "https://cdn.bulgariatv.workers.dev/diemasport.m3u8",
+      "reason": "HTTP 429"
+    },
+    {
       "name": "Fight Network (1080p)",
       "url": "https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8",
       "reason": "URLError"
@@ -1793,28 +1808,18 @@
       "reason": "TimeoutError"
     },
     {
-      "name": "Lazio Style Channel HD (720p)",
-      "url": "https://distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8",
-      "reason": "URLError"
-    },
-    {
       "name": "Nautical Channel (576p)",
       "url": "https://cdn78-at.azotosolutions.com/cdnedge39/Canale2/master.m3u8",
       "reason": "TimeoutError"
     },
     {
-      "name": "Sportitalia (1080p)",
-      "url": "https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8",
-      "reason": "URLError"
+      "name": "Sky Sport F1",
+      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F22890389722acc4573933d",
+      "reason": "HTTP 429"
     },
     {
       "name": "Sportitalia Motori (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:simotori.smil/playlist.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
-      "name": "Sportitalia Solocalcio (1080p)",
-      "url": "https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8",
       "reason": "HTTP 403"
     },
     {
@@ -2080,7 +2085,7 @@
     {
       "name": "WAPA-TV 4.2 (720p) [Not 24/7]",
       "url": "https://wapa.hostless.app/WAPA-TV-4-2.m3u8",
-      "reason": "HTTP 403"
+      "reason": "HTTP 503"
     },
     {
       "name": "beIN Sports 2 France",
@@ -2255,6 +2260,11 @@
     {
       "name": "Talent TV (720p)",
       "url": "http://live.talenttv.lk:8080/hls/x8kd5n3tm8e8lsv/index.m3u8",
+      "reason": "empty HLS manifest"
+    },
+    {
+      "name": "Talent TV (480p)",
+      "url": "https://cast.talenttv.lk/hls/mcrlo1ygwpu8x4bj/index.m3u8",
       "reason": "empty HLS manifest"
     },
     {
