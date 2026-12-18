@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-18 02:48 UTC",
-  "fingerprint": "47c18b9b5f49981feffc68892e4641ea",
+  "updated_at": "2026-12-18 08:52 UTC",
+  "fingerprint": "14747dd39492a496a69260ee7acebd1d",
   "total": 2398,
-  "working": 1967,
-  "in_grace_period": 21,
-  "dead": 431,
-  "hd_channels": 883,
+  "working": 1966,
+  "in_grace_period": 15,
+  "dead": 432,
+  "hd_channels": 884,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -29,7 +29,7 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 85,
+      "working": 86,
       "hd": 43
     },
     "Bhojpuri": {
@@ -90,7 +90,7 @@
     "Gujarati": {
       "total": 47,
       "working": 42,
-      "hd": 18
+      "hd": 17
     },
     "Hebrew": {
       "total": 9,
@@ -144,8 +144,8 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 121,
-      "hd": 48
+      "working": 122,
+      "hd": 49
     },
     "Marathi": {
       "total": 44,
@@ -179,7 +179,7 @@
     },
     "Portuguese": {
       "total": 31,
-      "working": 11,
+      "working": 7,
       "hd": 7
     },
     "Punjabi": {
@@ -229,8 +229,8 @@
     },
     "Tamil": {
       "total": 160,
-      "working": 137,
-      "hd": 64
+      "working": 138,
+      "hd": 65
     },
     "Telugu": {
       "total": 179,
@@ -306,7 +306,7 @@
     },
     "Entertainment": {
       "total": 269,
-      "working": 229
+      "working": 230
     },
     "General": {
       "total": 196,
@@ -330,11 +330,11 @@
     },
     "Music": {
       "total": 137,
-      "working": 119
+      "working": 120
     },
     "News": {
       "total": 768,
-      "working": 686
+      "working": 687
     },
     "Outdoor": {
       "total": 17,
@@ -354,7 +354,7 @@
     },
     "Sports": {
       "total": 575,
-      "working": 348
+      "working": 344
     },
     "Travel": {
       "total": 5,
@@ -670,7 +670,7 @@
     {
       "name": "Good News Today (720p)",
       "url": "https://aajtaklive.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3196cced-ce29-4219-9809-f07ccdaa02b9/vglive-sk-848805/master.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 404"
     },
     {
       "name": "Goodness TV (576p)",
@@ -806,11 +806,6 @@
       "name": "Kolkata TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKOLKATATV/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "M Nadu TV (576p)",
-      "url": "https://cloudcdnplayer.mslivestream.net/mslivecdn/mnadu/index.m3u8",
-      "reason": "URLError"
     },
     {
       "name": "Madha TV (576p)",
@@ -995,7 +990,7 @@
     {
       "name": "Periyar Vision (1080p)",
       "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
-      "reason": "HTTP 503"
+      "reason": "HTTP 403"
     },
     {
       "name": "Powervision TV (576p)",
@@ -1005,7 +1000,7 @@
     {
       "name": "Powran Media (720p) [Not 24/7]",
       "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "HTTP 503"
     },
     {
       "name": "Prameya News7 (576p)",
@@ -1126,11 +1121,6 @@
       "name": "Sangeet Bangla (576p)",
       "url": "http://103.165.93.31:8095/sangeetBangla/index.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "Sangeet Bangla (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Sangeet Marathi (576p)",
@@ -1368,11 +1358,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Malabar Channel Live (720p)",
-      "url": "http://cloud.logichost.in:1935/live/malabarnews/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "ME24 Tamil (720p)",
       "url": "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8",
       "reason": "TimeoutError"
@@ -1546,6 +1531,26 @@
       "name": "TVMatic Fight (720p)",
       "url": "http://cdn.tvmatic.net/fight.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "ESPN HD (720p)",
+      "url": "https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "ESPN 3 HD (720p)",
+      "url": "https://streaming.sattvgo.com.br/ESPN3_HD/playlist.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "ESPN 4 HD (720p)",
+      "url": "https://streaming.sattvgo.com.br/ESPN4_HD/playlist.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Band Sports (720p)",
+      "url": "https://streaming.sattvgo.com.br/BAND_SPORTS_HD/playlist.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Fight Network (1080p)",
@@ -1795,7 +1800,7 @@
     {
       "name": "Sportitalia (1080p)",
       "url": "https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8",
-      "reason": "HTTP 403"
+      "reason": "URLError"
     },
     {
       "name": "Sportitalia Motori (720p) [Geo-blocked]",
@@ -1805,7 +1810,7 @@
     {
       "name": "Sportitalia Solocalcio (1080p)",
       "url": "https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 403"
     },
     {
       "name": "Sportitalia Solocalcio (1080p)",
@@ -2075,12 +2080,12 @@
     {
       "name": "beIN Sports 2 France",
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
-      "reason": "returned HTML page"
+      "reason": "TimeoutError"
     },
     {
       "name": "beIN Sports English 2",
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540",
-      "reason": "returned HTML page"
+      "reason": "TimeoutError"
     },
     {
       "name": "Prima Sport 4 HD",
