@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-18 15:26 UTC",
-  "fingerprint": "c07672dcebdcb88bcee5c849e12b7313",
+  "updated_at": "2026-12-18 19:54 UTC",
+  "fingerprint": "b23a54e99a88164da7af08a69fe6d71e",
   "total": 2398,
-  "working": 1963,
-  "in_grace_period": 14,
-  "dead": 435,
-  "hd_channels": 883,
+  "working": 1965,
+  "in_grace_period": 16,
+  "dead": 433,
+  "hd_channels": 886,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -99,7 +99,7 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 636,
+      "working": 637,
       "hd": 234
     },
     "Hungarian": {
@@ -144,8 +144,8 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 121,
-      "hd": 48
+      "working": 122,
+      "hd": 49
     },
     "Marathi": {
       "total": 44,
@@ -164,8 +164,8 @@
     },
     "Other": {
       "total": 40,
-      "working": 24,
-      "hd": 13
+      "working": 25,
+      "hd": 14
     },
     "Persian": {
       "total": 1,
@@ -184,8 +184,8 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 150,
-      "hd": 54
+      "working": 149,
+      "hd": 55
     },
     "Romanian": {
       "total": 21,
@@ -306,7 +306,7 @@
     },
     "Entertainment": {
       "total": 269,
-      "working": 229
+      "working": 230
     },
     "General": {
       "total": 196,
@@ -330,11 +330,11 @@
     },
     "Music": {
       "total": 137,
-      "working": 120
+      "working": 119
     },
     "News": {
       "total": 768,
-      "working": 686
+      "working": 687
     },
     "Outdoor": {
       "total": 17,
@@ -354,7 +354,7 @@
     },
     "Sports": {
       "total": 575,
-      "working": 343
+      "working": 344
     },
     "Travel": {
       "total": 5,
@@ -923,11 +923,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "News 1 India (576p)",
-      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "News 1st (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWS1STKANNADA/index.m3u8",
       "reason": "HTTP 403"
@@ -1006,11 +1001,6 @@
       "name": "Powervision TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPOWERVISION/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Powran Media (720p) [Not 24/7]",
-      "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
-      "reason": "HTTP 503"
     },
     {
       "name": "Prameya News7 (576p)",
@@ -1240,6 +1230,11 @@
     {
       "name": "Tabbar Hits (576p)",
       "url": "https://fta.ektv.in/live/179/master.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Tabbar Hits (576p)",
+      "url": "https://streams.tangotv.in/TABBARHITS/ORIGIN/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -1800,7 +1795,7 @@
     {
       "name": "Lazio Style Channel HD (720p)",
       "url": "https://distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8",
-      "reason": "HTTP 403"
+      "reason": "URLError"
     },
     {
       "name": "Nautical Channel (576p)",
@@ -1820,7 +1815,7 @@
     {
       "name": "Sportitalia Solocalcio (1080p)",
       "url": "https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 403"
     },
     {
       "name": "Sportitalia Solocalcio (1080p)",
@@ -1906,11 +1901,6 @@
       "name": "TV Cuatro 4.3 (1080p)",
       "url": "https://5ca3e84a76d30.streamlock.net/tv43gto/tv43gto.smil/.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "MRTV Sports [Not 24/7]",
-      "url": "https://mrtvott.com/cache/MRTV-SPORT/master.m3u8",
-      "reason": "URLError"
     },
     {
       "name": "FightBox Poland (576i)",
@@ -2090,7 +2080,7 @@
     {
       "name": "WAPA-TV 4.2 (720p) [Not 24/7]",
       "url": "https://wapa.hostless.app/WAPA-TV-4-2.m3u8",
-      "reason": "HTTP 503"
+      "reason": "HTTP 403"
     },
     {
       "name": "beIN Sports 2 France",
