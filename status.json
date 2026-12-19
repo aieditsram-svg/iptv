@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-19 07:45 UTC",
-  "fingerprint": "eb5ce7e718f1da30ad3d990ddbb86c12",
+  "updated_at": "2026-12-19 13:37 UTC",
+  "fingerprint": "1b874cb49fd8b9767880c7453cf1f762",
   "total": 2380,
   "working": 1971,
-  "in_grace_period": 28,
+  "in_grace_period": 30,
   "dead": 409,
-  "hd_channels": 894,
+  "hd_channels": 892,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -29,7 +29,7 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 85,
+      "working": 86,
       "hd": 44
     },
     "Bhojpuri": {
@@ -65,12 +65,12 @@
     "English": {
       "total": 264,
       "working": 216,
-      "hd": 116
+      "hd": 114
     },
     "French": {
       "total": 19,
       "working": 13,
-      "hd": 10
+      "hd": 11
     },
     "German": {
       "total": 18,
@@ -94,7 +94,7 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 635,
+      "working": 634,
       "hd": 231
     },
     "Hungarian": {
@@ -139,8 +139,8 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 122,
-      "hd": 49
+      "working": 123,
+      "hd": 50
     },
     "Marathi": {
       "total": 44,
@@ -180,7 +180,7 @@
     "Punjabi": {
       "total": 160,
       "working": 149,
-      "hd": 55
+      "hd": 54
     },
     "Romanian": {
       "total": 21,
@@ -214,8 +214,8 @@
     },
     "Spanish": {
       "total": 119,
-      "working": 68,
-      "hd": 51
+      "working": 67,
+      "hd": 50
     },
     "Swedish": {
       "total": 4,
@@ -289,7 +289,7 @@
     },
     "Devotional": {
       "total": 264,
-      "working": 244
+      "working": 243
     },
     "Documentary": {
       "total": 8,
@@ -301,7 +301,7 @@
     },
     "Entertainment": {
       "total": 269,
-      "working": 229
+      "working": 231
     },
     "General": {
       "total": 196,
@@ -321,11 +321,11 @@
     },
     "Movies": {
       "total": 122,
-      "working": 109
+      "working": 108
     },
     "Music": {
       "total": 137,
-      "working": 119
+      "working": 120
     },
     "News": {
       "total": 768,
@@ -349,7 +349,7 @@
     },
     "Sports": {
       "total": 556,
-      "working": 352
+      "working": 351
     },
     "Travel": {
       "total": 5,
@@ -446,6 +446,11 @@
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
       "url": "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "B4U Movies (576p)",
+      "url": "https://streams.tangotv.in/B4UMOVIES/ORIGIN/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "B4U Music (576p)",
@@ -740,7 +745,7 @@
     {
       "name": "INews (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/INews/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "TimeoutError"
     },
     {
       "name": "INews (576p)",
@@ -808,9 +813,9 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Khushboo Bangla (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8",
-      "reason": "HTTP 404"
+      "name": "Knock Bhakti (1080p)",
+      "url": "https://knocktv2.wiseplayout.com/Knock_Bhakti_EST/master.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "Kolkata TV (576p)",
@@ -840,7 +845,7 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 400"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -1006,11 +1011,6 @@
       "name": "Powervision TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPOWERVISION/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Powran Media (720p) [Not 24/7]",
-      "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
-      "reason": "HTTP 503"
     },
     {
       "name": "Prameya News7 (576p)",
@@ -1240,11 +1240,6 @@
     {
       "name": "Tabbar Hits (576p)",
       "url": "https://fta.ektv.in/live/179/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Tabbar Hits (576p)",
-      "url": "https://streams.tangotv.in/TABBARHITS/ORIGIN/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -1565,7 +1560,7 @@
     {
       "name": "TNT Sports Premium HD",
       "url": "https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8",
-      "reason": "not a valid HLS manifest"
+      "reason": "HTTP 404"
     },
     {
       "name": "CCTV-5+",
@@ -1631,6 +1626,11 @@
       "name": "Sporty TV",
       "url": "https://dash2.antik.sk/live/sporty_tv/index.m3u8",
       "reason": "HTTP 404"
+    },
+    {
+      "name": "CDN Deportes (720p)",
+      "url": "https://canalesdominicanos.live/s.php?c=036&f=stream.m3u8",
+      "reason": "HTTP 424"
     },
     {
       "name": "Awapa Sports TV (1080p) [Not 24/7]",
@@ -1865,7 +1865,7 @@
     {
       "name": "M-Net Sport",
       "url": "https://live.mnet.mk/hls/mnet-sport.m3u8",
-      "reason": "not a valid HLS manifest"
+      "reason": "HTTP 500"
     },
     {
       "name": "One Golf (720p)",
@@ -2000,12 +2000,12 @@
     {
       "name": "beIN Sports 2 France",
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
-      "reason": "returned HTML page"
+      "reason": "TimeoutError"
     },
     {
       "name": "beIN Sports English 2",
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540",
-      "reason": "returned HTML page"
+      "reason": "TimeoutError"
     },
     {
       "name": "Prima Sport 4 HD",
@@ -2230,17 +2230,17 @@
     {
       "name": "Sky Sports F1 (720p)",
       "url": "https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 403"
     },
     {
       "name": "Sky Sports News (576p)",
       "url": "https://cdn.stmify.com/out/v1/SKY_SPORTS_PREMIER_LEAGUE/index.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 403"
     },
     {
       "name": "Sky Sports NFL (720p)",
       "url": "https://cdn.stmify.com/out/v1/SKY_SPORTS_ACTION/index.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 403"
     },
     {
       "name": "European Racing Channel",
