@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-19 02:05 UTC",
-  "fingerprint": "0b98fde0767befdc9771f2a566469dcb",
+  "updated_at": "2026-12-19 07:45 UTC",
+  "fingerprint": "eb5ce7e718f1da30ad3d990ddbb86c12",
   "total": 2380,
-  "working": 1969,
-  "in_grace_period": 48,
-  "dead": 411,
-  "hd_channels": 890,
+  "working": 1971,
+  "in_grace_period": 28,
+  "dead": 409,
+  "hd_channels": 894,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -29,8 +29,8 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 86,
-      "hd": 43
+      "working": 85,
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 33,
@@ -64,8 +64,8 @@
     },
     "English": {
       "total": 264,
-      "working": 215,
-      "hd": 115
+      "working": 216,
+      "hd": 116
     },
     "French": {
       "total": 19,
@@ -85,7 +85,7 @@
     "Gujarati": {
       "total": 47,
       "working": 42,
-      "hd": 16
+      "hd": 17
     },
     "Hebrew": {
       "total": 9,
@@ -94,8 +94,8 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 634,
-      "hd": 232
+      "working": 635,
+      "hd": 231
     },
     "Hungarian": {
       "total": 11,
@@ -225,12 +225,12 @@
     "Tamil": {
       "total": 160,
       "working": 139,
-      "hd": 65
+      "hd": 66
     },
     "Telugu": {
       "total": 179,
-      "working": 156,
-      "hd": 59
+      "working": 157,
+      "hd": 60
     },
     "Thai": {
       "total": 1,
@@ -301,11 +301,11 @@
     },
     "Entertainment": {
       "total": 269,
-      "working": 230
+      "working": 229
     },
     "General": {
       "total": 196,
-      "working": 175
+      "working": 176
     },
     "Kids": {
       "total": 8,
@@ -329,7 +329,7 @@
     },
     "News": {
       "total": 768,
-      "working": 685
+      "working": 686
     },
     "Outdoor": {
       "total": 17,
@@ -349,7 +349,7 @@
     },
     "Sports": {
       "total": 556,
-      "working": 351
+      "working": 352
     },
     "Travel": {
       "total": 5,
@@ -421,11 +421,6 @@
       "name": "Andy Haryana (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Anjali TV (720p)",
-      "url": "https://mumbai-edge.smartplaytv.in/AnjaliTV/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Asianet Middle East (576p)",
@@ -813,6 +808,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Khushboo Bangla (576p) [Geo-blocked]",
+      "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Kolkata TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKOLKATATV/index.m3u8",
       "reason": "HTTP 403"
@@ -840,7 +840,7 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "HTTP 400"
+      "reason": "URLError"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -921,11 +921,6 @@
       "name": "NDTV Rajasthan (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVRAJASTHAN/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Network 10 (576p)",
-      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "News 1 India (576p)",
@@ -1011,6 +1006,11 @@
       "name": "Powervision TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPOWERVISION/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Powran Media (720p) [Not 24/7]",
+      "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
+      "reason": "HTTP 503"
     },
     {
       "name": "Prameya News7 (576p)",
@@ -1211,11 +1211,6 @@
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "Sun Surya HD (1080p)",
-      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
-      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
@@ -1570,7 +1565,7 @@
     {
       "name": "TNT Sports Premium HD",
       "url": "https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8",
-      "reason": "HTTP 404"
+      "reason": "not a valid HLS manifest"
     },
     {
       "name": "CCTV-5+",
@@ -1750,7 +1745,7 @@
     {
       "name": "Sportitalia Motori (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:simotori.smil/playlist.m3u8",
-      "reason": "HTTP 403"
+      "reason": "HTTP 404"
     },
     {
       "name": "Sportitalia Solocalcio (1080p)",
@@ -1760,7 +1755,7 @@
     {
       "name": "Sportitalia Solocalcio (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:sisolocalcio.smil/playlist.m3u8",
-      "reason": "HTTP 403"
+      "reason": "HTTP 404"
     },
     {
       "name": "SuperTennis (1080p)",
@@ -1870,7 +1865,7 @@
     {
       "name": "M-Net Sport",
       "url": "https://live.mnet.mk/hls/mnet-sport.m3u8",
-      "reason": "HTTP 500"
+      "reason": "not a valid HLS manifest"
     },
     {
       "name": "One Golf (720p)",
@@ -2178,11 +2173,6 @@
       "reason": "empty HLS manifest"
     },
     {
-      "name": "Talent TV (480p)",
-      "url": "https://cast.talenttv.lk/hls/mcrlo1ygwpu8x4bj/index.m3u8",
-      "reason": "empty HLS manifest"
-    },
-    {
       "name": "Futbol (1080p)",
       "url": "https://live.teleradiocom.tj/8/3m.m3u8",
       "reason": "URLError"
@@ -2240,17 +2230,17 @@
     {
       "name": "Sky Sports F1 (720p)",
       "url": "https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8",
-      "reason": "HTTP 403"
+      "reason": "URLError"
     },
     {
       "name": "Sky Sports News (576p)",
       "url": "https://cdn.stmify.com/out/v1/SKY_SPORTS_PREMIER_LEAGUE/index.m3u8",
-      "reason": "HTTP 403"
+      "reason": "URLError"
     },
     {
       "name": "Sky Sports NFL (720p)",
       "url": "https://cdn.stmify.com/out/v1/SKY_SPORTS_ACTION/index.m3u8",
-      "reason": "HTTP 403"
+      "reason": "URLError"
     },
     {
       "name": "European Racing Channel",
