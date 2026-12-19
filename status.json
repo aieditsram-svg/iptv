@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-19 20:37 UTC",
-  "fingerprint": "b7e3df56350d07d3434477d89cc276b5",
+  "updated_at": "2026-12-19 23:27 UTC",
+  "fingerprint": "11cd969e0831b7ca925d3bf02031cc86",
   "total": 2380,
-  "working": 1968,
-  "in_grace_period": 42,
-  "dead": 412,
-  "hd_channels": 893,
+  "working": 1964,
+  "in_grace_period": 20,
+  "dead": 416,
+  "hd_channels": 891,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -30,7 +30,7 @@
     "Bengali": {
       "total": 100,
       "working": 85,
-      "hd": 44
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 33,
@@ -160,7 +160,7 @@
     "Other": {
       "total": 39,
       "working": 24,
-      "hd": 12
+      "hd": 14
     },
     "Persian": {
       "total": 1,
@@ -179,7 +179,7 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 149,
+      "working": 148,
       "hd": 54
     },
     "Romanian": {
@@ -224,8 +224,8 @@
     },
     "Tamil": {
       "total": 160,
-      "working": 138,
-      "hd": 66
+      "working": 135,
+      "hd": 63
     },
     "Telugu": {
       "total": 179,
@@ -301,7 +301,7 @@
     },
     "Entertainment": {
       "total": 269,
-      "working": 230
+      "working": 229
     },
     "General": {
       "total": 196,
@@ -321,15 +321,15 @@
     },
     "Movies": {
       "total": 122,
-      "working": 107
+      "working": 106
     },
     "Music": {
       "total": 137,
-      "working": 120
+      "working": 119
     },
     "News": {
       "total": 768,
-      "working": 688
+      "working": 687
     },
     "Outdoor": {
       "total": 17,
@@ -510,6 +510,11 @@
     {
       "name": "CCV (480p)",
       "url": "https://5a1178b42cc03.streamlock.net/8212/8212/playlist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Chardikla Time TV (1080p)",
+      "url": "https://chardikalagurbanitv.gigabitcdn.net/in-chardikala/chardikala-timetv/playlist.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -1068,6 +1073,16 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Raj Digital Plus (1080p)",
+      "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RajTV_Digital_plus/master_1.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Raj Musix Tamil (1080p)",
+      "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/Raj_Musix/master_1.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Raj Musix Telugu (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlRAJMUSIXTELUGU/index.m3u8",
       "reason": "HTTP 403"
@@ -1075,6 +1090,11 @@
     {
       "name": "Raj News Kannada (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HRAJNEWSKANDA/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Raj TV (1080p)",
+      "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -1755,7 +1775,7 @@
     {
       "name": "Sportitalia Motori (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:simotori.smil/playlist.m3u8",
-      "reason": "HTTP 404"
+      "reason": "HTTP 403"
     },
     {
       "name": "Sportitalia Solocalcio (1080p)",
@@ -1765,7 +1785,7 @@
     {
       "name": "Sportitalia Solocalcio (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:sisolocalcio.smil/playlist.m3u8",
-      "reason": "HTTP 404"
+      "reason": "HTTP 403"
     },
     {
       "name": "SuperTennis (1080p)",
@@ -2015,12 +2035,12 @@
     {
       "name": "beIN Sports 2 France",
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
-      "reason": "TimeoutError"
+      "reason": "returned HTML page"
     },
     {
       "name": "beIN Sports English 2",
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540",
-      "reason": "TimeoutError"
+      "reason": "returned HTML page"
     },
     {
       "name": "Prima Sport 4 HD",
