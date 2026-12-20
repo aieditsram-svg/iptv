@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-20 02:04 UTC",
-  "fingerprint": "0530cb7b40f5a3a996e741879532290f",
-  "total": 2374,
-  "working": 1973,
-  "in_grace_period": 21,
-  "dead": 401,
-  "hd_channels": 898,
+  "updated_at": "2026-12-20 07:54 UTC",
+  "fingerprint": "e70e08b22f382ce710e3206bbab4c280",
+  "total": 2375,
+  "working": 1979,
+  "in_grace_period": 35,
+  "dead": 396,
+  "hd_channels": 902,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -29,8 +29,8 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 85,
-      "hd": 43
+      "working": 86,
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 33,
@@ -63,9 +63,9 @@
       "hd": 1
     },
     "English": {
-      "total": 254,
-      "working": 217,
-      "hd": 116
+      "total": 255,
+      "working": 218,
+      "hd": 115
     },
     "French": {
       "total": 20,
@@ -85,7 +85,7 @@
     "Gujarati": {
       "total": 47,
       "working": 42,
-      "hd": 16
+      "hd": 18
     },
     "Hebrew": {
       "total": 9,
@@ -94,8 +94,8 @@
     },
     "Hindi": {
       "total": 712,
-      "working": 633,
-      "hd": 230
+      "working": 634,
+      "hd": 231
     },
     "Hungarian": {
       "total": 11,
@@ -145,7 +145,7 @@
     "Marathi": {
       "total": 44,
       "working": 40,
-      "hd": 18
+      "hd": 17
     },
     "Nepali": {
       "total": 6,
@@ -159,7 +159,7 @@
     },
     "Other": {
       "total": 39,
-      "working": 24,
+      "working": 25,
       "hd": 14
     },
     "Persian": {
@@ -224,8 +224,8 @@
     },
     "Tamil": {
       "total": 160,
-      "working": 137,
-      "hd": 64
+      "working": 139,
+      "hd": 66
     },
     "Telugu": {
       "total": 179,
@@ -301,7 +301,7 @@
     },
     "Entertainment": {
       "total": 269,
-      "working": 228
+      "working": 231
     },
     "General": {
       "total": 196,
@@ -321,15 +321,15 @@
     },
     "Movies": {
       "total": 122,
-      "working": 107
+      "working": 106
     },
     "Music": {
       "total": 137,
-      "working": 119
+      "working": 120
     },
     "News": {
       "total": 768,
-      "working": 684
+      "working": 686
     },
     "Outdoor": {
       "total": 17,
@@ -348,8 +348,8 @@
       "working": 2
     },
     "Sports": {
-      "total": 549,
-      "working": 360
+      "total": 550,
+      "working": 361
     },
     "Travel": {
       "total": 5,
@@ -448,6 +448,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "B4U Kadak (576p)",
+      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "B4U Movies (576p)",
       "url": "https://mumt06.tangotv.in/qYyB8fXVB4UMOVIES/index.m3u8",
       "reason": "HTTP 404"
@@ -491,11 +496,6 @@
       "name": "Bharat Samachar (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBHARATSAMACHAR/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Bharat Samachar (576p)",
-      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "BRK News (576p)",
@@ -793,11 +793,6 @@
       "reason": "URLError"
     },
     {
-      "name": "K7 Keralam Channel (1080p)",
-      "url": "https://live.skystream.in/live/keralam2742/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "K News India (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlKNEWSINDIA/index.m3u8",
       "reason": "HTTP 403"
@@ -820,11 +815,6 @@
     {
       "name": "KBC News (1080p)",
       "url": "https://stream.ottlive.co.in/kbcnews/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "KBP Times (1080p)",
-      "url": "https://kbpnews.cloud/Kbptimes/Kbptimeslive/video.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -865,7 +855,7 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 400"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -1078,11 +1068,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Raj Musix Tamil (1080p)",
-      "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/Raj_Musix/master_1.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Raj Musix Telugu (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlRAJMUSIXTELUGU/index.m3u8",
       "reason": "HTTP 403"
@@ -1090,11 +1075,6 @@
     {
       "name": "Raj News Kannada (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HRAJNEWSKANDA/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Raj TV (1080p)",
-      "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -1226,11 +1206,6 @@
       "name": "Soham TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSOHAMTV/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Sony Aath (1080p)",
-      "url": "http://27.124.71.27/Sony_Aath/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Sony Aath (576p)",
@@ -1785,7 +1760,7 @@
     {
       "name": "Sportitalia Motori (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:simotori.smil/playlist.m3u8",
-      "reason": "HTTP 404"
+      "reason": "HTTP 403"
     },
     {
       "name": "Sportitalia Solocalcio (1080p)",
@@ -1795,7 +1770,7 @@
     {
       "name": "Sportitalia Solocalcio (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:sisolocalcio.smil/playlist.m3u8",
-      "reason": "HTTP 404"
+      "reason": "HTTP 403"
     },
     {
       "name": "SuperTennis (1080p)",
@@ -2010,12 +1985,12 @@
     {
       "name": "beIN Sports 2 France",
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
-      "reason": "TimeoutError"
+      "reason": "returned HTML page"
     },
     {
       "name": "beIN Sports English 2",
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540",
-      "reason": "TimeoutError"
+      "reason": "returned HTML page"
     },
     {
       "name": "Prima Sport 4 HD",
@@ -2220,17 +2195,17 @@
     {
       "name": "Sky Sports F1 (720p)",
       "url": "https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 403"
     },
     {
       "name": "Sky Sports News (576p)",
       "url": "https://cdn.stmify.com/out/v1/SKY_SPORTS_PREMIER_LEAGUE/index.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 403"
     },
     {
       "name": "Sky Sports NFL (720p)",
       "url": "https://cdn.stmify.com/out/v1/SKY_SPORTS_ACTION/index.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 403"
     },
     {
       "name": "DSports (1080p)",
