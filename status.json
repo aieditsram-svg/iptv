@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-20 17:59 UTC",
-  "fingerprint": "ec610e3f341f4431b27e854eeb2b8182",
+  "updated_at": "2026-12-20 21:02 UTC",
+  "fingerprint": "3c63f861203115ca8d519284cd903c18",
   "total": 2382,
-  "working": 1979,
-  "in_grace_period": 72,
-  "dead": 403,
-  "hd_channels": 904,
+  "working": 1978,
+  "in_grace_period": 148,
+  "dead": 404,
+  "hd_channels": 893,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -29,8 +29,8 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 85,
-      "hd": 44
+      "working": 86,
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 33,
@@ -39,8 +39,8 @@
     },
     "Bulgarian": {
       "total": 7,
-      "working": 7,
-      "hd": 4
+      "working": 6,
+      "hd": 3
     },
     "Catalan": {
       "total": 4,
@@ -65,12 +65,12 @@
     "English": {
       "total": 258,
       "working": 221,
-      "hd": 119
+      "hd": 116
     },
     "French": {
       "total": 20,
       "working": 14,
-      "hd": 11
+      "hd": 10
     },
     "German": {
       "total": 18,
@@ -94,8 +94,8 @@
     },
     "Hindi": {
       "total": 713,
-      "working": 630,
-      "hd": 229
+      "working": 629,
+      "hd": 227
     },
     "Hungarian": {
       "total": 11,
@@ -140,7 +140,7 @@
     "Malayalam": {
       "total": 145,
       "working": 123,
-      "hd": 50
+      "hd": 49
     },
     "Marathi": {
       "total": 44,
@@ -225,12 +225,12 @@
     "Tamil": {
       "total": 160,
       "working": 139,
-      "hd": 66
+      "hd": 65
     },
     "Telugu": {
       "total": 180,
       "working": 158,
-      "hd": 61
+      "hd": 59
     },
     "Thai": {
       "total": 1,
@@ -301,11 +301,11 @@
     },
     "Entertainment": {
       "total": 269,
-      "working": 230
+      "working": 231
     },
     "General": {
       "total": 196,
-      "working": 174
+      "working": 175
     },
     "Kids": {
       "total": 8,
@@ -321,7 +321,7 @@
     },
     "Movies": {
       "total": 122,
-      "working": 106
+      "working": 107
     },
     "Music": {
       "total": 137,
@@ -329,7 +329,7 @@
     },
     "News": {
       "total": 768,
-      "working": 686
+      "working": 683
     },
     "Outdoor": {
       "total": 17,
@@ -349,7 +349,7 @@
     },
     "Sports": {
       "total": 557,
-      "working": 365
+      "working": 364
     },
     "Travel": {
       "total": 5,
@@ -360,7 +360,7 @@
     {
       "name": "6 TV Telugu (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "URLError"
     },
     {
       "name": "7S Music (360p)",
@@ -400,7 +400,7 @@
     {
       "name": "ABN Andhra Jyoti (720p)",
       "url": "https://mumbai-edge.smartplaytv.in/ABNAJ/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "ABP Asmita (576p)",
@@ -453,11 +453,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "B4U Kadak (576p)",
-      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "B4U Movies (576p)",
       "url": "https://mumt06.tangotv.in/qYyB8fXVB4UMOVIES/index.m3u8",
       "reason": "HTTP 404"
@@ -490,6 +485,16 @@
     {
       "name": "Bhakti Play (1080p)",
       "url": "https://onetakemedia.vgcdn.net/vglive-sk-548610/playlist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Bharat24 (576p)",
+      "url": "https://mumt06.tangotv.in/qYyB8fXVBHARAT24/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Bharat24 (576p)",
+      "url": "https://streams.tangotv.in/BHARAT24/ORIGIN/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -600,32 +605,32 @@
     {
       "name": "ETV Cinema HD (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/ETVCINEMA/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "ETV Life (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/ETVLIFE/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "ETV Music (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/ETVABHIRUCHI/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "ETV Plus HD (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/ETVPLUS/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "ETV Telangana (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/ETVTG/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "ETV Telugu HD (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/ETVHD/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "Fakt Marathi (576p)",
@@ -665,7 +670,7 @@
     {
       "name": "Food Food (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/FoodFood/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "URLError"
     },
     {
       "name": "Food Food (576p)",
@@ -735,7 +740,7 @@
     {
       "name": "HMTV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/HMTV/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "URLError"
     },
     {
       "name": "HNN 24x7 (576p)",
@@ -765,7 +770,7 @@
     {
       "name": "INews (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/INews/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "URLError"
     },
     {
       "name": "INews (576p)",
@@ -810,7 +815,7 @@
     {
       "name": "Kanak News (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/kanaknews/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "URLError"
     },
     {
       "name": "Kappa TV (576p)",
@@ -826,11 +831,6 @@
       "name": "Kerala Vision (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKERALAVISION/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Khushboo Bangla (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Knock Bhakti (1080p)",
@@ -900,7 +900,7 @@
     {
       "name": "MBC TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/MBCTV/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "URLError"
     },
     {
       "name": "Mercy TV (576p)",
@@ -946,11 +946,6 @@
       "name": "NDTV Rajasthan (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVRAJASTHAN/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Network 10 (576p)",
-      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "News 1 India (576p)",
@@ -1025,7 +1020,7 @@
     {
       "name": "Periyar Vision (1080p)",
       "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
-      "reason": "HTTP 403"
+      "reason": "HTTP 503"
     },
     {
       "name": "Powervision TV (576p)",
@@ -1058,9 +1053,14 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Public First (576p)",
+      "url": "https://samitaorigin.tangotv.in/PUBLICFIRST/SAMITAORIGIN/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Public Music (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/publicmusickannada/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "URLError"
     },
     {
       "name": "Punjabi TV (576p)",
@@ -1160,7 +1160,7 @@
     {
       "name": "Sansad TV 1 HD (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/Sansad1/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "URLError"
     },
     {
       "name": "Sarv Dharam Sangam (720p)",
@@ -1280,7 +1280,7 @@
     {
       "name": "Tarang TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/tarang/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "URLError"
     },
     {
       "name": "Thanima (1080p)",
@@ -1335,7 +1335,7 @@
     {
       "name": "Vasanth TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/VasanthTV/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "VCV (720p) [Not 24/7]",
@@ -1578,6 +1578,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Diema Sport (1080p)",
+      "url": "https://cdn.bulgariatv.workers.dev/diemasport.m3u8",
+      "reason": "HTTP 429"
+    },
+    {
       "name": "Fight Network (1080p)",
       "url": "https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8",
       "reason": "URLError"
@@ -1795,7 +1800,7 @@
     {
       "name": "Sportitalia Motori (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:simotori.smil/playlist.m3u8",
-      "reason": "HTTP 403"
+      "reason": "HTTP 404"
     },
     {
       "name": "Sportitalia Solocalcio (1080p)",
@@ -2015,12 +2020,12 @@
     {
       "name": "beIN Sports 2 France",
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
-      "reason": "TimeoutError"
+      "reason": "returned HTML page"
     },
     {
       "name": "beIN Sports English 2",
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540",
-      "reason": "TimeoutError"
+      "reason": "returned HTML page"
     },
     {
       "name": "Prima Sport 4 HD",
