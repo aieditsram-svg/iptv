@@ -1,9 +1,7 @@
 #EXTM3U
-# Working Malayalam channels, updated 2026-12-22 02:54 UTC
+# Working Malayalam channels, updated 2026-12-22 09:38 UTC
 #EXTINF:-1 tvg-id="24News.in@SD" x-categories="News" tvg-logo="https://i.imgur.com/xraizkS.png" x-category="News" tvg-language="Malayalam" group-title="Malayalam" height="396",24 News (396p)
 https://segment.yuppcdn.net/110322/channel24/playlist.m3u8
-#EXTINF:-1 tvg-id="AJNetNews.in@SD" x-categories="News" tvg-logo="https://i.imgur.com/DT9VB1Q.png" x-category="News" tvg-language="Malayalam" group-title="Malayalam" height="576",AJ Net News (576p)
-http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8
 #EXTINF:-1 tvg-id="AmritaTV.in@SD" x-categories="Entertainment" tvg-logo="https://dtil.tmsimg.com/assets/s142632_ld_h15_aa.png?lock=720x540" x-category="Entertainment" tvg-language="Malayalam" group-title="Malayalam" height="576",Amrita TV (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/698/master.m3u8
@@ -11,8 +9,6 @@ https://fta.ektv.in/live/698/master.m3u8
 https://p-tr1.planetcast.in/amritaTV/master.m3u8
 #EXTINF:-1 tvg-id="AmritaTV.in@SD" x-categories="Entertainment" tvg-logo="https://dtil.tmsimg.com/assets/s142632_ld_h15_aa.png?lock=720x540" x-category="Entertainment" tvg-language="Malayalam" group-title="Malayalam" height="720",Amrita TV (720p)
 https://ddash74r36xqp.cloudfront.net/master.m3u8
-#EXTINF:-1 tvg-id="AsianetCinema.in@SD" x-categories="Movies" tvg-logo="https://mena-img-cdn-lb.aws.playco.com/ev-livechannels-avod/AVODASIANETCINEMAY2025MML/AVODASIANETCINEMAY2025MML-title-logo-en.png" x-category="Movies" tvg-language="Malayalam" group-title="Malayalam" height="576",Asianet Cinema (576p)
-https://b-tr1.planetcast.in/asianet/master.m3u8
 #EXTINF:-1 tvg-id="AsianetCinema.in@SD" x-categories="Movies" tvg-logo="https://mena-img-cdn-lb.aws.playco.com/ev-livechannels-avod/AVODASIANETCINEMAY2025MML/AVODASIANETCINEMAY2025MML-title-logo-en.png" x-category="Movies" tvg-language="Malayalam" group-title="Malayalam" height="1080",Asianet Cinema (576p)
 https://d2de7cj2i2iwkc.cloudfront.net/asianet/master.m3u8
 #EXTINF:-1 tvg-id="AsianetCinema.in@SD" x-categories="Movies" tvg-logo="https://mena-img-cdn-lb.aws.playco.com/ev-livechannels-avod/AVODASIANETCINEMAY2025MML/AVODASIANETCINEMAY2025MML-title-logo-en.png" x-category="Movies" tvg-language="Malayalam" group-title="Malayalam" height="1080",Asianet Cinema (576p)
@@ -188,11 +184,9 @@ https://cdn.pishow.tv/ott/live/1629/master.m3u8
 https://n18syndication.akamaized.net/bpk-tv/News18_Kerala_NW18_MOB/output01/master.m3u8
 #EXTINF:-1 tvg-id="NMMediaChannelHD.in@SD" x-categories="Entertainment" tvg-logo="https://play-lh.googleusercontent.com/bS6HNpsLqv-Irw64TaPYqk3o8AlMiA96GJjD8qUfIzgtoeC23CCLrGW5iReGh1jMlP7djBZhxsJ_2wFLWpHB" x-category="Entertainment" tvg-language="Malayalam" group-title="Malayalam" height="1080",NM Media Channel HD (1080p) [Not 24/7]
 https://live.skystream.in/live/newmedia2924/index.m3u8
-#EXTINF:-1 tvg-id="PeriyarVision.in@SD" x-categories="Entertainment" tvg-logo="https://play-lh.googleusercontent.com/Oh0y8uEVV7LIlMBig3mi5xthzsUeOMWXxkHh6CpNf8uousEVwTCCEgLnNIYPPOd5aWw5f7lAWOqPqP93y2H7" x-category="Entertainment" tvg-language="Malayalam" group-title="Malayalam" height="1080",Periyar Vision (1080p)
-https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8
 #EXTINF:-1 tvg-id="PowervisionTV.in@SD" x-categories="Devotional" tvg-logo="https://dtil.tmsimg.com/assets/s143670_ld_h15_aa.png?lock=720x540" x-category="Devotional" tvg-language="Malayalam" group-title="Malayalam" height="1080",Powervision TV (576p)
 https://dksfwd26nz1.cloudfront.net/master.m3u8
-#EXTINF:-1 tvg-id="PowervisionTV.in@SD" x-categories="Devotional" tvg-logo="https://dtil.tmsimg.com/assets/s143670_ld_h15_aa.png?lock=720x540" x-category="Devotional" tvg-language="Malayalam" group-title="Malayalam" height="1080",Powervision TV (720p)
+#EXTINF:-1 tvg-id="PowervisionTV.in@SD" x-categories="Devotional" tvg-logo="https://dtil.tmsimg.com/assets/s143670_ld_h15_aa.png?lock=720x540" x-category="Devotional" tvg-language="Malayalam" group-title="Malayalam" height="720",Powervision TV (720p)
 https://mumbai-edge.smartplaytv.in/PowerVision/index.m3u8
 #EXTINF:-1 tvg-id="PowranMedia.in@SD" x-categories="Entertainment" tvg-logo="https://i.ibb.co/XrBb1DNZ/1000153157.png" x-category="Entertainment" tvg-language="Malayalam" group-title="Malayalam" height="720",Powran Media (720p) [Not 24/7]
 https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8
@@ -200,7 +194,7 @@ https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8
 https://m6gdavepdn93-hls-live.5centscdn.com/pravasi/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="PulariTV.in@SD" x-categories="Entertainment" tvg-logo="https://i.imgur.com/v5urG30.png" x-category="Entertainment" tvg-language="Malayalam" group-title="Malayalam",Pulari TV
 https://royalstarindia.co.in/pularitv_hls/pularitv.m3u8
-#EXTINF:-1 tvg-id="PulariTV.in@SD" x-categories="Entertainment" tvg-logo="https://i.imgur.com/v5urG30.png" x-category="Entertainment" tvg-language="Malayalam" group-title="Malayalam" height="1080",Pulari TV (576p)
+#EXTINF:-1 tvg-id="PulariTV.in@SD" x-categories="Entertainment" tvg-logo="https://i.imgur.com/v5urG30.png" x-category="Entertainment" tvg-language="Malayalam" group-title="Malayalam" height="576",Pulari TV (576p)
 https://mumbai-edge.smartplaytv.in/PulariTV/index.m3u8
 #EXTINF:-1 tvg-id="RajMusixMalayalam.in@SD" x-categories="Music" tvg-logo="https://dtil.tmsimg.com/assets/s143706_ld_h15_aa.png?lock=720x540" x-category="Music" tvg-language="Malayalam" group-title="Malayalam" height="576",Raj Musix Malayalam (576p)
 https://cdn.pishow.tv/ott/live/1073/master.m3u8
@@ -227,7 +221,7 @@ https://mumt04.tangotv.in/m18aqlK4SAFARITV/index.m3u8
 https://d2c4zqo2rb5uf1.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="Shalom.in@SD" x-categories="Devotional" tvg-logo="https://dtil.tmsimg.com/assets/s143774_ld_h15_aa.png?lock=720x540" x-category="Devotional" tvg-language="Malayalam" group-title="Malayalam" height="1080",Shalom (576p)
 https://b-dsv8.planetcast.in/ShalomIndia/master.m3u8
-#EXTINF:-1 tvg-id="Shalom.in@SD" x-categories="Devotional" tvg-logo="https://dtil.tmsimg.com/assets/s143774_ld_h15_aa.png?lock=720x540" x-category="Devotional" tvg-language="Malayalam" group-title="Malayalam" height="576",Shalom (576p)
+#EXTINF:-1 tvg-id="Shalom.in@SD" x-categories="Devotional" tvg-logo="https://dtil.tmsimg.com/assets/s143774_ld_h15_aa.png?lock=720x540" x-category="Devotional" tvg-language="Malayalam" group-title="Malayalam" height="1080",Shalom (576p)
 https://b-tr1.planetcast.in/ShalomGlobal/master.m3u8
 #EXTINF:-1 tvg-id="Shalom.in@SD" x-categories="Devotional" tvg-logo="https://dtil.tmsimg.com/assets/s143774_ld_h15_aa.png?lock=720x540" x-category="Devotional" tvg-language="Malayalam" group-title="Malayalam" height="720",Shalom (576p)
 https://mumt01.tangotv.in/O5aw8Zn3SHALOMTVINDIA/index.m3u8
