@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-23 15:19 UTC",
-  "fingerprint": "f7259d0b6d442fa854f57f66b82da2ba",
+  "updated_at": "2026-12-23 20:46 UTC",
+  "fingerprint": "8a21dc630b9ffe1553e0ac46bd6f2a1b",
   "total": 2386,
-  "working": 1997,
-  "in_grace_period": 34,
-  "dead": 389,
-  "hd_channels": 912,
+  "working": 1999,
+  "in_grace_period": 24,
+  "dead": 387,
+  "hd_channels": 913,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -29,8 +29,8 @@
     },
     "Bengali": {
       "total": 102,
-      "working": 86,
-      "hd": 44
+      "working": 87,
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 32,
@@ -70,7 +70,7 @@
     "English": {
       "total": 277,
       "working": 244,
-      "hd": 125
+      "hd": 126
     },
     "French": {
       "total": 20,
@@ -114,7 +114,7 @@
     },
     "Italian": {
       "total": 30,
-      "working": 22,
+      "working": 23,
       "hd": 17
     },
     "Kannada": {
@@ -145,7 +145,7 @@
     "Malayalam": {
       "total": 147,
       "working": 122,
-      "hd": 51
+      "hd": 50
     },
     "Marathi": {
       "total": 45,
@@ -163,9 +163,9 @@
       "hd": 12
     },
     "Other": {
-      "total": 33,
-      "working": 20,
-      "hd": 9
+      "total": 36,
+      "working": 23,
+      "hd": 13
     },
     "Persian": {
       "total": 1,
@@ -218,14 +218,14 @@
       "hd": 0
     },
     "Spanish": {
-      "total": 109,
-      "working": 66,
-      "hd": 50
+      "total": 106,
+      "working": 63,
+      "hd": 48
     },
     "Swedish": {
       "total": 12,
       "working": 12,
-      "hd": 11
+      "hd": 10
     },
     "Tamil": {
       "total": 162,
@@ -235,7 +235,7 @@
     "Telugu": {
       "total": 182,
       "working": 161,
-      "hd": 62
+      "hd": 63
     },
     "Thai": {
       "total": 1,
@@ -326,15 +326,15 @@
     },
     "Movies": {
       "total": 121,
-      "working": 107
+      "working": 108
     },
     "Music": {
       "total": 137,
-      "working": 115
+      "working": 116
     },
     "News": {
       "total": 768,
-      "working": 686
+      "working": 685
     },
     "Outdoor": {
       "total": 17,
@@ -354,7 +354,7 @@
     },
     "Sports": {
       "total": 560,
-      "working": 385
+      "working": 386
     },
     "Travel": {
       "total": 5,
@@ -473,11 +473,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "B4U Kadak (576p)",
-      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "B4U Music (576p)",
       "url": "https://tvsen3.aynaott.com/8m7Vmh3K/index.m3u8",
       "reason": "TimeoutError"
@@ -511,6 +506,11 @@
       "name": "Bharat Samachar (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBHARATSAMACHAR/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Bharat Samachar (576p)",
+      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "BRK News (576p)",
@@ -1030,7 +1030,7 @@
     {
       "name": "Powran Media (720p) [Not 24/7]",
       "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
-      "reason": "HTTP 503"
+      "reason": "TimeoutError"
     },
     {
       "name": "Prameya News7 (576p)",
@@ -1151,11 +1151,6 @@
       "name": "Sangeet Bangla (576p)",
       "url": "http://103.165.93.31:8095/sangeetBangla/index.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "Sangeet Bangla (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Sangeet Marathi (576p)",
@@ -1809,11 +1804,6 @@
     },
     {
       "name": "Sportitalia Solocalcio (1080p)",
-      "url": "https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8",
-      "reason": "URLError"
-    },
-    {
-      "name": "Sportitalia Solocalcio (1080p)",
       "url": "https://edge-001.streamup.eu/sportitalia/sisolocalcio_abr/playlist.m3u8",
       "reason": "URLError"
     },
@@ -2015,12 +2005,12 @@
     {
       "name": "beIN Sports 2 France",
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
-      "reason": "TimeoutError"
+      "reason": "returned HTML page"
     },
     {
       "name": "beIN Sports English 2",
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540",
-      "reason": "TimeoutError"
+      "reason": "returned HTML page"
     },
     {
       "name": "Prima Sport 4 HD",
