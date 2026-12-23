@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-23 07:56 UTC",
-  "fingerprint": "1fd162b7c59ca090bdd2eaef5274f9a0",
-  "total": 2387,
-  "working": 1994,
-  "in_grace_period": 16,
-  "dead": 393,
-  "hd_channels": 916,
+  "updated_at": "2026-12-23 15:19 UTC",
+  "fingerprint": "f7259d0b6d442fa854f57f66b82da2ba",
+  "total": 2386,
+  "working": 1997,
+  "in_grace_period": 34,
+  "dead": 389,
+  "hd_channels": 912,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -28,9 +28,9 @@
       "hd": 1
     },
     "Bengali": {
-      "total": 100,
-      "working": 85,
-      "hd": 43
+      "total": 102,
+      "working": 86,
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 32,
@@ -68,9 +68,9 @@
       "hd": 6
     },
     "English": {
-      "total": 278,
-      "working": 241,
-      "hd": 126
+      "total": 277,
+      "working": 244,
+      "hd": 125
     },
     "French": {
       "total": 20,
@@ -89,8 +89,8 @@
     },
     "Gujarati": {
       "total": 47,
-      "working": 42,
-      "hd": 18
+      "working": 43,
+      "hd": 17
     },
     "Hebrew": {
       "total": 9,
@@ -98,9 +98,9 @@
       "hd": 9
     },
     "Hindi": {
-      "total": 713,
-      "working": 633,
-      "hd": 233
+      "total": 715,
+      "working": 635,
+      "hd": 234
     },
     "Hungarian": {
       "total": 11,
@@ -118,9 +118,9 @@
       "hd": 17
     },
     "Kannada": {
-      "total": 68,
-      "working": 60,
-      "hd": 25
+      "total": 70,
+      "working": 62,
+      "hd": 26
     },
     "Konkani": {
       "total": 3,
@@ -143,13 +143,13 @@
       "hd": 0
     },
     "Malayalam": {
-      "total": 145,
-      "working": 121,
+      "total": 147,
+      "working": 122,
       "hd": 51
     },
     "Marathi": {
-      "total": 44,
-      "working": 39,
+      "total": 45,
+      "working": 40,
       "hd": 17
     },
     "Nepali": {
@@ -165,7 +165,7 @@
     "Other": {
       "total": 33,
       "working": 20,
-      "hd": 10
+      "hd": 9
     },
     "Persian": {
       "total": 1,
@@ -225,17 +225,17 @@
     "Swedish": {
       "total": 12,
       "working": 12,
-      "hd": 12
+      "hd": 11
     },
     "Tamil": {
-      "total": 160,
-      "working": 139,
-      "hd": 66
+      "total": 162,
+      "working": 141,
+      "hd": 67
     },
     "Telugu": {
-      "total": 180,
-      "working": 158,
-      "hd": 60
+      "total": 182,
+      "working": 161,
+      "hd": 62
     },
     "Thai": {
       "total": 1,
@@ -305,12 +305,12 @@
       "working": 8
     },
     "Entertainment": {
-      "total": 269,
-      "working": 228
+      "total": 271,
+      "working": 229
     },
     "General": {
       "total": 196,
-      "working": 176
+      "working": 177
     },
     "Kids": {
       "total": 8,
@@ -330,11 +330,11 @@
     },
     "Music": {
       "total": 137,
-      "working": 116
+      "working": 115
     },
     "News": {
       "total": 768,
-      "working": 685
+      "working": 686
     },
     "Outdoor": {
       "total": 17,
@@ -353,8 +353,8 @@
       "working": 2
     },
     "Sports": {
-      "total": 563,
-      "working": 384
+      "total": 560,
+      "working": 385
     },
     "Travel": {
       "total": 5,
@@ -362,11 +362,6 @@
     }
   },
   "dead_channels": [
-    {
-      "name": "6 TV Telugu (576p)",
-      "url": "https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8",
-      "reason": "TimeoutError"
-    },
     {
       "name": "7S Music (360p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3H7SMUSIC/index.m3u8",
@@ -565,11 +560,6 @@
     {
       "name": "DD Arun Prabha (576p)",
       "url": "https://fta.ektv.in/live/203/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "DD Girnar (576p)",
-      "url": "https://fta.ektv.in/live/368/master.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -1038,6 +1028,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Powran Media (720p) [Not 24/7]",
+      "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
+      "reason": "HTTP 503"
+    },
+    {
       "name": "Prameya News7 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HPRAMEYANEWS7/index.m3u8",
       "reason": "HTTP 403"
@@ -1158,6 +1153,11 @@
       "reason": "URLError"
     },
     {
+      "name": "Sangeet Bangla (576p) [Geo-blocked]",
+      "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Sangeet Marathi (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlSANGEETMARATHI/index.m3u8",
       "reason": "HTTP 403"
@@ -1235,7 +1235,7 @@
     {
       "name": "Sony Aath (1080p)",
       "url": "http://27.124.71.27/Sony_Aath/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "HTTP 404"
     },
     {
       "name": "Sony Aath (576p)",
@@ -1805,7 +1805,7 @@
     {
       "name": "Sportitalia Motori (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:simotori.smil/playlist.m3u8",
-      "reason": "HTTP 403"
+      "reason": "HTTP 404"
     },
     {
       "name": "Sportitalia Solocalcio (1080p)",
@@ -1820,7 +1820,7 @@
     {
       "name": "Sportitalia Solocalcio (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:sisolocalcio.smil/playlist.m3u8",
-      "reason": "HTTP 403"
+      "reason": "HTTP 404"
     },
     {
       "name": "SuperTennis (1080p)",
@@ -2213,21 +2213,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Sky Sports F1 (720p)",
-      "url": "https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
-      "name": "Sky Sports News (576p)",
-      "url": "https://cdn.stmify.com/out/v1/SKY_SPORTS_PREMIER_LEAGUE/index.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
-      "name": "Sky Sports NFL (720p)",
-      "url": "https://cdn.stmify.com/out/v1/SKY_SPORTS_ACTION/index.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
       "name": "DSports (1080p)",
       "url": "http://38.187.7.252:8000/play/a03d/index.m3u8",
       "reason": "URLError"
@@ -2251,11 +2236,6 @@
       "name": "ESPN 5 Latin America (720p)",
       "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn5-mux/playlist.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "ESPN HD (720p)",
-      "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8",
-      "reason": "TimeoutError"
     },
     {
       "name": "ESPN Latin America Argentina",
