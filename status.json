@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-23 01:51 UTC",
-  "fingerprint": "87551d6e2f0076e955a1423eaf99f4af",
+  "updated_at": "2026-12-23 07:56 UTC",
+  "fingerprint": "1fd162b7c59ca090bdd2eaef5274f9a0",
   "total": 2387,
-  "working": 1987,
-  "in_grace_period": 19,
-  "dead": 400,
-  "hd_channels": 913,
+  "working": 1994,
+  "in_grace_period": 16,
+  "dead": 393,
+  "hd_channels": 916,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -30,7 +30,7 @@
     "Bengali": {
       "total": 100,
       "working": 85,
-      "hd": 42
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 32,
@@ -70,7 +70,7 @@
     "English": {
       "total": 278,
       "working": 241,
-      "hd": 125
+      "hd": 126
     },
     "French": {
       "total": 20,
@@ -99,8 +99,8 @@
     },
     "Hindi": {
       "total": 713,
-      "working": 626,
-      "hd": 231
+      "working": 633,
+      "hd": 233
     },
     "Hungarian": {
       "total": 11,
@@ -164,8 +164,8 @@
     },
     "Other": {
       "total": 33,
-      "working": 21,
-      "hd": 11
+      "working": 20,
+      "hd": 10
     },
     "Persian": {
       "total": 1,
@@ -225,7 +225,7 @@
     "Swedish": {
       "total": 12,
       "working": 12,
-      "hd": 11
+      "hd": 12
     },
     "Tamil": {
       "total": 160,
@@ -234,8 +234,8 @@
     },
     "Telugu": {
       "total": 180,
-      "working": 157,
-      "hd": 61
+      "working": 158,
+      "hd": 60
     },
     "Thai": {
       "total": 1,
@@ -306,11 +306,11 @@
     },
     "Entertainment": {
       "total": 269,
-      "working": 225
+      "working": 228
     },
     "General": {
       "total": 196,
-      "working": 175
+      "working": 176
     },
     "Kids": {
       "total": 8,
@@ -330,11 +330,11 @@
     },
     "Music": {
       "total": 137,
-      "working": 114
+      "working": 116
     },
     "News": {
       "total": 768,
-      "working": 684
+      "working": 685
     },
     "Outdoor": {
       "total": 17,
@@ -371,11 +371,6 @@
       "name": "7S Music (360p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3H7SMUSIC/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "7X Music (360p)",
-      "url": "https://cdn2.in/7xPunjabihls/live.m3u8",
-      "reason": "URLError"
     },
     {
       "name": "9X Jalwa (1080p)",
@@ -918,11 +913,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Metro TV (1080p)",
-      "url": "https://mercury.streambridge.link:8042/telugu/metrotv/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "MH One Movies (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HMHONEMOVIE/index.m3u8",
       "reason": "HTTP 403"
@@ -1208,26 +1198,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://mumt06.tangotv.in/qYyB8fXVSHEMAROOTV/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://streams.tangotv.in/SHEMAROOTV/ORIGIN/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Shubh Cinema TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSHUBHCINEMA/index.m3u8",
       "reason": "HTTP 403"
@@ -1281,11 +1251,6 @@
       "name": "SRK TV (1080p)",
       "url": "https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8",
       "reason": "HTTP 404"
-    },
-    {
-      "name": "Steelbird Music (720p) [Not 24/7]",
-      "url": "https://cdn2.in/SteelbirdMusicTVhls/live.m3u8",
-      "reason": "URLError"
     },
     {
       "name": "Sun Surya HD (1080p)",
@@ -1361,11 +1326,6 @@
       "name": "TNP News (1080p)",
       "url": "https://server.thelegitpro.in/tnpnews/tnpnews/index.m3u8",
       "reason": "TimeoutError"
-    },
-    {
-      "name": "TNP News (1080p)",
-      "url": "https://stream.ottlive.co.in/tnpnews/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Travelxp 4K HDR (2160p) [Geo-blocked]",
@@ -1456,6 +1416,11 @@
       "name": "Zee Uttar Pradesh/Uttarakhand (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlZEEUPUK/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Citi Channel Online (720p)",
+      "url": "http://cloud.logichost.in:1935/live/citi/playlist.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "ME24 Tamil (720p)",
@@ -1715,7 +1680,7 @@
     {
       "name": "Tour Spot TV (1280p) [Not 24/7]",
       "url": "https://fox.hostlagarto.com:8081/toursporttv/playlist.m3u8",
-      "reason": "HTTP 404"
+      "reason": "TimeoutError"
     },
     {
       "name": "Colimdo TV (1080p)",
@@ -1840,7 +1805,7 @@
     {
       "name": "Sportitalia Motori (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:simotori.smil/playlist.m3u8",
-      "reason": "HTTP 404"
+      "reason": "HTTP 403"
     },
     {
       "name": "Sportitalia Solocalcio (1080p)",
@@ -1855,7 +1820,7 @@
     {
       "name": "Sportitalia Solocalcio (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:sisolocalcio.smil/playlist.m3u8",
-      "reason": "HTTP 404"
+      "reason": "HTTP 403"
     },
     {
       "name": "SuperTennis (1080p)",
