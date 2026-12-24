@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-24 06:51 UTC",
-  "fingerprint": "e159c2d3ee347061d6f9fbc7e4dd348f",
+  "updated_at": "2026-12-24 14:28 UTC",
+  "fingerprint": "28788e309d1d7c463b4048deae662884",
   "total": 2386,
-  "working": 1987,
+  "working": 1991,
   "in_grace_period": 20,
-  "dead": 399,
-  "hd_channels": 907,
+  "dead": 395,
+  "hd_channels": 908,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -99,8 +99,8 @@
     },
     "Hindi": {
       "total": 715,
-      "working": 633,
-      "hd": 232
+      "working": 634,
+      "hd": 233
     },
     "Hungarian": {
       "total": 11,
@@ -115,7 +115,7 @@
     "Italian": {
       "total": 30,
       "working": 22,
-      "hd": 16
+      "hd": 17
     },
     "Kannada": {
       "total": 70,
@@ -144,8 +144,8 @@
     },
     "Malayalam": {
       "total": 147,
-      "working": 123,
-      "hd": 51
+      "working": 122,
+      "hd": 50
     },
     "Marathi": {
       "total": 45,
@@ -164,7 +164,7 @@
     },
     "Other": {
       "total": 36,
-      "working": 23,
+      "working": 24,
       "hd": 12
     },
     "Persian": {
@@ -184,7 +184,7 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 146,
+      "working": 148,
       "hd": 54
     },
     "Romanian": {
@@ -219,7 +219,7 @@
     },
     "Spanish": {
       "total": 106,
-      "working": 62,
+      "working": 63,
       "hd": 48
     },
     "Swedish": {
@@ -294,7 +294,7 @@
     },
     "Devotional": {
       "total": 264,
-      "working": 240
+      "working": 242
     },
     "Documentary": {
       "total": 8,
@@ -310,7 +310,7 @@
     },
     "General": {
       "total": 196,
-      "working": 177
+      "working": 176
     },
     "Kids": {
       "total": 8,
@@ -334,7 +334,7 @@
     },
     "News": {
       "total": 768,
-      "working": 685
+      "working": 687
     },
     "Outdoor": {
       "total": 17,
@@ -354,7 +354,7 @@
     },
     "Sports": {
       "total": 560,
-      "working": 378
+      "working": 379
     },
     "Travel": {
       "total": 5,
@@ -498,11 +498,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Bharat AtoZ (720p)",
-      "url": "https://live.ekamraott.com/4tv/bharata2z/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Bharat Express (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlBHARATEXPRESS/index.m3u8",
       "reason": "HTTP 403"
@@ -556,6 +551,11 @@
       "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Dangal TV (576p)",
+      "url": "https://tvsen3.aynaott.com/qPNg4LJK/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "DD Arun Prabha (576p)",
@@ -810,7 +810,7 @@
     {
       "name": "Kanak News (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/kanaknews/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "HTTP 404"
     },
     {
       "name": "Kappa TV (576p)",
@@ -948,16 +948,6 @@
       "reason": "TimeoutError"
     },
     {
-      "name": "Namdhari (404p) [Not 24/7]",
-      "url": "https://namdhari.tv/live/sbs1.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Namdhari TV (576p)",
-      "url": "https://samitaorigin.tangotv.in/NAMDHARICHANNEL/SAMITAORIGIN/index.m3u8",
-      "reason": "TimeoutError"
-    },
-    {
       "name": "NDTV India (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVINDIA/index.m3u8",
       "reason": "HTTP 403"
@@ -1035,6 +1025,11 @@
     {
       "name": "Peppers TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPEPPERS/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Periyar Vision (1080p)",
+      "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
       "reason": "HTTP 403"
     },
     {
@@ -1338,11 +1333,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "TNP News (1080p)",
-      "url": "https://server.thelegitpro.in/tnpnews/tnpnews/index.m3u8",
-      "reason": "TimeoutError"
-    },
-    {
       "name": "Travelxp 4K HDR (2160p) [Geo-blocked]",
       "url": "https://deltatesttatasky.akamaized.net/out/i/968284.m3u8",
       "reason": "HTTP 403"
@@ -1431,11 +1421,6 @@
       "name": "Zee Uttar Pradesh/Uttarakhand (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlZEEUPUK/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Citi Channel Online (720p)",
-      "url": "http://cloud.logichost.in:1935/live/citi/playlist.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "ME24 Tamil (720p)",
@@ -1818,11 +1803,6 @@
       "reason": "TimeoutError"
     },
     {
-      "name": "Lazio Style Channel HD (720p)",
-      "url": "https://distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8",
-      "reason": "URLError"
-    },
-    {
       "name": "Nautical Channel (576p)",
       "url": "https://cdn78-at.azotosolutions.com/cdnedge39/Canale2/master.m3u8",
       "reason": "TimeoutError"
@@ -1830,7 +1810,12 @@
     {
       "name": "Sportitalia Motori (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:simotori.smil/playlist.m3u8",
-      "reason": "HTTP 404"
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Sportitalia Solocalcio (1080p)",
+      "url": "https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "Sportitalia Solocalcio (1080p)",
@@ -1840,7 +1825,7 @@
     {
       "name": "Sportitalia Solocalcio (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:sisolocalcio.smil/playlist.m3u8",
-      "reason": "HTTP 404"
+      "reason": "HTTP 403"
     },
     {
       "name": "SuperTennis (1080p)",
@@ -2261,11 +2246,6 @@
       "name": "DSports (720p)",
       "url": "http://15.204.146.163:8002/play/a00g/index.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "DSports",
-      "url": "http://45.186.254.75:8000/play/a0en/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "ESPN 2 Latin America Argentina",
