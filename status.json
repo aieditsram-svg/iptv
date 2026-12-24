@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-24 00:52 UTC",
-  "fingerprint": "03a62f9adc38ed0b70ef5d416260a2f3",
+  "updated_at": "2026-12-24 06:51 UTC",
+  "fingerprint": "e159c2d3ee347061d6f9fbc7e4dd348f",
   "total": 2386,
-  "working": 1990,
-  "in_grace_period": 25,
-  "dead": 396,
+  "working": 1987,
+  "in_grace_period": 20,
+  "dead": 399,
   "hd_channels": 907,
   "languages": {
     "Albanian": {
@@ -30,7 +30,7 @@
     "Bengali": {
       "total": 102,
       "working": 87,
-      "hd": 42
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 32,
@@ -99,8 +99,8 @@
     },
     "Hindi": {
       "total": 715,
-      "working": 634,
-      "hd": 234
+      "working": 633,
+      "hd": 232
     },
     "Hungarian": {
       "total": 11,
@@ -114,8 +114,8 @@
     },
     "Italian": {
       "total": 30,
-      "working": 23,
-      "hd": 17
+      "working": 22,
+      "hd": 16
     },
     "Kannada": {
       "total": 70,
@@ -144,13 +144,13 @@
     },
     "Malayalam": {
       "total": 147,
-      "working": 122,
+      "working": 123,
       "hd": 51
     },
     "Marathi": {
       "total": 45,
       "working": 40,
-      "hd": 16
+      "hd": 17
     },
     "Nepali": {
       "total": 6,
@@ -165,7 +165,7 @@
     "Other": {
       "total": 36,
       "working": 23,
-      "hd": 13
+      "hd": 12
     },
     "Persian": {
       "total": 1,
@@ -219,13 +219,13 @@
     },
     "Spanish": {
       "total": 106,
-      "working": 63,
+      "working": 62,
       "hd": 48
     },
     "Swedish": {
       "total": 12,
       "working": 12,
-      "hd": 11
+      "hd": 12
     },
     "Tamil": {
       "total": 162,
@@ -235,7 +235,7 @@
     "Telugu": {
       "total": 182,
       "working": 160,
-      "hd": 61
+      "hd": 62
     },
     "Thai": {
       "total": 1,
@@ -244,8 +244,8 @@
     },
     "Turkish": {
       "total": 15,
-      "working": 10,
-      "hd": 10
+      "working": 9,
+      "hd": 9
     },
     "Ukrainian": {
       "total": 3,
@@ -254,7 +254,7 @@
     },
     "Urdu": {
       "total": 26,
-      "working": 21,
+      "working": 22,
       "hd": 7
     },
     "Vietnamese": {
@@ -330,11 +330,11 @@
     },
     "Music": {
       "total": 137,
-      "working": 116
+      "working": 115
     },
     "News": {
       "total": 768,
-      "working": 683
+      "working": 685
     },
     "Outdoor": {
       "total": 17,
@@ -354,7 +354,7 @@
     },
     "Sports": {
       "total": 560,
-      "working": 382
+      "working": 378
     },
     "Travel": {
       "total": 5,
@@ -428,11 +428,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "AJ Net News (576p)",
-      "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "AKD Calcutta News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HAKDCALCUTTANEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -503,24 +498,19 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Bharat AtoZ (720p)",
+      "url": "https://live.ekamraott.com/4tv/bharata2z/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Bharat Express (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlBHARATEXPRESS/index.m3u8",
       "reason": "HTTP 403"
     },
     {
-      "name": "Bharat Express (480p)",
-      "url": "https://stream1.livebox.co.in/VCAREhls/live.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Bharat Samachar (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBHARATSAMACHAR/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Bharat Samachar (576p)",
-      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "BRK News (576p)",
@@ -1273,6 +1263,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Steelbird Music (720p) [Not 24/7]",
+      "url": "https://cdn2.in/SteelbirdMusicTVhls/live.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Sun Surya HD (1080p)",
       "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
       "reason": "HTTP 403"
@@ -1728,6 +1723,11 @@
       "reason": "URLError"
     },
     {
+      "name": "Eurosport 1 Turkiye (1080p)",
+      "url": "https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85",
+      "reason": "HTTP 503"
+    },
+    {
       "name": "Eurosport 1 Turkiye",
       "url": "https://andro.mangeinde4.lat/checklist/androstreamlivees1.m3u8",
       "reason": "URLError"
@@ -1818,6 +1818,11 @@
       "reason": "TimeoutError"
     },
     {
+      "name": "Lazio Style Channel HD (720p)",
+      "url": "https://distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8",
+      "reason": "URLError"
+    },
+    {
       "name": "Nautical Channel (576p)",
       "url": "https://cdn78-at.azotosolutions.com/cdnedge39/Canale2/master.m3u8",
       "reason": "TimeoutError"
@@ -1825,7 +1830,7 @@
     {
       "name": "Sportitalia Motori (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:simotori.smil/playlist.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 404"
     },
     {
       "name": "Sportitalia Solocalcio (1080p)",
@@ -1835,7 +1840,7 @@
     {
       "name": "Sportitalia Solocalcio (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:sisolocalcio.smil/playlist.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 404"
     },
     {
       "name": "SuperTennis (1080p)",
@@ -2258,6 +2263,11 @@
       "reason": "URLError"
     },
     {
+      "name": "DSports",
+      "url": "http://45.186.254.75:8000/play/a0en/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "ESPN 2 Latin America Argentina",
       "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn2-mux/playlist.m3u8",
       "reason": "HTTP 403"
@@ -2320,6 +2330,11 @@
     {
       "name": "Willow (720p) [Geo-blocked]",
       "url": "https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "NESN (1080p)",
+      "url": "http://23.237.104.106:8080/USA_NESN/index.m3u8",
       "reason": "HTTP 404"
     },
     {
