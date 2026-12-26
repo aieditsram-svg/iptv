@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-26 03:05 UTC",
-  "fingerprint": "3d7943aafb86ea2a2b95231c88050125",
+  "updated_at": "2026-12-26 09:44 UTC",
+  "fingerprint": "1d8c7284a2599f1eea6f69191092ebaa",
   "total": 2389,
-  "working": 2000,
+  "working": 2002,
   "in_grace_period": 21,
-  "dead": 389,
-  "hd_channels": 918,
+  "dead": 387,
+  "hd_channels": 920,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -30,7 +30,7 @@
     "Bengali": {
       "total": 102,
       "working": 87,
-      "hd": 44
+      "hd": 45
     },
     "Bhojpuri": {
       "total": 32,
@@ -70,7 +70,7 @@
     "English": {
       "total": 290,
       "working": 254,
-      "hd": 138
+      "hd": 140
     },
     "French": {
       "total": 20,
@@ -100,7 +100,7 @@
     "Hindi": {
       "total": 717,
       "working": 635,
-      "hd": 232
+      "hd": 233
     },
     "Hungarian": {
       "total": 11,
@@ -114,7 +114,7 @@
     },
     "Italian": {
       "total": 31,
-      "working": 24,
+      "working": 23,
       "hd": 17
     },
     "Kannada": {
@@ -144,8 +144,8 @@
     },
     "Malayalam": {
       "total": 147,
-      "working": 120,
-      "hd": 49
+      "working": 122,
+      "hd": 50
     },
     "Marathi": {
       "total": 45,
@@ -164,8 +164,8 @@
     },
     "Other": {
       "total": 36,
-      "working": 23,
-      "hd": 12
+      "working": 24,
+      "hd": 13
     },
     "Persian": {
       "total": 1,
@@ -190,7 +190,7 @@
     "Romanian": {
       "total": 22,
       "working": 21,
-      "hd": 9
+      "hd": 8
     },
     "Russian": {
       "total": 20,
@@ -225,12 +225,12 @@
     "Swedish": {
       "total": 12,
       "working": 12,
-      "hd": 12
+      "hd": 11
     },
     "Tamil": {
       "total": 162,
       "working": 137,
-      "hd": 66
+      "hd": 64
     },
     "Telugu": {
       "total": 182,
@@ -306,11 +306,11 @@
     },
     "Entertainment": {
       "total": 271,
-      "working": 225
+      "working": 227
     },
     "General": {
       "total": 196,
-      "working": 177
+      "working": 176
     },
     "Kids": {
       "total": 8,
@@ -330,11 +330,11 @@
     },
     "Music": {
       "total": 137,
-      "working": 115
+      "working": 116
     },
     "News": {
       "total": 769,
-      "working": 685
+      "working": 686
     },
     "Outdoor": {
       "total": 17,
@@ -354,7 +354,7 @@
     },
     "Sports": {
       "total": 561,
-      "working": 394
+      "working": 393
     },
     "Travel": {
       "total": 5,
@@ -431,11 +431,6 @@
       "name": "ABP Asmita (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlABPASMITA/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "AJ Net News (576p)",
-      "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "AKD Calcutta News (576p)",
@@ -575,6 +570,11 @@
     {
       "name": "DD Arun Prabha (576p)",
       "url": "https://fta.ektv.in/live/203/master.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "DD Kashir (576p)",
+      "url": "https://fta.ektv.in/live/248/master.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -938,11 +938,6 @@
       "reason": "TimeoutError"
     },
     {
-      "name": "Media Today News HD (1080p)",
-      "url": "https://live.skystream.in/live/mediatday/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Mercy TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HMERCYTV/index.m3u8",
       "reason": "HTTP 403"
@@ -1050,12 +1045,12 @@
     {
       "name": "Oli TV (1080p)",
       "url": "https://hlslive.olidigital.in/olitv/olitv/index.m3u8",
-      "reason": "HTTP 403"
+      "reason": "HTTP 404"
     },
     {
       "name": "Oli TV (1080p)",
       "url": "https://live.olidigital.in/olitv/olitv/index.m3u8",
-      "reason": "HTTP 403"
+      "reason": "HTTP 404"
     },
     {
       "name": "Only Bharat (576p)",
@@ -1081,11 +1076,6 @@
       "name": "Powervision TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPOWERVISION/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Powran Media (720p) [Not 24/7]",
-      "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
-      "reason": "TimeoutError"
     },
     {
       "name": "Prameya News7 (576p)",
@@ -1296,11 +1286,6 @@
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "Steelbird Music (720p) [Not 24/7]",
-      "url": "https://cdn2.in/SteelbirdMusicTVhls/live.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Sun Surya HD (1080p)",
@@ -1690,7 +1675,7 @@
     {
       "name": "ColimdoT TV (720p)",
       "url": "https://cnn.livestreaminggroup.info:3132/live/colimdotvlive.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 404"
     },
     {
       "name": "Tour Spot TV (1280p) [Not 24/7]",
@@ -1820,6 +1805,11 @@
     {
       "name": "Sportitalia Motori (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:simotori.smil/playlist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Sportitalia Solocalcio (1080p)",
+      "url": "https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8",
       "reason": "URLError"
     },
     {
@@ -1830,7 +1820,7 @@
     {
       "name": "Sportitalia Solocalcio (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:sisolocalcio.smil/playlist.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 404"
     },
     {
       "name": "SuperTennis (1080p)",
@@ -2030,12 +2020,12 @@
     {
       "name": "beIN Sports 2 France",
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
-      "reason": "returned HTML page"
+      "reason": "TimeoutError"
     },
     {
       "name": "beIN Sports English 2",
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540",
-      "reason": "returned HTML page"
+      "reason": "TimeoutError"
     },
     {
       "name": "NHL AntenaPlay (576p) [Not 24/7]",
