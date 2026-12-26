@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-25 23:17 UTC",
-  "fingerprint": "75c8e8dd78643db0733f399a36d530e3",
+  "updated_at": "2026-12-26 03:05 UTC",
+  "fingerprint": "3d7943aafb86ea2a2b95231c88050125",
   "total": 2389,
-  "working": 2003,
-  "in_grace_period": 20,
-  "dead": 386,
-  "hd_channels": 920,
+  "working": 2000,
+  "in_grace_period": 21,
+  "dead": 389,
+  "hd_channels": 918,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -39,8 +39,8 @@
     },
     "Bulgarian": {
       "total": 7,
-      "working": 6,
-      "hd": 3
+      "working": 7,
+      "hd": 4
     },
     "Catalan": {
       "total": 4,
@@ -70,7 +70,7 @@
     "English": {
       "total": 290,
       "working": 254,
-      "hd": 139
+      "hd": 138
     },
     "French": {
       "total": 20,
@@ -99,7 +99,7 @@
     },
     "Hindi": {
       "total": 717,
-      "working": 636,
+      "working": 635,
       "hd": 232
     },
     "Hungarian": {
@@ -164,8 +164,8 @@
     },
     "Other": {
       "total": 36,
-      "working": 24,
-      "hd": 13
+      "working": 23,
+      "hd": 12
     },
     "Persian": {
       "total": 1,
@@ -229,8 +229,8 @@
     },
     "Tamil": {
       "total": 162,
-      "working": 139,
-      "hd": 67
+      "working": 137,
+      "hd": 66
     },
     "Telugu": {
       "total": 182,
@@ -306,7 +306,7 @@
     },
     "Entertainment": {
       "total": 271,
-      "working": 229
+      "working": 225
     },
     "General": {
       "total": 196,
@@ -354,7 +354,7 @@
     },
     "Sports": {
       "total": 561,
-      "working": 393
+      "working": 394
     },
     "Travel": {
       "total": 5,
@@ -898,6 +898,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Manoranjan TV (576p)",
+      "url": "https://tvsen6.aynaott.com/vhu6qz5Nsd/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Mantavya News (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlMANTAVYA24X7NEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -931,6 +936,11 @@
       "name": "ME24 Tamil (720p)",
       "url": "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8",
       "reason": "TimeoutError"
+    },
+    {
+      "name": "Media Today News HD (1080p)",
+      "url": "https://live.skystream.in/live/mediatday/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Mercy TV (576p)",
@@ -1035,6 +1045,16 @@
     {
       "name": "Non Stop Bharat (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlCHAUKASTV/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Oli TV (1080p)",
+      "url": "https://hlslive.olidigital.in/olitv/olitv/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Oli TV (1080p)",
+      "url": "https://live.olidigital.in/olitv/olitv/index.m3u8",
       "reason": "HTTP 403"
     },
     {
@@ -1573,11 +1593,6 @@
       "reason": "URLError"
     },
     {
-      "name": "Diema Sport (1080p)",
-      "url": "https://cdn.bulgariatv.workers.dev/diemasport.m3u8",
-      "reason": "HTTP 429"
-    },
-    {
       "name": "Fight Network (1080p)",
       "url": "https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8",
       "reason": "TimeoutError"
@@ -1805,7 +1820,7 @@
     {
       "name": "Sportitalia Motori (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:simotori.smil/playlist.m3u8",
-      "reason": "HTTP 403"
+      "reason": "URLError"
     },
     {
       "name": "Sportitalia Solocalcio (1080p)",
@@ -1815,7 +1830,7 @@
     {
       "name": "Sportitalia Solocalcio (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:sisolocalcio.smil/playlist.m3u8",
-      "reason": "HTTP 403"
+      "reason": "URLError"
     },
     {
       "name": "SuperTennis (1080p)",
@@ -2015,12 +2030,12 @@
     {
       "name": "beIN Sports 2 France",
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
-      "reason": "TimeoutError"
+      "reason": "returned HTML page"
     },
     {
       "name": "beIN Sports English 2",
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540",
-      "reason": "TimeoutError"
+      "reason": "returned HTML page"
     },
     {
       "name": "NHL AntenaPlay (576p) [Not 24/7]",
