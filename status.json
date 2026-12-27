@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-26 23:04 UTC",
-  "fingerprint": "b9b857f6121f90432237934a3ca1e492",
-  "total": 2388,
-  "working": 2002,
-  "in_grace_period": 32,
+  "updated_at": "2026-12-27 02:26 UTC",
+  "fingerprint": "df2eee5bafcf70921025af1bfe2441de",
+  "total": 2395,
+  "working": 2009,
+  "in_grace_period": 16,
   "dead": 386,
-  "hd_channels": 922,
+  "hd_channels": 926,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -28,9 +28,9 @@
       "hd": 1
     },
     "Bengali": {
-      "total": 102,
-      "working": 86,
-      "hd": 45
+      "total": 103,
+      "working": 87,
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 32,
@@ -39,8 +39,8 @@
     },
     "Bulgarian": {
       "total": 7,
-      "working": 6,
-      "hd": 3
+      "working": 7,
+      "hd": 4
     },
     "Catalan": {
       "total": 4,
@@ -69,7 +69,7 @@
     },
     "English": {
       "total": 289,
-      "working": 254,
+      "working": 253,
       "hd": 139
     },
     "French": {
@@ -90,7 +90,7 @@
     "Gujarati": {
       "total": 47,
       "working": 42,
-      "hd": 16
+      "hd": 17
     },
     "Hebrew": {
       "total": 9,
@@ -98,8 +98,8 @@
       "hd": 9
     },
     "Hindi": {
-      "total": 717,
-      "working": 635,
+      "total": 720,
+      "working": 637,
       "hd": 233
     },
     "Hungarian": {
@@ -114,8 +114,8 @@
     },
     "Italian": {
       "total": 31,
-      "working": 23,
-      "hd": 16
+      "working": 24,
+      "hd": 17
     },
     "Kannada": {
       "total": 70,
@@ -144,13 +144,13 @@
     },
     "Malayalam": {
       "total": 147,
-      "working": 123,
-      "hd": 51
+      "working": 122,
+      "hd": 50
     },
     "Marathi": {
-      "total": 45,
-      "working": 40,
-      "hd": 17
+      "total": 46,
+      "working": 41,
+      "hd": 18
     },
     "Nepali": {
       "total": 6,
@@ -164,8 +164,8 @@
     },
     "Other": {
       "total": 36,
-      "working": 24,
-      "hd": 14
+      "working": 23,
+      "hd": 13
     },
     "Persian": {
       "total": 1,
@@ -173,7 +173,7 @@
       "hd": 1
     },
     "Polish": {
-      "total": 5,
+      "total": 3,
       "working": 1,
       "hd": 1
     },
@@ -218,14 +218,14 @@
       "hd": 0
     },
     "Spanish": {
-      "total": 104,
-      "working": 61,
-      "hd": 47
+      "total": 105,
+      "working": 62,
+      "hd": 48
     },
     "Swedish": {
-      "total": 12,
-      "working": 12,
-      "hd": 12
+      "total": 14,
+      "working": 14,
+      "hd": 14
     },
     "Tamil": {
       "total": 162,
@@ -248,13 +248,13 @@
       "hd": 9
     },
     "Ukrainian": {
-      "total": 3,
-      "working": 1,
+      "total": 4,
+      "working": 2,
       "hd": 0
     },
     "Urdu": {
       "total": 26,
-      "working": 22,
+      "working": 21,
       "hd": 7
     },
     "Vietnamese": {
@@ -273,8 +273,8 @@
       "working": 12
     },
     "Classic": {
-      "total": 3,
-      "working": 2
+      "total": 4,
+      "working": 3
     },
     "Comedy": {
       "total": 10,
@@ -294,7 +294,7 @@
     },
     "Devotional": {
       "total": 264,
-      "working": 241
+      "working": 239
     },
     "Documentary": {
       "total": 8,
@@ -305,7 +305,7 @@
       "working": 8
     },
     "Entertainment": {
-      "total": 271,
+      "total": 273,
       "working": 229
     },
     "General": {
@@ -325,8 +325,8 @@
       "working": 19
     },
     "Movies": {
-      "total": 122,
-      "working": 106
+      "total": 124,
+      "working": 108
     },
     "Music": {
       "total": 137,
@@ -353,8 +353,8 @@
       "working": 3
     },
     "Sports": {
-      "total": 560,
-      "working": 390
+      "total": 562,
+      "working": 396
     },
     "Travel": {
       "total": 5,
@@ -885,7 +885,12 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 400"
+    },
+    {
+      "name": "Malappuram Cable Vision (1080p)",
+      "url": "http://cloud.logichost.in:1935/live/mcvlive/playlist.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -976,6 +981,11 @@
       "name": "NDTV Rajasthan (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVRAJASTHAN/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Network Payyanur (576p)",
+      "url": "https://live.skystream.in/live/networkpayyanur/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "News 1 India (576p)",
@@ -1293,6 +1303,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "SVBC 4 (576p)",
+      "url": "https://fta.ektv.in/live/621/master.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Swadesh News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSWADESHNEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -1385,6 +1400,11 @@
     {
       "name": "Vistaar News (576p)",
       "url": "https://vistaarnews.com/livetv-stream/test.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Zainabia Channel",
+      "url": "https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -1566,11 +1586,6 @@
       "name": "TVMatic Fight (720p)",
       "url": "http://cdn.tvmatic.net/fight.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "Diema Sport (1080p)",
-      "url": "https://cdn.bulgariatv.workers.dev/diemasport.m3u8",
-      "reason": "HTTP 429"
     },
     {
       "name": "Fight Network (1080p)",
@@ -1793,11 +1808,6 @@
       "reason": "TimeoutError"
     },
     {
-      "name": "Lazio Style Channel HD (720p)",
-      "url": "https://distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8",
-      "reason": "URLError"
-    },
-    {
       "name": "Nautical Channel (576p)",
       "url": "https://cdn78-at.azotosolutions.com/cdnedge39/Canale2/master.m3u8",
       "reason": "TimeoutError"
@@ -1961,16 +1971,6 @@
       "name": "Movistar Deportes (1080p)",
       "url": "http://195.178.110.110/movistar/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Eurosport 1 Polska (1080p)",
-      "url": "http://57.128.210.196:8080/264/index.m3u8",
-      "reason": "URLError"
-    },
-    {
-      "name": "Eurosport 2 Polska (1080p)",
-      "url": "http://57.128.210.196:8080/263/index.m3u8",
-      "reason": "URLError"
     },
     {
       "name": "TVP Sport (1080p)",
