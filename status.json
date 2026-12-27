@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-27 16:00 UTC",
-  "fingerprint": "7e71fdde4dfc9e201e731109ff4bcf05",
+  "updated_at": "2026-12-27 20:25 UTC",
+  "fingerprint": "9b4607780e0967c3387d9446e1d93e38",
   "total": 2386,
-  "working": 2002,
-  "in_grace_period": 27,
-  "dead": 384,
-  "hd_channels": 917,
+  "working": 2018,
+  "in_grace_period": 126,
+  "dead": 368,
+  "hd_channels": 923,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -14,8 +14,8 @@
     },
     "Arabic": {
       "total": 48,
-      "working": 38,
-      "hd": 38
+      "working": 39,
+      "hd": 39
     },
     "Assamese": {
       "total": 44,
@@ -30,7 +30,7 @@
     "Bengali": {
       "total": 103,
       "working": 88,
-      "hd": 44
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 32,
@@ -69,8 +69,8 @@
     },
     "English": {
       "total": 289,
-      "working": 247,
-      "hd": 132
+      "working": 253,
+      "hd": 136
     },
     "French": {
       "total": 20,
@@ -99,7 +99,7 @@
     },
     "Hindi": {
       "total": 720,
-      "working": 637,
+      "working": 641,
       "hd": 233
     },
     "Hungarian": {
@@ -114,13 +114,13 @@
     },
     "Italian": {
       "total": 31,
-      "working": 21,
-      "hd": 15
+      "working": 23,
+      "hd": 17
     },
     "Kannada": {
       "total": 70,
-      "working": 61,
-      "hd": 25
+      "working": 62,
+      "hd": 26
     },
     "Konkani": {
       "total": 3,
@@ -144,8 +144,8 @@
     },
     "Malayalam": {
       "total": 147,
-      "working": 125,
-      "hd": 53
+      "working": 124,
+      "hd": 52
     },
     "Marathi": {
       "total": 46,
@@ -190,12 +190,12 @@
     "Romanian": {
       "total": 22,
       "working": 21,
-      "hd": 9
+      "hd": 8
     },
     "Russian": {
       "total": 20,
-      "working": 12,
-      "hd": 7
+      "working": 14,
+      "hd": 8
     },
     "Santali": {
       "total": 2,
@@ -219,13 +219,13 @@
     },
     "Spanish": {
       "total": 103,
-      "working": 63,
-      "hd": 48
+      "working": 65,
+      "hd": 50
     },
     "Swedish": {
       "total": 14,
       "working": 14,
-      "hd": 14
+      "hd": 13
     },
     "Tamil": {
       "total": 162,
@@ -306,7 +306,7 @@
     },
     "Entertainment": {
       "total": 273,
-      "working": 231
+      "working": 234
     },
     "General": {
       "total": 196,
@@ -326,7 +326,7 @@
     },
     "Movies": {
       "total": 124,
-      "working": 108
+      "working": 109
     },
     "Music": {
       "total": 137,
@@ -354,7 +354,7 @@
     },
     "Sports": {
       "total": 553,
-      "working": 383
+      "working": 395
     },
     "Travel": {
       "total": 5,
@@ -471,11 +471,6 @@
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
       "url": "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "B4U Kadak (576p)",
-      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "B4U Music (576p)",
@@ -878,11 +873,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Manoranjan TV (576p)",
-      "url": "https://tvsen6.aynaott.com/vhu6qz5Nsd/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Mantavya News (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlMANTAVYA24X7NEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -955,11 +945,6 @@
     {
       "name": "N Vision (1080p)",
       "url": "https://ipcloud.live/nvision/nvisionhd/index.m3u8",
-      "reason": "TimeoutError"
-    },
-    {
-      "name": "Namma Bangalore (1080p)",
-      "url": "https://stream.ottlive.co.in/nammatv/index.m3u8",
       "reason": "TimeoutError"
     },
     {
@@ -1203,16 +1188,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Shubh Cinema TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSHUBHCINEMA/index.m3u8",
       "reason": "HTTP 403"
@@ -1261,6 +1236,11 @@
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "Sun Surya HD (1080p)",
+      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
@@ -1510,7 +1490,7 @@
     {
       "name": "Tigo Sports (720p) [Geo-blocked]",
       "url": "https://dipdxjic51jcl.cloudfront.net/out/v1/81f769d780694be488d85811331c8a4f/index.m3u8",
-      "reason": "HTTP 403"
+      "reason": "not a valid HLS manifest"
     },
     {
       "name": "Band Sports (1080p)",
@@ -1575,7 +1555,7 @@
     {
       "name": "Olympic Channel [Geo-blocked]",
       "url": "https://ocshls-2-olympicchannel.akamaized.net/ocshls/OCTV_32.m3u8",
-      "reason": "HTTP 404"
+      "reason": "HTTP 403"
     },
     {
       "name": "TNT Sports (480p)",
@@ -1646,16 +1626,6 @@
       "name": "Alfa Sport (1080p) [Not 24/7]",
       "url": "https://dev.aftermind.xyz/edge-hls/unitrust/alfasports/index.m3u8?token=8TXWzhY3h6jrzqEqx",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Colimdo TV (1080p)",
-      "url": "https://edge.livestreaminggroup.info/colimdotvlive/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "ColimdoT TV (720p)",
-      "url": "https://cnn.livestreaminggroup.info:3132/live/colimdotvlive.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Tour Spot TV (1280p) [Not 24/7]",
@@ -1758,11 +1728,6 @@
       "reason": "URLError"
     },
     {
-      "name": "F1 Channel (1080p) [Geo-blocked]",
-      "url": "https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
       "name": "EQUtv (576p)",
       "url": "https://livestream-epiqa.akamaized.net/hls/live/2039453/EQUTV/master.m3u8",
       "reason": "HTTP 403"
@@ -1773,24 +1738,14 @@
       "reason": "TimeoutError"
     },
     {
-      "name": "Lazio Style Channel HD (720p)",
-      "url": "https://distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
       "name": "Nautical Channel (576p)",
       "url": "https://cdn78-at.azotosolutions.com/cdnedge39/Canale2/master.m3u8",
       "reason": "TimeoutError"
     },
     {
-      "name": "Sportitalia (1080p)",
-      "url": "https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
       "name": "Sportitalia Motori (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:simotori.smil/playlist.m3u8",
-      "reason": "HTTP 404"
+      "reason": "HTTP 403"
     },
     {
       "name": "Sportitalia Solocalcio (1080p)",
@@ -1805,7 +1760,7 @@
     {
       "name": "Sportitalia Solocalcio (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:sisolocalcio.smil/playlist.m3u8",
-      "reason": "HTTP 404"
+      "reason": "HTTP 403"
     },
     {
       "name": "SuperTennis (1080p)",
@@ -1903,11 +1858,6 @@
       "reason": "HTTP 500"
     },
     {
-      "name": "Oman Sports TV (1080p) [Not 24/7]",
-      "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8",
-      "reason": "not a valid HLS manifest"
-    },
-    {
       "name": "One Golf (720p)",
       "url": "http://162.250.201.58:6211/pk/ONEGOLF/index.m3u8",
       "reason": "URLError"
@@ -1948,21 +1898,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Premier Sports (1080p)",
-      "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
-      "name": "Premier Sports 2 (1080p)",
-      "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
-      "name": "TAP Sports (1080p) [Geo-blocked]",
-      "url": "https://amg19223-amg19223c2-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c2-amgplt0351/playlist.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
       "name": "TVP Sport (1080p)",
       "url": "https://tvpi.bartek.lol/tvpsport.m3u8",
       "reason": "HTTP 403"
@@ -1985,27 +1920,22 @@
     {
       "name": "beIN Sports 2 France",
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
-      "reason": "returned HTML page"
+      "reason": "TimeoutError"
     },
     {
       "name": "beIN Sports English 2",
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540",
-      "reason": "returned HTML page"
+      "reason": "TimeoutError"
     },
     {
       "name": "Prima Sport 4 HD",
       "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk4%2Fusergendx3j2x4tqrnd-got.htm",
-      "reason": "HTTP 403"
+      "reason": "TimeoutError"
     },
     {
       "name": "Extreme Sports Channel (576p)",
       "url": "http://46.32.176.50/extremesport/index.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "FON TV (1080p)",
-      "url": "https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8",
-      "reason": "not a valid HLS manifest"
     },
     {
       "name": "KHL (576p)",
@@ -2016,11 +1946,6 @@
       "name": "Match! Strana (576p)",
       "url": "http://ukr.ukrainske.tv/134/keytvainua/video.m3u8",
       "reason": "HTTP 404"
-    },
-    {
-      "name": "Sportivnyy (1080p)",
-      "url": "https://live-3.otcnet.ru/sportivny/index.m3u8",
-      "reason": "HTTP 503"
     },
     {
       "name": "Volleyball (1080p)",
@@ -2236,11 +2161,6 @@
       "name": "NESN (1080p)",
       "url": "http://23.237.104.106:8080/USA_NESN/index.m3u8",
       "reason": "HTTP 404"
-    },
-    {
-      "name": "Racer Network (1080p)",
-      "url": "https://amg00378-mavtv-amg00378c3-sportstribal-emea-1325.playouts.now.amagi.tv/mavtv-smn-xm/playlist.m3u8",
-      "reason": "HTTP 403"
     },
     {
       "name": "Tennis Channel (720p)",
