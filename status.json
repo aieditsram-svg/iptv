@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-28 05:58 UTC",
-  "fingerprint": "e7776211ef7487c29b2666756c4a5584",
-  "total": 2276,
-  "working": 1911,
+  "updated_at": "2026-12-28 15:20 UTC",
+  "fingerprint": "3998c932d6273077b70b6826c4fd6c77",
+  "total": 2283,
+  "working": 1919,
   "in_grace_period": 30,
-  "dead": 365,
-  "hd_channels": 837,
+  "dead": 364,
+  "hd_channels": 843,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -30,7 +30,7 @@
     "Bengali": {
       "total": 102,
       "working": 87,
-      "hd": 44
+      "hd": 45
     },
     "Bhojpuri": {
       "total": 32,
@@ -63,9 +63,9 @@
       "hd": 1
     },
     "English": {
-      "total": 261,
-      "working": 225,
-      "hd": 121
+      "total": 268,
+      "working": 232,
+      "hd": 123
     },
     "French": {
       "total": 17,
@@ -93,9 +93,9 @@
       "hd": 9
     },
     "Hindi": {
-      "total": 715,
-      "working": 637,
-      "hd": 233
+      "total": 721,
+      "working": 643,
+      "hd": 236
     },
     "Hungarian": {
       "total": 11,
@@ -138,7 +138,7 @@
       "hd": 0
     },
     "Malayalam": {
-      "total": 147,
+      "total": 148,
       "working": 124,
       "hd": 52
     },
@@ -155,7 +155,7 @@
     "Odia": {
       "total": 33,
       "working": 29,
-      "hd": 12
+      "hd": 11
     },
     "Other": {
       "total": 36,
@@ -174,7 +174,7 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 149,
+      "working": 147,
       "hd": 54
     },
     "Romanian": {
@@ -209,8 +209,8 @@
     },
     "Spanish": {
       "total": 100,
-      "working": 61,
-      "hd": 47
+      "working": 62,
+      "hd": 48
     },
     "Swedish": {
       "total": 1,
@@ -218,13 +218,13 @@
       "hd": 1
     },
     "Tamil": {
-      "total": 162,
-      "working": 140,
-      "hd": 67
+      "total": 165,
+      "working": 143,
+      "hd": 68
     },
     "Telugu": {
-      "total": 182,
-      "working": 160,
+      "total": 183,
+      "working": 161,
       "hd": 62
     },
     "Thai": {
@@ -244,19 +244,19 @@
     },
     "Urdu": {
       "total": 25,
-      "working": 21,
+      "working": 22,
       "hd": 7
     },
     "Vietnamese": {
       "total": 9,
-      "working": 4,
-      "hd": 4
+      "working": 7,
+      "hd": 7
     }
   },
   "categories": {
     "Auto": {
-      "total": 3,
-      "working": 3
+      "total": 4,
+      "working": 4
     },
     "Business": {
       "total": 15,
@@ -280,15 +280,15 @@
     },
     "Culture": {
       "total": 14,
-      "working": 9
+      "working": 10
     },
     "Devotional": {
       "total": 264,
-      "working": 240
+      "working": 239
     },
     "Documentary": {
-      "total": 8,
-      "working": 8
+      "total": 12,
+      "working": 12
     },
     "Education": {
       "total": 8,
@@ -296,15 +296,15 @@
     },
     "Entertainment": {
       "total": 271,
-      "working": 231
+      "working": 232
     },
     "General": {
       "total": 196,
       "working": 177
     },
     "Kids": {
-      "total": 8,
-      "working": 8
+      "total": 9,
+      "working": 9
     },
     "Legislative": {
       "total": 7,
@@ -324,7 +324,7 @@
     },
     "News": {
       "total": 768,
-      "working": 685
+      "working": 684
     },
     "Outdoor": {
       "total": 17,
@@ -335,8 +335,8 @@
       "working": 2
     },
     "Science": {
-      "total": 1,
-      "working": 1
+      "total": 2,
+      "working": 2
     },
     "Series": {
       "total": 3,
@@ -344,11 +344,11 @@
     },
     "Sports": {
       "total": 450,
-      "working": 293
+      "working": 296
     },
     "Travel": {
       "total": 5,
-      "working": 3
+      "working": 4
     }
   },
   "dead_channels": [
@@ -396,6 +396,11 @@
       "name": "ABP Asmita (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlABPASMITA/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "AJ Net News (576p)",
+      "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "AKD Calcutta News (576p)",
@@ -465,11 +470,6 @@
     {
       "name": "Bhakti Play (1080p)",
       "url": "https://onetakemedia.vgcdn.net/vglive-sk-548610/playlist.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Bharat AtoZ (720p)",
-      "url": "https://live.ekamraott.com/4tv/bharata2z/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -923,6 +923,16 @@
       "reason": "TimeoutError"
     },
     {
+      "name": "Namdhari (404p) [Not 24/7]",
+      "url": "https://namdhari.tv/live/sbs1.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Namdhari TV (576p)",
+      "url": "https://samitaorigin.tangotv.in/NAMDHARICHANNEL/SAMITAORIGIN/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
       "name": "NDTV India (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVINDIA/index.m3u8",
       "reason": "HTTP 403"
@@ -935,6 +945,11 @@
     {
       "name": "News 1 India (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlNEWS1INDIA/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "News 1 India (576p)",
+      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -1330,11 +1345,6 @@
     {
       "name": "Vistaar News (576p)",
       "url": "https://vistaarnews.com/livetv-stream/test.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Zainabia Channel",
-      "url": "https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -1863,11 +1873,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Ovacion TV (720p) [Not 24/7]",
-      "url": "http://cdn2.ujjina.com:1935/iptvovacion1/liveovacion1tv/playlist.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "TVP Sport (1080p)",
       "url": "https://tvpi.bartek.lol/tvpsport.m3u8",
       "reason": "HTTP 403"
@@ -2118,6 +2123,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "NBA TV (720p)",
+      "url": "http://rezofoot.tv/NBATV/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "NESN (1080p)",
       "url": "http://23.237.104.106:8080/USA_NESN/index.m3u8",
       "reason": "HTTP 404"
@@ -2158,23 +2168,8 @@
       "reason": "HTTP 502"
     },
     {
-      "name": "HTV Sports (1080p)",
-      "url": "https://dethich.pw/htvthethao/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "HTV Sports (1080i)",
       "url": "https://vmttv.dpdns.org/tv360?id=htv-the-thao",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Vinh Long TV 4 (720p)",
-      "url": "https://dethich.pw/thvl4/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "VTV6 (720p)",
-      "url": "https://dethich.pw/vtv6/index.m3u8",
       "reason": "HTTP 404"
     }
   ]
