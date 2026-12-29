@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-29 15:43 UTC",
-  "fingerprint": "e6e32ae7e3c0b381be2ea11e6ccdced8",
+  "updated_at": "2026-12-29 21:56 UTC",
+  "fingerprint": "c397c0accc683655b2c9cad13b2662f1",
   "total": 2286,
-  "working": 1928,
-  "in_grace_period": 25,
-  "dead": 358,
-  "hd_channels": 847,
+  "working": 1926,
+  "in_grace_period": 31,
+  "dead": 360,
+  "hd_channels": 845,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -29,8 +29,8 @@
     },
     "Bengali": {
       "total": 102,
-      "working": 87,
-      "hd": 45
+      "working": 86,
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 32,
@@ -64,8 +64,8 @@
     },
     "English": {
       "total": 270,
-      "working": 236,
-      "hd": 125
+      "working": 235,
+      "hd": 123
     },
     "French": {
       "total": 14,
@@ -94,8 +94,8 @@
     },
     "Hindi": {
       "total": 722,
-      "working": 642,
-      "hd": 237
+      "working": 641,
+      "hd": 236
     },
     "Hungarian": {
       "total": 11,
@@ -160,7 +160,7 @@
     "Other": {
       "total": 36,
       "working": 24,
-      "hd": 12
+      "hd": 13
     },
     "Polish": {
       "total": 3,
@@ -296,11 +296,11 @@
     },
     "Entertainment": {
       "total": 271,
-      "working": 232
+      "working": 231
     },
     "General": {
       "total": 196,
-      "working": 176
+      "working": 175
     },
     "Kids": {
       "total": 9,
@@ -703,6 +703,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "HSTV (720p)",
+      "url": "https://live.castmaxcloud.com/live/hstv.m3u8",
+      "reason": "HTTP 504"
+    },
+    {
       "name": "IBC 24 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HC10/index.m3u8",
       "reason": "HTTP 403"
@@ -806,6 +811,11 @@
       "name": "Kolkata TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKOLKATATV/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Kolkata TV (576p)",
+      "url": "https://tvsen6.aynaott.com/kolkatatv/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Laxmi TV Gujarati (576p)",
@@ -945,11 +955,6 @@
     {
       "name": "News 1 India (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlNEWS1INDIA/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "News 1 India (576p)",
-      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -1231,6 +1236,11 @@
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "SRK TV (1080p)",
+      "url": "https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Suriyan TV (576p)",
