@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-28 15:20 UTC",
-  "fingerprint": "3998c932d6273077b70b6826c4fd6c77",
+  "updated_at": "2026-12-29 00:14 UTC",
+  "fingerprint": "4fc2e86e1754f7d965cc21a7414dd696",
   "total": 2283,
-  "working": 1919,
-  "in_grace_period": 30,
-  "dead": 364,
-  "hd_channels": 843,
+  "working": 1918,
+  "in_grace_period": 14,
+  "dead": 365,
+  "hd_channels": 841,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -29,8 +29,8 @@
     },
     "Bengali": {
       "total": 102,
-      "working": 87,
-      "hd": 45
+      "working": 86,
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 32,
@@ -64,7 +64,7 @@
     },
     "English": {
       "total": 268,
-      "working": 232,
+      "working": 233,
       "hd": 123
     },
     "French": {
@@ -94,8 +94,8 @@
     },
     "Hindi": {
       "total": 721,
-      "working": 643,
-      "hd": 236
+      "working": 642,
+      "hd": 235
     },
     "Hungarian": {
       "total": 11,
@@ -139,8 +139,8 @@
     },
     "Malayalam": {
       "total": 148,
-      "working": 124,
-      "hd": 52
+      "working": 123,
+      "hd": 51
     },
     "Marathi": {
       "total": 45,
@@ -209,8 +209,8 @@
     },
     "Spanish": {
       "total": 100,
-      "working": 62,
-      "hd": 48
+      "working": 63,
+      "hd": 49
     },
     "Swedish": {
       "total": 1,
@@ -296,11 +296,11 @@
     },
     "Entertainment": {
       "total": 271,
-      "working": 232
+      "working": 231
     },
     "General": {
       "total": 196,
-      "working": 177
+      "working": 176
     },
     "Kids": {
       "total": 9,
@@ -320,7 +320,7 @@
     },
     "Music": {
       "total": 137,
-      "working": 120
+      "working": 119
     },
     "News": {
       "total": 768,
@@ -344,7 +344,7 @@
     },
     "Sports": {
       "total": 450,
-      "working": 296
+      "working": 298
     },
     "Travel": {
       "total": 5,
@@ -943,6 +943,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Network 10 (576p)",
+      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News 1 India (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlNEWS1INDIA/index.m3u8",
       "reason": "HTTP 404"
@@ -1020,6 +1025,11 @@
     {
       "name": "Powervision TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPOWERVISION/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Powran Media (720p) [Not 24/7]",
+      "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
       "reason": "HTTP 403"
     },
     {
@@ -1141,6 +1151,11 @@
       "name": "Sangeet Bangla (576p)",
       "url": "http://103.165.93.31:8095/sangeetBangla/index.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "Sangeet Bangla (576p) [Geo-blocked]",
+      "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Sangeet Marathi (576p)",
@@ -1888,11 +1903,6 @@
       "reason": "URLError"
     },
     {
-      "name": "WAPA-TV 4.2 (720p) [Not 24/7]",
-      "url": "https://wapa.hostless.app/WAPA-TV-4-2.m3u8",
-      "reason": "HTTP 503"
-    },
-    {
       "name": "beIN Sports 2 France",
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
       "reason": "TimeoutError"
@@ -2120,11 +2130,6 @@
     {
       "name": "Marquee Sports Network (576p)",
       "url": "https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "NBA TV (720p)",
-      "url": "http://rezofoot.tv/NBATV/index.m3u8",
       "reason": "HTTP 404"
     },
     {
