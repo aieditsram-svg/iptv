@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-30 02:19 UTC",
-  "fingerprint": "d9b4cbe39cb62a1d23b6c63cbe1dc94d",
+  "updated_at": "2026-12-30 09:28 UTC",
+  "fingerprint": "21c0fdc3c48f134fa139f28037d431a9",
   "total": 2287,
-  "working": 1920,
-  "in_grace_period": 31,
-  "dead": 367,
-  "hd_channels": 844,
+  "working": 1921,
+  "in_grace_period": 23,
+  "dead": 366,
+  "hd_channels": 843,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -30,7 +30,7 @@
     "Bengali": {
       "total": 102,
       "working": 86,
-      "hd": 44
+      "hd": 45
     },
     "Bhojpuri": {
       "total": 32,
@@ -65,7 +65,7 @@
     "English": {
       "total": 273,
       "working": 237,
-      "hd": 126
+      "hd": 125
     },
     "French": {
       "total": 14,
@@ -94,7 +94,7 @@
     },
     "Hindi": {
       "total": 722,
-      "working": 639,
+      "working": 641,
       "hd": 235
     },
     "Hungarian": {
@@ -109,8 +109,8 @@
     },
     "Italian": {
       "total": 24,
-      "working": 16,
-      "hd": 10
+      "working": 17,
+      "hd": 11
     },
     "Kannada": {
       "total": 70,
@@ -139,8 +139,8 @@
     },
     "Malayalam": {
       "total": 148,
-      "working": 123,
-      "hd": 51
+      "working": 122,
+      "hd": 50
     },
     "Marathi": {
       "total": 44,
@@ -209,8 +209,8 @@
     },
     "Spanish": {
       "total": 101,
-      "working": 64,
-      "hd": 49
+      "working": 63,
+      "hd": 48
     },
     "Swedish": {
       "total": 1,
@@ -296,11 +296,11 @@
     },
     "Entertainment": {
       "total": 269,
-      "working": 228
+      "working": 227
     },
     "General": {
       "total": 196,
-      "working": 175
+      "working": 176
     },
     "Kids": {
       "total": 9,
@@ -324,7 +324,7 @@
     },
     "News": {
       "total": 768,
-      "working": 680
+      "working": 681
     },
     "Outdoor": {
       "total": 17,
@@ -400,7 +400,7 @@
     {
       "name": "AJ Net News (576p)",
       "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 404"
     },
     {
       "name": "AKD Calcutta News (576p)",
@@ -483,11 +483,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Bharat Samachar (576p)",
-      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "BRK News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBRKNEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -520,6 +515,11 @@
     {
       "name": "Chintpurni Live (360p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HCHINTPURNILIVE/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "City Channel HD (1080p)",
+      "url": "https://live.skystream.in/live/citytv2924/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -1294,11 +1294,6 @@
     },
     {
       "name": "Taaza TV (576p)",
-      "url": "https://tvsen3.aynaott.com/yRMLky2j/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Taaza TV (576p)",
       "url": "https://tvsen7.aynaott.com/TaazaTV/index.m3u8",
       "reason": "HTTP 403"
     },
@@ -1758,14 +1753,9 @@
       "reason": "TimeoutError"
     },
     {
-      "name": "Sportitalia (1080p)",
-      "url": "https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8",
-      "reason": "URLError"
-    },
-    {
       "name": "Sportitalia Motori (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:simotori.smil/playlist.m3u8",
-      "reason": "HTTP 404"
+      "reason": "HTTP 403"
     },
     {
       "name": "Sportitalia Solocalcio (1080p)",
@@ -1775,7 +1765,7 @@
     {
       "name": "Sportitalia Solocalcio (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:sisolocalcio.smil/playlist.m3u8",
-      "reason": "HTTP 404"
+      "reason": "HTTP 403"
     },
     {
       "name": "SuperTennis (1080p)",
@@ -2176,6 +2166,11 @@
       "name": "Willow (720p) [Geo-blocked]",
       "url": "https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8",
       "reason": "HTTP 404"
+    },
+    {
+      "name": "AS3 Sport TV (1080p)",
+      "url": "https://streamtv.as3sport.online:3394/hybrid/play.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "Meridiano TV (576p)",
