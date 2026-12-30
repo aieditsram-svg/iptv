@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-30 09:28 UTC",
-  "fingerprint": "21c0fdc3c48f134fa139f28037d431a9",
-  "total": 2287,
-  "working": 1921,
-  "in_grace_period": 23,
-  "dead": 366,
-  "hd_channels": 843,
+  "updated_at": "2026-12-30 17:13 UTC",
+  "fingerprint": "1025dfe0849c1e6fc173518057af9875",
+  "total": 2296,
+  "working": 1922,
+  "in_grace_period": 83,
+  "dead": 374,
+  "hd_channels": 849,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -63,9 +63,9 @@
       "hd": 1
     },
     "English": {
-      "total": 273,
-      "working": 237,
-      "hd": 125
+      "total": 274,
+      "working": 238,
+      "hd": 128
     },
     "French": {
       "total": 14,
@@ -85,7 +85,7 @@
     "Gujarati": {
       "total": 47,
       "working": 42,
-      "hd": 17
+      "hd": 18
     },
     "Hebrew": {
       "total": 9,
@@ -94,8 +94,8 @@
     },
     "Hindi": {
       "total": 722,
-      "working": 641,
-      "hd": 235
+      "working": 639,
+      "hd": 238
     },
     "Hungarian": {
       "total": 11,
@@ -115,7 +115,7 @@
     "Kannada": {
       "total": 70,
       "working": 62,
-      "hd": 26
+      "hd": 25
     },
     "Konkani": {
       "total": 3,
@@ -158,7 +158,7 @@
       "hd": 11
     },
     "Other": {
-      "total": 36,
+      "total": 37,
       "working": 23,
       "hd": 13
     },
@@ -178,7 +178,7 @@
       "hd": 54
     },
     "Romanian": {
-      "total": 20,
+      "total": 25,
       "working": 20,
       "hd": 5
     },
@@ -208,9 +208,9 @@
       "hd": 0
     },
     "Spanish": {
-      "total": 101,
-      "working": 63,
-      "hd": 48
+      "total": 104,
+      "working": 67,
+      "hd": 49
     },
     "Swedish": {
       "total": 1,
@@ -225,7 +225,7 @@
     "Telugu": {
       "total": 183,
       "working": 161,
-      "hd": 62
+      "hd": 63
     },
     "Thai": {
       "total": 1,
@@ -249,8 +249,8 @@
     },
     "Vietnamese": {
       "total": 6,
-      "working": 6,
-      "hd": 6
+      "working": 5,
+      "hd": 5
     }
   },
   "categories": {
@@ -296,11 +296,11 @@
     },
     "Entertainment": {
       "total": 269,
-      "working": 227
+      "working": 224
     },
     "General": {
       "total": 196,
-      "working": 176
+      "working": 177
     },
     "Kids": {
       "total": 9,
@@ -324,7 +324,7 @@
     },
     "News": {
       "total": 768,
-      "working": 681
+      "working": 680
     },
     "Outdoor": {
       "total": 17,
@@ -343,8 +343,8 @@
       "working": 2
     },
     "Sports": {
-      "total": 458,
-      "working": 307
+      "total": 467,
+      "working": 310
     },
     "Travel": {
       "total": 5,
@@ -713,11 +713,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "HSTV (720p)",
-      "url": "https://live.castmaxcloud.com/live/hstv.m3u8",
-      "reason": "TimeoutError"
-    },
-    {
       "name": "IBC 24 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HC10/index.m3u8",
       "reason": "HTTP 403"
@@ -968,6 +963,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "News 1 India (576p)",
+      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News 1st (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWS1STKANNADA/index.m3u8",
       "reason": "HTTP 403"
@@ -1180,7 +1180,7 @@
     {
       "name": "Sarv Dharam Sangam (720p)",
       "url": "https://live.castmaxcloud.com/live/sdsangam2.m3u8",
-      "reason": "TimeoutError"
+      "reason": "HTTP 404"
     },
     {
       "name": "Sathiyam TV (576p)",
@@ -1206,6 +1206,16 @@
       "name": "Shemaroo Marathi Bana (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlSHEMAROOMARATHIBANA/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Shubh Cinema TV (576p)",
@@ -1798,6 +1808,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "TVMsport+ (720p) [Geo-blocked]",
+      "url": "http://stream.smashmalta.com:25461/smash/public/29",
+      "reason": "HTTP 401"
+    },
+    {
       "name": "Azteca Deportes Network (720p)",
       "url": "http://38.194.226.190:8000/play/a02r/index.m3u8",
       "reason": "URLError"
@@ -1910,12 +1925,37 @@
     {
       "name": "beIN Sports 2 France",
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
-      "reason": "returned HTML page"
+      "reason": "TimeoutError"
     },
     {
       "name": "beIN Sports English 2",
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540",
-      "reason": "returned HTML page"
+      "reason": "TimeoutError"
+    },
+    {
+      "name": "Prima Sport 5 HD (1080p)",
+      "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444111",
+      "reason": "TimeoutError"
+    },
+    {
+      "name": "Digi Sport 2 HD (1080i)",
+      "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444080",
+      "reason": "TimeoutError"
+    },
+    {
+      "name": "Digi Sport 3 HD (1080i)",
+      "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444082",
+      "reason": "TimeoutError"
+    },
+    {
+      "name": "Digi Sport 4 (1080i)",
+      "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444088",
+      "reason": "TimeoutError"
+    },
+    {
+      "name": "Digi Sport 1 HD (1080i)",
+      "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444075",
+      "reason": "TimeoutError"
     },
     {
       "name": "Extreme Sports Channel (576p)",
@@ -2168,11 +2208,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "AS3 Sport TV (1080p)",
-      "url": "https://streamtv.as3sport.online:3394/hybrid/play.m3u8",
-      "reason": "URLError"
-    },
-    {
       "name": "Meridiano TV (576p)",
       "url": "http://181.78.8.199:8000/play/a0fr/index.m3u8",
       "reason": "HTTP 404"
@@ -2181,6 +2216,11 @@
       "name": "SportsMax News (1080p)",
       "url": "http://181.79.86.130:8000/play/a081/index.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "ON Sports+ (720p)",
+      "url": "http://antm.dynu.net:14285/rtp/232.84.1.220:9294",
+      "reason": "HTTP 401"
     }
   ]
 }
