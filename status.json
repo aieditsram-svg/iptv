@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-31 03:08 UTC",
-  "fingerprint": "6643508bb84b58e6c79eec365021548d",
+  "updated_at": "2026-12-31 10:37 UTC",
+  "fingerprint": "6c53dc4edcc854cd4f47c718bad9f10a",
   "total": 2298,
-  "working": 1892,
-  "in_grace_period": 54,
-  "dead": 406,
-  "hd_channels": 838,
+  "working": 1920,
+  "in_grace_period": 21,
+  "dead": 378,
+  "hd_channels": 839,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -19,7 +19,7 @@
     },
     "Assamese": {
       "total": 44,
-      "working": 42,
+      "working": 43,
       "hd": 14
     },
     "Belarusian": {
@@ -30,11 +30,11 @@
     "Bengali": {
       "total": 102,
       "working": 85,
-      "hd": 43
+      "hd": 45
     },
     "Bhojpuri": {
       "total": 32,
-      "working": 30,
+      "working": 31,
       "hd": 12
     },
     "Bulgarian": {
@@ -64,7 +64,7 @@
     },
     "English": {
       "total": 275,
-      "working": 233,
+      "working": 236,
       "hd": 124
     },
     "French": {
@@ -85,7 +85,7 @@
     "Gujarati": {
       "total": 47,
       "working": 42,
-      "hd": 18
+      "hd": 17
     },
     "Hebrew": {
       "total": 9,
@@ -94,7 +94,7 @@
     },
     "Hindi": {
       "total": 722,
-      "working": 638,
+      "working": 642,
       "hd": 237
     },
     "Hungarian": {
@@ -114,7 +114,7 @@
     },
     "Kannada": {
       "total": 70,
-      "working": 60,
+      "working": 61,
       "hd": 25
     },
     "Konkani": {
@@ -139,8 +139,8 @@
     },
     "Malayalam": {
       "total": 148,
-      "working": 117,
-      "hd": 50
+      "working": 121,
+      "hd": 49
     },
     "Marathi": {
       "total": 44,
@@ -154,13 +154,13 @@
     },
     "Odia": {
       "total": 33,
-      "working": 25,
-      "hd": 10
+      "working": 26,
+      "hd": 11
     },
     "Other": {
       "total": 38,
-      "working": 21,
-      "hd": 12
+      "working": 23,
+      "hd": 13
     },
     "Polish": {
       "total": 3,
@@ -174,7 +174,7 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 146,
+      "working": 147,
       "hd": 54
     },
     "Romanian": {
@@ -219,12 +219,12 @@
     },
     "Tamil": {
       "total": 165,
-      "working": 143,
+      "working": 144,
       "hd": 68
     },
     "Telugu": {
       "total": 183,
-      "working": 152,
+      "working": 161,
       "hd": 62
     },
     "Thai": {
@@ -284,11 +284,11 @@
     },
     "Devotional": {
       "total": 264,
-      "working": 235
+      "working": 239
     },
     "Documentary": {
       "total": 12,
-      "working": 11
+      "working": 12
     },
     "Education": {
       "total": 8,
@@ -296,15 +296,15 @@
     },
     "Entertainment": {
       "total": 269,
-      "working": 220
+      "working": 227
     },
     "General": {
       "total": 196,
-      "working": 174
+      "working": 175
     },
     "Kids": {
       "total": 9,
-      "working": 8
+      "working": 9
     },
     "Legislative": {
       "total": 7,
@@ -324,7 +324,7 @@
     },
     "News": {
       "total": 768,
-      "working": 668
+      "working": 681
     },
     "Outdoor": {
       "total": 17,
@@ -344,7 +344,7 @@
     },
     "Sports": {
       "total": 469,
-      "working": 306
+      "working": 308
     },
     "Travel": {
       "total": 5,
@@ -373,11 +373,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "10 TV (576p)",
-      "url": "https://fta.ektv.in/live/686/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "24 News (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlTWENTYFOURNEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -398,11 +393,6 @@
       "reason": "TimeoutError"
     },
     {
-      "name": "ABN Andhra Jyoti (576p)",
-      "url": "https://fta.ektv.in/live/687/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "ABP Asmita (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlABPASMITA/index.m3u8",
       "reason": "HTTP 403"
@@ -410,17 +400,12 @@
     {
       "name": "AJ Net News (576p)",
       "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 404"
     },
     {
       "name": "AKD Calcutta News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HAKDCALCUTTANEWS/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Amrita TV (576p)",
-      "url": "https://fta.ektv.in/live/698/master.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Amrita TV (576p)",
@@ -444,18 +429,8 @@
     },
     {
       "name": "Asianet Middle East (576p)",
-      "url": "https://fta.ektv.in/live/697/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Asianet Middle East (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HASIANETMIDDLEEAST/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Asianet Suvarna News (576p)",
-      "url": "https://fta.ektv.in/live/692/master.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Awakening TV (576p)",
@@ -503,11 +478,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Bharat AtoZ (720p)",
-      "url": "https://live.ekamraott.com/4tv/bharata2z/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Bharat Express (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlBHARATEXPRESS/index.m3u8",
       "reason": "HTTP 403"
@@ -544,11 +514,6 @@
     },
     {
       "name": "Chardikla Time TV (576p)",
-      "url": "https://fta.ektv.in/live/645/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Chardikla Time TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlCHARDIKALATIMETV/index.m3u8",
       "reason": "HTTP 403"
     },
@@ -569,18 +534,8 @@
     },
     {
       "name": "CVR English (576p)",
-      "url": "https://fta.ektv.in/live/701/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "CVR English (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HCVRNEWSENGLISH/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "CVR OM Spiritual (576p)",
-      "url": "https://fta.ektv.in/live/705/master.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Dangal 2 (576p)",
@@ -719,11 +674,6 @@
     },
     {
       "name": "Goodness TV (576p)",
-      "url": "https://fta.ektv.in/live/704/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Goodness TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlGOODNESSTV/index.m3u8",
       "reason": "HTTP 403"
     },
@@ -768,11 +718,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Hornbill TV (576p)",
-      "url": "https://fta.ektv.in/live/710/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "IBC 24 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HC10/index.m3u8",
       "reason": "HTTP 403"
@@ -806,11 +751,6 @@
       "name": "INews (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HINEWS/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Jaihind TV (576p)",
-      "url": "https://fta.ektv.in/live/700/master.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Jaihind TV (576p)",
@@ -898,34 +838,14 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Madhimugam TV (576p)",
-      "url": "https://fta.ektv.in/live/711/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Maha Punjabi (576p)",
       "url": "https://fta.ektv.in/live/640/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Mahaa Bhakti (576p)",
-      "url": "https://fta.ektv.in/live/707/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Mahaa Max (576p)",
-      "url": "https://fta.ektv.in/live/684/master.m3u8",
       "reason": "HTTP 404"
     },
     {
       "name": "Mahaa Max (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HMAHAAMAX/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Mahaa News (576p)",
-      "url": "https://fta.ektv.in/live/689/master.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Mahaa News (576p)",
@@ -966,11 +886,6 @@
       "name": "Mazhavil Manorama HD (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlMAZHAVILMANORAMAHD/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "MBC TV (576p)",
-      "url": "https://fta.ektv.in/live/667/master.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "MBC TV (576p)",
@@ -1038,11 +953,6 @@
       "reason": "TimeoutError"
     },
     {
-      "name": "NDTV (576p)",
-      "url": "https://fta.ektv.in/live/107/107_0.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "NDTV India (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVINDIA/index.m3u8",
       "reason": "HTTP 403"
@@ -1108,11 +1018,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Nireekshana TV (576p)",
-      "url": "https://fta.ektv.in/live/706/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Non Stop Bharat (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlCHAUKASTV/index.m3u8",
       "reason": "HTTP 403"
@@ -1128,23 +1033,18 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Pasand TV (576p)",
-      "url": "https://fta.ektv.in/live/708/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Peace of Mind TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HPEACEOFMIND/index.m3u8",
       "reason": "HTTP 403"
     },
     {
-      "name": "Pear TV (576p)",
-      "url": "https://fta.ektv.in/live/695/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Peppers TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPEPPERS/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Periyar Vision (1080p)",
+      "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
       "reason": "HTTP 403"
     },
     {
@@ -1253,11 +1153,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Safari TV (576p)",
-      "url": "https://fta.ektv.in/live/410/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Sahana News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSAHANANEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -1276,11 +1171,6 @@
       "name": "Salaam TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlZEESALAM/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Samachar Plus 24x7 (576p)",
-      "url": "https://fta.ektv.in/live/589/master.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Sangeet Bangla (576p)",
@@ -1378,11 +1268,6 @@
       "reason": "URLError"
     },
     {
-      "name": "SRK TV (1080p)",
-      "url": "https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Sun Surya HD (1080p)",
       "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
       "reason": "HTTP 403"
@@ -1406,11 +1291,6 @@
       "name": "Swadesh News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSWADESHNEWS/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "T News (576p)",
-      "url": "https://fta.ektv.in/live/693/master.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "T News (576p)",
@@ -1476,16 +1356,6 @@
       "name": "TV5 News (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlTV5NEWS/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Unique TV (576p)",
-      "url": "https://fta.ektv.in/live/688/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "V6 News (576p)",
-      "url": "https://fta.ektv.in/live/694/master.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Valam TV Dayro (576p)",
@@ -1975,7 +1845,7 @@
     {
       "name": "Sky Sports 2 (1080p)",
       "url": "http://200.115.120.1:8000/play/ca82266/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "TV Cuatro 4.3 (1080p)",
@@ -2251,16 +2121,6 @@
       "name": "TRT Spor (1440p) [Geo-blocked]",
       "url": "https://tv-trtspor1.medya.trt.com.tr/master.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Türkmenistan Sport (406p) [Not 24/7]",
-      "url": "https://alpha.tv.online.tm/hls/ch004.m3u8",
-      "reason": "URLError"
-    },
-    {
-      "name": "Türkmenistan Sport (406p) [Not 24/7]",
-      "url": "https://alpha.tv.online.tm/legacyhls/ch004.m3u8",
-      "reason": "URLError"
     },
     {
       "name": "Suspilne. Sport [Geo-blocked]",
