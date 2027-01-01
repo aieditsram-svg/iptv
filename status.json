@@ -1,11 +1,11 @@
 {
-  "updated_at": "2027-01-01 03:54 UTC",
-  "fingerprint": "bed30da628ff10ffceda6cbce8af5394",
+  "updated_at": "2027-01-01 11:55 UTC",
+  "fingerprint": "f837ac9357605fbcf89b848beca9912a",
   "total": 2296,
   "working": 1921,
-  "in_grace_period": 23,
+  "in_grace_period": 26,
   "dead": 375,
-  "hd_channels": 841,
+  "hd_channels": 836,
   "languages": {
     "Albanian": {
       "total": 1,
@@ -65,7 +65,7 @@
     "English": {
       "total": 275,
       "working": 235,
-      "hd": 126
+      "hd": 125
     },
     "French": {
       "total": 14,
@@ -94,8 +94,8 @@
     },
     "Hindi": {
       "total": 722,
-      "working": 641,
-      "hd": 237
+      "working": 643,
+      "hd": 235
     },
     "Hungarian": {
       "total": 10,
@@ -115,7 +115,7 @@
     "Kannada": {
       "total": 70,
       "working": 62,
-      "hd": 26
+      "hd": 25
     },
     "Konkani": {
       "total": 3,
@@ -139,7 +139,7 @@
     },
     "Malayalam": {
       "total": 148,
-      "working": 120,
+      "working": 121,
       "hd": 51
     },
     "Marathi": {
@@ -160,7 +160,7 @@
     "Other": {
       "total": 37,
       "working": 23,
-      "hd": 13
+      "hd": 12
     },
     "Polish": {
       "total": 3,
@@ -174,12 +174,12 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 147,
+      "working": 146,
       "hd": 54
     },
     "Romanian": {
       "total": 25,
-      "working": 20,
+      "working": 19,
       "hd": 4
     },
     "Russian": {
@@ -209,8 +209,8 @@
     },
     "Spanish": {
       "total": 109,
-      "working": 70,
-      "hd": 48
+      "working": 69,
+      "hd": 47
     },
     "Swedish": {
       "total": 1,
@@ -300,7 +300,7 @@
     },
     "General": {
       "total": 196,
-      "working": 173
+      "working": 175
     },
     "Kids": {
       "total": 9,
@@ -320,11 +320,11 @@
     },
     "Music": {
       "total": 137,
-      "working": 120
+      "working": 119
     },
     "News": {
       "total": 768,
-      "working": 679
+      "working": 680
     },
     "Outdoor": {
       "total": 17,
@@ -344,7 +344,7 @@
     },
     "Sports": {
       "total": 467,
-      "working": 311
+      "working": 309
     },
     "Travel": {
       "total": 4,
@@ -396,11 +396,6 @@
       "name": "ABP Asmita (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlABPASMITA/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "AJ Net News (576p)",
-      "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "AKD Calcutta News (576p)",
@@ -473,6 +468,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Bharat AtoZ (720p)",
+      "url": "https://live.ekamraott.com/4tv/bharata2z/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Bharat Express (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlBHARATEXPRESS/index.m3u8",
       "reason": "HTTP 403"
@@ -536,11 +536,6 @@
       "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Dangal TV (576p)",
-      "url": "https://streams.tangotv.in/DANGAL/ORIGIN/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "DD Arun Prabha (576p)",
@@ -1273,11 +1268,6 @@
       "reason": "URLError"
     },
     {
-      "name": "STV Haryana News (576p)",
-      "url": "http://103.175.73.12:8080/live/607/607_0.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Sun Surya HD (1080p)",
       "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
       "reason": "HTTP 403"
@@ -1309,17 +1299,17 @@
     },
     {
       "name": "Taaza TV (576p)",
-      "url": "https://tvsen3.aynaott.com/yRMLky2j/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Taaza TV (576p)",
       "url": "https://tvsen7.aynaott.com/TaazaTV/index.m3u8",
       "reason": "HTTP 403"
     },
     {
       "name": "Tabbar Hits (576p)",
       "url": "https://fta.ektv.in/live/179/master.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Tabbar Hits (576p)",
+      "url": "https://streams.tangotv.in/TABBARHITS/ORIGIN/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -1511,6 +1501,11 @@
       "name": "Беларусь 5 Интернет (1080p) [Not 24/7]",
       "url": "https://edge59.dc.beltelecom.by/ngtrk/smil:belarus5int.smil/playlist.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "DT Play (720p)",
+      "url": "https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Tigo Sports (720p) [Geo-blocked]",
@@ -1775,7 +1770,7 @@
     {
       "name": "Sportitalia Motori (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:simotori.smil/playlist.m3u8",
-      "reason": "HTTP 403"
+      "reason": "HTTP 404"
     },
     {
       "name": "Sportitalia Solocalcio (1080p)",
@@ -1785,7 +1780,7 @@
     {
       "name": "Sportitalia Solocalcio (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:sisolocalcio.smil/playlist.m3u8",
-      "reason": "HTTP 403"
+      "reason": "HTTP 404"
     },
     {
       "name": "SuperTennis (1080p)",
@@ -1951,6 +1946,11 @@
       "name": "beIN Sports English 2",
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540",
       "reason": "TimeoutError"
+    },
+    {
+      "name": "NBA AntenaPlay (576p)",
+      "url": "https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Prima Sport 5 HD (1080p)",
